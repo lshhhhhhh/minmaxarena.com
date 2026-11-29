@@ -37,7 +37,7 @@ managed.
 
 ## The records
 
-76 problem families, 2974 sub-problems, 2746 still open.
+77 problem families, 3013 sub-problems, 2785 still open.
 `records/` holds today's snapshot of each family; the live files are at
 `https://minmaxarena.com/data/{slug}.json`, and the citable ones are the monthly frozen
 editions at `https://minmaxarena.com/data/editions/{YYYY-MM}/{slug}.json`, which never change
@@ -56,6 +56,7 @@ once published. Data is CC BY 4.0; see
 | [P09](https://minmaxarena.com/en/problems/circles-in-a-semicircle) | Equal circles in a half-disc | 14 | 14 | [json](records/circles-in-a-semicircle.json) |
 | [P10](https://minmaxarena.com/en/problems/circles-in-a-cross) | Equal circles in a plus sign | 16 | 13 | [json](records/circles-in-a-cross.json) |
 | [P100](https://minmaxarena.com/en/problems/rectangle-free-matrices) | Rectangle-free binary matrices | 32 | 2 | [json](records/rectangle-free-matrices.json) |
+| [P101](https://minmaxarena.com/en/problems/staircase-queens) | Three armies of queens on a staircase | 39 | 39 | [json](records/staircase-queens.json) |
 | [P11](https://minmaxarena.com/en/problems/circles-in-right-triangle) | Equal-circle packing in a right triangle | 11 | 8 | [json](records/circles-in-right-triangle.json) |
 | [P12](https://minmaxarena.com/en/problems/circles-in-rectangle) | Equal-circle packing in a 2:1 rectangle | 98 | 94 | [json](records/circles-in-rectangle.json) |
 | [P13](https://minmaxarena.com/en/problems/graduated-circles-in-square) | Packing circles of radius 1,2,…,n into a square | 99 | 96 | [json](records/graduated-circles-in-square.json) |
