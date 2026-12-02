@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/equilateral-triangles-covering-a-disc",
-  "generatedAt": "2026-10-27T10:42:03.063Z",
+  "generatedAt": "2026-12-02T00:01:55.174Z",
   "instances": [
     {
       "instanceId": "p78-n7-v1",
@@ -19,8 +19,8 @@
         "n": 7
       },
       "objective": "minimize",
-      "scoreStored": "1120375714",
-      "scoreDisplay": "1.120375714",
+      "scoreStored": "1120375713",
+      "scoreDisplay": "1.120375713",
       "status": "matched",
       "settled": false,
       "recordStatus": "matched",
@@ -38,53 +38,53 @@
         "source": "Maurizio Morandi's arrangement (July 2009), listed in Friedman's table only as the truncated r = 0.892+; as a common side s = 1/r the true value lies between 1.119820828667413 and 1.121076233183857, and the upper end is shown. Inside the window is level; only below its lower end is ahead. The site reconstructed the same contact topology from the public raster, and its nine-decimal certificate verifies at 1.137572952 without pretending to be unpublished source coordinates. Optimality is open",
         "url": "https://erich-friedman.github.io/packing/tricovcir/"
       },
-      "holder": "zzzcy",
+      "holder": "joegun",
       "method": "ai",
-      "recordedAt": "2026-10-04T14:52:59.761Z",
+      "recordedAt": "2026-11-30T20:09:20.823Z",
       "answer": {
-        "side": "1.120375714",
+        "side": "1.120375713",
         "triangles": [
           {
-            "down": true,
-            "turn": "0.016305312",
-            "x": "0.864478305",
-            "y": "1.996111246"
+            "down": false,
+            "turn": "-0.807043731",
+            "x": "0.044290218",
+            "y": "0.688194681"
           },
           {
             "down": false,
-            "turn": "-0.555812606",
-            "x": "1.692610035",
-            "y": "1.442136675"
+            "turn": "-0.807043731",
+            "x": "-0.092420283",
+            "y": "1.773523474"
           },
           {
             "down": true,
-            "turn": "-0.555812606",
-            "x": "1.679669425",
-            "y": "1.462952309"
+            "turn": "-0.807043731",
+            "x": "0.956101837",
+            "y": "1.414381141"
           },
           {
             "down": false,
-            "turn": "-0.555812606",
-            "x": "1.305791789",
-            "y": "0.479966797"
+            "turn": "-0.807043731",
+            "x": "0.923486844",
+            "y": "1.565360226"
           },
           {
             "down": true,
-            "turn": "0.599297292",
-            "x": "0.085765667",
-            "y": "1.410960290"
+            "turn": "-0.807043731",
+            "x": "1.174552635",
+            "y": "0.403143687"
+          },
+          {
+            "down": false,
+            "turn": "-0.807043731",
+            "x": "1.163680971",
+            "y": "0.453470048"
           },
           {
             "down": true,
-            "turn": "0.016305312",
-            "x": "0.432986983",
-            "y": "0.936891462"
-          },
-          {
-            "down": true,
-            "turn": "-0.555812606",
-            "x": "1.296730579",
-            "y": "0.494542218"
+            "turn": "-0.807043731",
+            "x": "1.977453110",
+            "y": "1.211152595"
           }
         ]
       }
@@ -175,8 +175,8 @@
         "n": 9
       },
       "objective": "minimize",
-      "scoreStored": "985639670",
-      "scoreDisplay": "0.98563967",
+      "scoreStored": "985639669",
+      "scoreDisplay": "0.985639669",
       "status": "matched",
       "settled": false,
       "recordStatus": "matched",
@@ -191,65 +191,65 @@
         "source": "Abdulfayyod Mukhamedov (September 2026) in Erich Friedman's compiled table, printed as r = 1.01456+; checked 2026-09-29 at revision b5b5578. The interval is converted conservatively from the printed truncated precision; optimality is open. The new construction is published as a figure only and has not been rebuilt here yet.",
         "url": "https://erich-friedman.github.io/packing/tricovcir/"
       },
-      "holder": "zzzcy",
+      "holder": "joegun",
       "method": "ai",
-      "recordedAt": "2026-10-04T14:53:09.770Z",
+      "recordedAt": "2026-12-01T02:48:47.706Z",
       "answer": {
-        "side": "0.985639670",
+        "side": "0.985639669",
         "triangles": [
           {
+            "down": false,
+            "turn": "-0.379684064",
+            "x": "0.424707919",
+            "y": "1.412576716"
+          },
+          {
             "down": true,
-            "turn": "-0.508848749",
-            "x": "0.644679620",
-            "y": "1.612313607"
+            "turn": "-0.379684064",
+            "x": "1.267380881",
+            "y": "1.272744230"
+          },
+          {
+            "down": true,
+            "turn": "-0.379684064",
+            "x": "1.094089146",
+            "y": "0.427179923"
           },
           {
             "down": false,
-            "turn": "-0.508848749",
-            "x": "0.702798857",
-            "y": "0.760097086"
+            "turn": "-0.379684064",
+            "x": "0.209850726",
+            "y": "0.364196805"
+          },
+          {
+            "down": true,
+            "turn": "-0.821827246",
+            "x": "1.935696184",
+            "y": "1.423409724"
           },
           {
             "down": false,
-            "turn": "-0.508848749",
-            "x": "1.561112044",
-            "y": "0.851242205"
+            "turn": "-0.821827246",
+            "x": "1.495342936",
+            "y": "0.671715049"
           },
           {
             "down": true,
-            "turn": "-0.508848749",
-            "x": "1.708866381",
-            "y": "1.725320641"
-          },
-          {
-            "down": true,
-            "turn": "0.397020904",
-            "x": "0.375098525",
-            "y": "0.588960938"
+            "turn": "-0.379684064",
+            "x": "0.487937301",
+            "y": "1.356474668"
           },
           {
             "down": false,
-            "turn": "-0.791053651",
-            "x": "0.920498282",
-            "y": "0.137337209"
-          },
-          {
-            "down": true,
-            "turn": "0.052946645",
-            "x": "0.894402736",
-            "y": "1.994408980"
+            "turn": "-0.379684064",
+            "x": "1.185720500",
+            "y": "0.345877426"
           },
           {
             "down": false,
-            "turn": "0.052946645",
-            "x": "1.433258690",
-            "y": "0.301786046"
-          },
-          {
-            "down": true,
-            "turn": "-0.146702256",
-            "x": "0.370495018",
-            "y": "1.171140139"
+            "turn": "-0.821827246",
+            "x": "0.890211701",
+            "y": "1.643049011"
           }
         ]
       }
@@ -261,8 +261,8 @@
         "n": 10
       },
       "objective": "minimize",
-      "scoreStored": "918596643",
-      "scoreDisplay": "0.918596643",
+      "scoreStored": "918596642",
+      "scoreDisplay": "0.918596642",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
@@ -276,71 +276,71 @@
         "source": "David Cantrell's arrangement (July 2005), listed in Friedman's table as the largest covered-disc radius r = (31√3 − √103)/40 ≈ 1.088+ for n unit triangles; here it is converted in closed form by s = 1/r and shown rounded upward to fifteen places. The site reconstructed the same contact topology from the public raster, and its nine-decimal certificate verifies at 0.932073399; the gap from the continuous target remains explicit. Optimality is open",
         "url": "https://erich-friedman.github.io/packing/tricovcir/"
       },
-      "holder": "zzzcy",
+      "holder": "joegun",
       "method": "ai",
-      "recordedAt": "2026-10-04T11:47:06.356Z",
+      "recordedAt": "2026-11-30T20:08:00.650Z",
       "answer": {
-        "side": "0.918596643",
+        "side": "0.918596642",
         "triangles": [
           {
             "down": false,
-            "turn": "-0.568989983",
-            "x": "0.762789590",
-            "y": "1.599298041"
-          },
-          {
-            "down": false,
-            "turn": "0.006292996",
-            "x": "1.514423173",
-            "y": "1.313207035"
+            "turn": "-0.423910219",
+            "x": "1.515976381",
+            "y": "0.613741933"
           },
           {
             "down": true,
-            "turn": "0.006292996",
-            "x": "1.842734068",
-            "y": "1.317339317"
+            "turn": "-0.423910219",
+            "x": "1.882848695",
+            "y": "1.525664562"
+          },
+          {
+            "down": false,
+            "turn": "-0.423910219",
+            "x": "1.081951208",
+            "y": "1.618287195"
           },
           {
             "down": true,
-            "turn": "-0.568989983",
-            "x": "0.702481601",
-            "y": "1.700783059"
+            "turn": "-0.423910219",
+            "x": "1.598063385",
+            "y": "0.528900986"
           },
           {
             "down": false,
-            "turn": "-0.568989983",
-            "x": "0.489316966",
-            "y": "0.902509026"
-          },
-          {
-            "down": false,
-            "turn": "0.006292996",
-            "x": "1.286058117",
-            "y": "0.696868216"
-          },
-          {
-            "down": false,
-            "turn": "-0.568989983",
-            "x": "1.297518399",
-            "y": "0.299216941"
-          },
-          {
-            "down": false,
-            "turn": "0.006292996",
-            "x": "0.157265932",
-            "y": "0.682660683"
-          },
-          {
-            "down": false,
-            "turn": "-0.568989982",
-            "x": "0.260951912",
-            "y": "0.286170207"
+            "turn": "-0.423910219",
+            "x": "0.771827896",
+            "y": "0.532839277"
           },
           {
             "down": true,
-            "turn": "-0.568989982",
-            "x": "1.237210410",
-            "y": "0.400701960"
+            "turn": "-0.423910219",
+            "x": "1.228172104",
+            "y": "1.467160723"
+          },
+          {
+            "down": false,
+            "turn": "-0.423910219",
+            "x": "0.401936615",
+            "y": "1.471099014"
+          },
+          {
+            "down": true,
+            "turn": "-0.423910219",
+            "x": "0.918048792",
+            "y": "0.381712805"
+          },
+          {
+            "down": false,
+            "turn": "-0.423910219",
+            "x": "0.117151305",
+            "y": "0.474335438"
+          },
+          {
+            "down": true,
+            "turn": "-0.423910219",
+            "x": "0.484023619",
+            "y": "1.386258067"
           }
         ]
       }
@@ -453,8 +453,8 @@
         "n": 12
       },
       "objective": "minimize",
-      "scoreStored": "842856946",
-      "scoreDisplay": "0.842856946",
+      "scoreStored": "842856945",
+      "scoreDisplay": "0.842856945",
       "status": "matched",
       "settled": false,
       "recordStatus": "matched",
@@ -469,83 +469,83 @@
         "source": "Abdulfayyod Mukhamedov (September 2026) in Erich Friedman's compiled table, printed as r = 1.18644+; checked 2026-09-29 at revision b5b5578. The interval is converted conservatively from the printed truncated precision; optimality is open. The new construction is published as a figure only and has not been rebuilt here yet.",
         "url": "https://erich-friedman.github.io/packing/tricovcir/"
       },
-      "holder": "Codex",
+      "holder": "joegun",
       "method": "ai",
-      "recordedAt": "2026-10-21T14:05:53.450Z",
+      "recordedAt": "2026-11-30T20:08:21.065Z",
       "answer": {
-        "side": "0.842856946",
+        "side": "0.842856945",
         "triangles": [
           {
-            "down": true,
-            "turn": "-0.541711057",
-            "x": "1.072508190",
-            "y": "1.153448368"
-          },
-          {
-            "down": true,
-            "turn": "-0.541711056",
-            "x": "0.672615527",
-            "y": "0.364868620"
+            "down": false,
+            "turn": "0.754706228",
+            "x": "1.163399478",
+            "y": "1.045874289"
           },
           {
             "down": false,
-            "turn": "-0.541711055",
-            "x": "0.014360199",
-            "y": "0.680720130"
+            "turn": "0.754706226",
+            "x": "0.305799698",
+            "y": "0.830712074"
+          },
+          {
+            "down": true,
+            "turn": "0.754706227",
+            "x": "0.112641556",
+            "y": "1.534808789"
+          },
+          {
+            "down": true,
+            "turn": "0.754706228",
+            "x": "1.041752681",
+            "y": "1.767912403"
           },
           {
             "down": false,
-            "turn": "-0.541711056",
-            "x": "0.447598094",
-            "y": "1.535055958"
+            "turn": "0.754706225",
+            "x": "1.845129992",
+            "y": "0.341993800"
           },
           {
             "down": true,
-            "turn": "-0.541711056",
-            "x": "2.050964930",
-            "y": "1.206614565"
+            "turn": "0.754706225",
+            "x": "0.859829075",
+            "y": "0.310119307"
           },
           {
             "down": true,
-            "turn": "0.027148370",
-            "x": "1.619554851",
-            "y": "0.817666980"
+            "turn": "0.754706227",
+            "x": "0.317131186",
+            "y": "0.870449887"
           },
           {
             "down": true,
-            "turn": "0.027148370",
-            "x": "0.840645301",
-            "y": "0.775343537"
+            "turn": "0.754706229",
+            "x": "1.125818811",
+            "y": "0.914084589"
+          },
+          {
+            "down": true,
+            "turn": "0.754706229",
+            "x": "1.317209219",
+            "y": "1.585261733"
           },
           {
             "down": false,
-            "turn": "0.614124499",
-            "x": "1.568175906",
-            "y": "1.061523416"
-          },
-          {
-            "down": true,
-            "turn": "0.027148370",
-            "x": "0.956723881",
-            "y": "1.999123670"
-          },
-          {
-            "down": true,
-            "turn": "-0.541711056",
-            "x": "1.463256652",
-            "y": "0.389202870"
-          },
-          {
-            "down": true,
-            "turn": "0.614124499",
-            "x": "1.252475757",
-            "y": "1.775381578"
+            "turn": "0.754706227",
+            "x": "0.842608188",
+            "y": "0.249728264"
           },
           {
             "down": false,
-            "turn": "0.027148370",
-            "x": "0.319842139",
-            "y": "1.062825185"
+            "turn": "0.754706229",
+            "x": "2.044165264",
+            "y": "1.015088955"
+          },
+          {
+            "down": false,
+            "turn": "0.754706227",
+            "x": "1.010203227",
+            "y": "1.657273249"
           }
         ]
       }
@@ -557,8 +557,8 @@
         "n": 13
       },
       "objective": "minimize",
-      "scoreStored": "797352088",
-      "scoreDisplay": "0.797352088",
+      "scoreStored": "797352087",
+      "scoreDisplay": "0.797352087",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
@@ -572,89 +572,89 @@
         "source": "Maurizio Morandi's arrangement (August 2009), listed in Friedman's table as the largest covered-disc radius r = (40√3 − √165)/45 ≈ 1.254+ for n unit triangles; here it is converted in closed form by s = 1/r and shown rounded upward to fifteen places. The site reconstructed the same contact topology from the public raster, and its nine-decimal certificate verifies at 0.809264627; the gap from the continuous target remains explicit. Optimality is open",
         "url": "https://erich-friedman.github.io/packing/tricovcir/"
       },
-      "holder": "Codex",
+      "holder": "joegun",
       "method": "ai",
-      "recordedAt": "2026-10-19T05:05:30.124Z",
+      "recordedAt": "2026-11-30T20:08:41.345Z",
       "answer": {
-        "side": "0.797352088",
+        "side": "0.797352087",
         "triangles": [
           {
-            "down": true,
-            "turn": "0.000176470",
-            "x": "1.439653388",
-            "y": "1.992439604"
+            "down": false,
+            "turn": "0.021159311",
+            "x": "0.602363498",
+            "y": "-0.010008259"
           },
           {
             "down": false,
-            "turn": "0.577585588",
-            "x": "0.928868293",
-            "y": "1.654711354"
+            "turn": "0.021159311",
+            "x": "1.312296462",
+            "y": "0.012326041"
           },
           {
             "down": true,
-            "turn": "0.577585586",
-            "x": "0.883114069",
-            "y": "1.575398085"
+            "turn": "0.021159311",
+            "x": "0.927155158",
+            "y": "0.766534005"
           },
           {
             "down": true,
-            "turn": "0.577585587",
-            "x": "0.177326452",
-            "y": "1.575148982"
+            "turn": "0.021159311",
+            "x": "1.632311118",
+            "y": "0.796388602"
           },
           {
             "down": false,
-            "turn": "0.577585587",
-            "x": "1.199378629",
-            "y": "0.884982501"
-          },
-          {
-            "down": true,
-            "turn": "0.000176470",
-            "x": "0.119911549",
-            "y": "1.229865117"
-          },
-          {
-            "down": true,
-            "turn": "0.577585587",
-            "x": "1.510754385",
-            "y": "1.424740992"
+            "turn": "0.021159311",
+            "x": "1.009736360",
+            "y": "0.770030293"
           },
           {
             "down": false,
-            "turn": "0.577585587",
-            "x": "2.001238537",
-            "y": "0.734386897"
+            "turn": "0.021159311",
+            "x": "1.888955993",
+            "y": "0.807254324"
           },
           {
             "down": true,
-            "turn": "-0.577114999",
-            "x": "0.759349758",
-            "y": "0.956408690"
+            "turn": "0.021159311",
+            "x": "0.293747649",
+            "y": "0.890730833"
           },
           {
             "down": false,
-            "turn": "-0.577114999",
-            "x": "0.269353037",
-            "y": "0.265708543"
+            "turn": "0.021159311",
+            "x": "0.202265178",
+            "y": "0.886857686"
           },
           {
             "down": true,
-            "turn": "0.577585587",
-            "x": "1.158076303",
-            "y": "0.813386432"
+            "turn": "0.021159311",
+            "x": "1.423164970",
+            "y": "1.407034008"
           },
           {
             "down": false,
-            "turn": "0.577585587",
-            "x": "1.639651215",
-            "y": "0.123029194"
+            "turn": "0.021159311",
+            "x": "1.514647441",
+            "y": "1.410907154"
           },
           {
             "down": true,
-            "turn": "0.577585587",
-            "x": "0.713783276",
-            "y": "0.345162523"
+            "turn": "0.021159311",
+            "x": "0.620470791",
+            "y": "1.516341105"
+          },
+          {
+            "down": false,
+            "turn": "0.021159311",
+            "x": "0.537889588",
+            "y": "1.512844816"
+          },
+          {
+            "down": true,
+            "turn": "0.021159311",
+            "x": "1.044732152",
+            "y": "2.002789685"
           }
         ]
       }
@@ -910,8 +910,8 @@
         "n": 16
       },
       "objective": "minimize",
-      "scoreStored": "717981073",
-      "scoreDisplay": "0.717981073",
+      "scoreStored": "717981072",
+      "scoreDisplay": "0.717981072",
       "status": "matched",
       "settled": false,
       "recordStatus": "matched",
@@ -929,107 +929,107 @@
         "source": "Maurizio Morandi's arrangement (August 2009), listed in Friedman's table only as the truncated r = 1.392+; as a common side s = 1/r the true value lies between 0.717875089734386 and 0.718390804597702, and the upper end is shown. Inside the window is level; only below its lower end is ahead. The site reconstructed the same contact topology from the public raster, and its nine-decimal certificate verifies at 0.729117139 without pretending to be unpublished source coordinates. Optimality is open",
         "url": "https://erich-friedman.github.io/packing/tricovcir/"
       },
-      "holder": "Codex",
+      "holder": "joegun",
       "method": "ai",
-      "recordedAt": "2026-10-21T14:04:41.055Z",
+      "recordedAt": "2026-11-30T20:09:01.831Z",
       "answer": {
-        "side": "0.717981073",
+        "side": "0.717981072",
         "triangles": [
           {
             "down": false,
-            "turn": "-0.578251388",
-            "x": "1.133345357",
-            "y": "1.687873212"
+            "turn": "-0.437405245",
+            "x": "0.977294888",
+            "y": "1.700310659"
           },
           {
             "down": false,
-            "turn": "-0.578251391",
-            "x": "0.508917628",
-            "y": "1.689769235"
+            "turn": "-0.437405245",
+            "x": "0.368030764",
+            "y": "1.563523182"
           },
           {
             "down": true,
-            "turn": "-0.578251385",
-            "x": "1.804745163",
-            "y": "1.606474292"
+            "turn": "-0.437405245",
+            "x": "1.650010078",
+            "y": "1.770008275"
           },
           {
             "down": false,
-            "turn": "-0.578251383",
-            "x": "1.759036090",
-            "y": "0.984745636"
+            "turn": "-0.437405245",
+            "x": "1.743478744",
+            "y": "1.153648438"
           },
           {
             "down": true,
-            "turn": "-0.578251388",
-            "x": "1.179708454",
-            "y": "1.607318812"
-          },
-          {
-            "down": true,
-            "turn": "-0.000675574",
-            "x": "1.188110922",
-            "y": "1.296412252"
+            "turn": "-0.437405245",
+            "x": "1.040385629",
+            "y": "1.632060337"
           },
           {
             "down": false,
-            "turn": "-0.000675578",
-            "x": "0.375971689",
-            "y": "1.297509577"
+            "turn": "-0.437405245",
+            "x": "1.011152755",
+            "y": "0.987935169"
+          },
+          {
+            "down": true,
+            "turn": "-0.437405245",
+            "x": "0.431946333",
+            "y": "1.494380578"
           },
           {
             "down": false,
-            "turn": "0.576449856",
-            "x": "0.616345625",
-            "y": "0.986289592"
+            "turn": "-0.437405245",
+            "x": "0.278826767",
+            "y": "0.822221899"
           },
           {
             "down": true,
-            "turn": "0.576449855",
-            "x": "1.383654372",
-            "y": "1.013710414"
+            "turn": "-0.437405245",
+            "x": "1.721173233",
+            "y": "1.177778101"
           },
           {
             "down": true,
-            "turn": "0.576449855",
-            "x": "0.632814032",
-            "y": "1.014724914"
+            "turn": "-0.437405245",
+            "x": "0.988847245",
+            "y": "1.012064831"
           },
           {
             "down": false,
-            "turn": "-0.578251388",
-            "x": "0.820291546",
-            "y": "0.392681189"
+            "turn": "-0.437405245",
+            "x": "0.959614371",
+            "y": "0.367939663"
           },
           {
             "down": true,
-            "turn": "0.576449856",
-            "x": "-0.118026301",
-            "y": "1.015739412"
+            "turn": "-0.437405245",
+            "x": "0.256521256",
+            "y": "0.846351562"
           },
           {
             "down": false,
-            "turn": "-0.578251385",
-            "x": "0.195254837",
-            "y": "0.393525707"
+            "turn": "-0.437405245",
+            "x": "0.349989922",
+            "y": "0.229991725"
           },
           {
             "down": true,
-            "turn": "-0.578251387",
-            "x": "1.491082374",
-            "y": "0.310230769"
+            "turn": "-0.437405245",
+            "x": "1.631969236",
+            "y": "0.436476818"
           },
           {
             "down": true,
-            "turn": "-0.578251388",
-            "x": "0.866654643",
-            "y": "0.312126788"
+            "turn": "-0.437405245",
+            "x": "1.022705112",
+            "y": "0.299689341"
           },
           {
             "down": false,
-            "turn": "0.576449855",
-            "x": "1.803103351",
-            "y": "0.391353260"
+            "turn": "-0.437405245",
+            "x": "1.568053667",
+            "y": "0.505619422"
           }
         ]
       }
