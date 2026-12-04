@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-an-l",
-  "generatedAt": "2026-09-19T09:36:50.550Z",
+  "generatedAt": "2026-12-04T06:07:13.280Z",
   "instances": [
     {
       "instanceId": "p19-n4-v2",
@@ -63,10 +63,16 @@
       "objective": "maximize",
       "scoreStored": "1562500000000000000",
       "scoreDisplay": "1.25",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "1.25",
+        "kind": "proven",
+        "exact": "5/4",
+        "source": "Partition upper bound by 264.7 #210. HwaterB #40's five points attain 5/4.",
+        "url": "https://minmaxarena.com/proofs/spread-points-in-an-l-n5"
+      },
       "holder": "HwaterB",
       "method": "human",
       "recordedAt": "2026-08-29T05:07:32.969Z",
