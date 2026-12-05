@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/dominoes-in-square",
-  "generatedAt": "2026-12-04T06:07:20.107Z",
+  "generatedAt": "2026-12-05T14:31:11.680Z",
   "instances": [
     {
       "instanceId": "p90-n1-v1",
@@ -35,7 +35,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -70,7 +70,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -97,24 +97,20 @@
       "objective": "minimize",
       "scoreStored": "3000000003000000004",
       "scoreDisplay": "3.000000004",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "3",
-        "kind": "best",
-        "range": {
-          "lower": "3",
-          "upper": "3"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "3.000000004",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 3.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "3",
+        "proofScope": "continuous",
+        "source": "59.27% #210 split 3 dominoes into 6 unit squares to obtain the lower bound 3. A grid packing attains it.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -147,24 +143,20 @@
       "objective": "minimize",
       "scoreStored": "3000000003000000004",
       "scoreDisplay": "3.000000004",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "3",
-        "kind": "best",
-        "range": {
-          "lower": "3",
-          "upper": "3"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "3.000000004",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 3.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "3",
+        "proofScope": "continuous",
+        "source": "59.27% #210 split 4 dominoes into 8 unit squares to obtain the lower bound 3. A grid packing attains it.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -283,7 +275,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -330,24 +322,19 @@
       "objective": "minimize",
       "scoreStored": "4000000000000000000",
       "scoreDisplay": "4",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "4",
-        "kind": "best",
-        "range": {
-          "lower": "4",
-          "upper": "4"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "4",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 4.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "4",
+        "source": "59.27% #210 split 7 dominoes into 14 unit squares to obtain the lower bound 4. A grid packing attains it.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -412,7 +399,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -573,7 +560,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -663,7 +650,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -741,24 +728,19 @@
       "objective": "minimize",
       "scoreStored": "5000000000000000000",
       "scoreDisplay": "5",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "5",
-        "kind": "best",
-        "range": {
-          "lower": "5",
-          "upper": "5"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "5",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 5.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "5",
+        "source": "59.27% #210 split 12 dominoes into 24 unit squares to obtain the lower bound 5. A grid packing attains it.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -1086,7 +1068,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -1195,7 +1177,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -1292,24 +1274,20 @@
       "objective": "minimize",
       "scoreStored": "6000000024000000097",
       "scoreDisplay": "6.000000025",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "6",
-        "kind": "best",
-        "range": {
-          "lower": "6",
-          "upper": "6"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "6.000000025",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 6.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "6",
+        "proofScope": "continuous",
+        "source": "59.27% #210 split 17 dominoes into 34 unit squares to obtain the lower bound 6. A grid packing attains it.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -1424,7 +1402,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -1851,7 +1829,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -1999,7 +1977,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -2153,7 +2131,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -2296,24 +2274,20 @@
       "objective": "minimize",
       "scoreStored": "7000000042000000253",
       "scoreDisplay": "7.000000043",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "7",
-        "kind": "best",
-        "range": {
-          "lower": "7",
-          "upper": "7"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "7.000000043",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 7.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "7",
+        "proofScope": "continuous",
+        "source": "59.27% #210 split 24 dominoes into 48 unit squares to obtain the lower bound 7. A grid packing attains it.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -3049,7 +3023,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -3223,7 +3197,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -3402,7 +3376,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -3569,24 +3543,19 @@
       "objective": "minimize",
       "scoreStored": "8000000000000000000",
       "scoreDisplay": "8",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "8",
-        "kind": "best",
-        "range": {
-          "lower": "8",
-          "upper": "8"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "8",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 8.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "8",
+        "source": "59.27% #210 split 31 dominoes into 62 unit squares to obtain the lower bound 8. A grid packing attains it.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -3771,7 +3740,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -4679,7 +4648,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -4913,7 +4882,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -5152,7 +5121,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -5396,7 +5365,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {
@@ -5628,24 +5597,20 @@
       "objective": "minimize",
       "scoreStored": "9000000009000000010",
       "scoreDisplay": "9.00000001",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "9",
-        "kind": "best",
-        "range": {
-          "lower": "9",
-          "upper": "9"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "9.00000001",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 9.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "9",
+        "proofScope": "continuous",
+        "source": "59.27% #210 split 40 dominoes into 80 unit squares to obtain the lower bound 9. A grid packing attains it.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "placements": [
           {

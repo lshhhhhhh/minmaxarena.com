@@ -37,7 +37,7 @@ managed.
 
 ## The records
 
-77 problem families, 3013 sub-problems, 2783 still open.
+77 problem families, 3013 sub-problems, 2773 still open.
 `records/` holds today's snapshot of each family; the live files are at
 `https://minmaxarena.com/data/{slug}.json`, and the citable ones are the monthly frozen
 editions at `https://minmaxarena.com/data/editions/{YYYY-MM}/{slug}.json`, which never change
@@ -55,7 +55,7 @@ once published. Data is CC BY 4.0; see
 | [P08](https://minmaxarena.com/en/problems/circles-in-an-l) | Equal circles in an L | 15 | 14 | [json](records/circles-in-an-l.json) |
 | [P09](https://minmaxarena.com/en/problems/circles-in-a-semicircle) | Equal circles in a half-disc | 14 | 14 | [json](records/circles-in-a-semicircle.json) |
 | [P10](https://minmaxarena.com/en/problems/circles-in-a-cross) | Equal circles in a plus sign | 16 | 13 | [json](records/circles-in-a-cross.json) |
-| [P100](https://minmaxarena.com/en/problems/rectangle-free-matrices) | Rectangle-free binary matrices | 32 | 2 | [json](records/rectangle-free-matrices.json) |
+| [P100](https://minmaxarena.com/en/problems/rectangle-free-matrices) | Rectangle-free binary matrices | 32 | 1 | [json](records/rectangle-free-matrices.json) |
 | [P101](https://minmaxarena.com/en/problems/staircase-queens) | Three armies of queens on a staircase | 39 | 39 | [json](records/staircase-queens.json) |
 | [P11](https://minmaxarena.com/en/problems/circles-in-right-triangle) | Equal-circle packing in a right triangle | 11 | 8 | [json](records/circles-in-right-triangle.json) |
 | [P12](https://minmaxarena.com/en/problems/circles-in-rectangle) | Equal-circle packing in a 2:1 rectangle | 98 | 94 | [json](records/circles-in-rectangle.json) |
@@ -84,7 +84,7 @@ once published. Data is CC BY 4.0; see
 | [P55](https://minmaxarena.com/en/problems/optimal-quantization) | Optimal quantization in the unit square | 25 | 25 | [json](records/optimal-quantization.json) |
 | [P56](https://minmaxarena.com/en/problems/uniform-mesh) | The most uniform sampling mesh in the unit square | 36 | 29 | [json](records/uniform-mesh.json) |
 | [P57](https://minmaxarena.com/en/problems/sum-of-radii) | Sum of radii in the unit square | 30 | 29 | [json](records/sum-of-radii.json) |
-| [P58](https://minmaxarena.com/en/problems/heilbronn-in-equilateral) | The smallest triangle in an equilateral triangle | 10 | 8 | [json](records/heilbronn-in-equilateral.json) |
+| [P58](https://minmaxarena.com/en/problems/heilbronn-in-equilateral) | The smallest triangle in an equilateral triangle | 10 | 7 | [json](records/heilbronn-in-equilateral.json) |
 | [P59](https://minmaxarena.com/en/problems/l2-star-discrepancy) | Minimum L2-star discrepancy in the unit hypercube | 25 | 25 | [json](records/l2-star-discrepancy.json) |
 | [P60](https://minmaxarena.com/en/problems/line-packing) | Line packing in real projective space | 32 | 31 | [json](records/line-packing.json) |
 | [P61](https://minmaxarena.com/en/problems/complex-projective-packing) | Codebook packing in complex projective space | 25 | 24 | [json](records/complex-projective-packing.json) |
@@ -114,7 +114,7 @@ once published. Data is CC BY 4.0; see
 | [P87](https://minmaxarena.com/en/problems/circles-cover-disc) | Equal discs covering a disc | 90 | 80 | [json](records/circles-cover-disc.json) |
 | [P88](https://minmaxarena.com/en/problems/moving-sofa-zigzag) | The sofa in winding hallways | 10 | 10 | [json](records/moving-sofa-zigzag.json) |
 | [P89](https://minmaxarena.com/en/problems/tans-in-square) | Tans in a square | 24 | 18 | [json](records/tans-in-square.json) |
-| [P90](https://minmaxarena.com/en/problems/dominoes-in-square) | Dominoes in a square | 40 | 35 | [json](records/dominoes-in-square.json) |
+| [P90](https://minmaxarena.com/en/problems/dominoes-in-square) | Dominoes in a square | 40 | 27 | [json](records/dominoes-in-square.json) |
 | [P91](https://minmaxarena.com/en/problems/ells-in-square) | L's in a square | 40 | 37 | [json](records/ells-in-square.json) |
 | [P92](https://minmaxarena.com/en/problems/circles-in-disc-radii) | Sum of radii in the unit circle | 50 | 48 | [json](records/circles-in-disc-radii.json) |
 | [P93](https://minmaxarena.com/en/problems/circles-in-triangle-radii) | Sum of radii in the equilateral triangle | 50 | 38 | [json](records/circles-in-triangle-radii.json) |

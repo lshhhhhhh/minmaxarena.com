@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/heilbronn-in-equilateral",
-  "generatedAt": "2026-12-04T06:07:15.170Z",
+  "generatedAt": "2026-12-05T14:31:08.691Z",
   "instances": [
     {
       "instanceId": "p58-n5-v1",
@@ -119,44 +119,50 @@
         "n": 7
       },
       "objective": "maximize",
-      "scoreStored": "84196914001727167",
-      "scoreDisplay": "0.0420984570008635835",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
-      "holder": "Joost de Winter",
-      "method": "ai",
-      "recordedAt": "2026-11-01T11:44:49.124Z",
+      "scoreStored": "84196914256820423",
+      "scoreDisplay": "0.0420984571284102115",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.0420984571284102115",
+        "kind": "proven",
+        "exact": "7√3/288",
+        "source": "Zeng and Chen proved 7/72 for a triangle of unit area. Scaling by the container area √3/4 gives 7√3/288, attained by the exact certificate. Reference and coordinates supplied by joegun #353.",
+        "url": "https://doi.org/10.1007/978-3-030-26831-2_30"
+      },
+      "holder": null,
+      "method": "human",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "points": [
           [
-            "0.916666665",
-            "0.144337570"
+            "1/6",
+            "0"
           ],
           [
-            "0.416666665",
-            "0.721687833"
+            "3/4",
+            "0"
           ],
           [
-            "0.166666668",
-            "0.000000000"
+            "1/8",
+            "√3/8"
           ],
           [
-            "0.500000000",
-            "0.288675135"
+            "11/12",
+            "√3/12"
           ],
           [
-            "0.624999999",
-            "0.649519054"
+            "5/12",
+            "5√3/12"
           ],
           [
-            "0.750000003",
-            "0.000000000"
+            "5/8",
+            "3√3/8"
           ],
           [
-            "0.124999999",
-            "0.216506349"
+            "1/2",
+            "√3/6"
           ]
         ]
       }
@@ -356,7 +362,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-03T15:02:01.293Z",
+      "recordedAt": "2026-12-04T14:11:40.856Z",
       "answer": {
         "points": [
           [
