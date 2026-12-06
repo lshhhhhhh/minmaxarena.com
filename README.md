@@ -37,7 +37,7 @@ managed.
 
 ## The records
 
-77 problem families, 3013 sub-problems, 2773 still open.
+78 problem families, 3062 sub-problems, 2810 still open.
 `records/` holds today's snapshot of each family; the live files are at
 `https://minmaxarena.com/data/{slug}.json`, and the citable ones are the monthly frozen
 editions at `https://minmaxarena.com/data/editions/{YYYY-MM}/{slug}.json`, which never change
@@ -53,15 +53,16 @@ once published. Data is CC BY 4.0; see
 | [P05](https://minmaxarena.com/en/problems/tilted-squares-in-circle) | Tilted equal squares in a circle | 38 | 33 | [json](records/tilted-squares-in-circle.json) |
 | [P06](https://minmaxarena.com/en/problems/graduated-circles-in-circle) | Packing circles of radius 1,2,…,n into a circle | 200 | 196 | [json](records/graduated-circles-in-circle.json) |
 | [P08](https://minmaxarena.com/en/problems/circles-in-an-l) | Equal circles in an L | 15 | 14 | [json](records/circles-in-an-l.json) |
-| [P09](https://minmaxarena.com/en/problems/circles-in-a-semicircle) | Equal circles in a half-disc | 14 | 14 | [json](records/circles-in-a-semicircle.json) |
+| [P09](https://minmaxarena.com/en/problems/circles-in-a-semicircle) | Equal circles in a half-disc | 14 | 13 | [json](records/circles-in-a-semicircle.json) |
 | [P10](https://minmaxarena.com/en/problems/circles-in-a-cross) | Equal circles in a plus sign | 16 | 13 | [json](records/circles-in-a-cross.json) |
 | [P100](https://minmaxarena.com/en/problems/rectangle-free-matrices) | Rectangle-free binary matrices | 32 | 1 | [json](records/rectangle-free-matrices.json) |
 | [P101](https://minmaxarena.com/en/problems/staircase-queens) | Three armies of queens on a staircase | 39 | 39 | [json](records/staircase-queens.json) |
+| [P102](https://minmaxarena.com/en/problems/single-deletion-autocorrelation) | Low autocorrelation after one deletion | 49 | 41 | [json](records/single-deletion-autocorrelation.json) |
 | [P11](https://minmaxarena.com/en/problems/circles-in-right-triangle) | Equal-circle packing in a right triangle | 11 | 8 | [json](records/circles-in-right-triangle.json) |
-| [P12](https://minmaxarena.com/en/problems/circles-in-rectangle) | Equal-circle packing in a 2:1 rectangle | 98 | 94 | [json](records/circles-in-rectangle.json) |
+| [P12](https://minmaxarena.com/en/problems/circles-in-rectangle) | Equal-circle packing in a 2:1 rectangle | 98 | 93 | [json](records/circles-in-rectangle.json) |
 | [P13](https://minmaxarena.com/en/problems/graduated-circles-in-square) | Packing circles of radius 1,2,…,n into a square | 99 | 95 | [json](records/graduated-circles-in-square.json) |
 | [P16](https://minmaxarena.com/en/problems/spread-points-in-triangle) | Spreading points in a right triangle | 97 | 93 | [json](records/spread-points-in-triangle.json) |
-| [P17](https://minmaxarena.com/en/problems/spread-points-in-rectangle) | Spreading points in a rectangle | 17 | 14 | [json](records/spread-points-in-rectangle.json) |
+| [P17](https://minmaxarena.com/en/problems/spread-points-in-rectangle) | Spreading points in a rectangle | 17 | 13 | [json](records/spread-points-in-rectangle.json) |
 | [P18](https://minmaxarena.com/en/problems/tilted-squares-in-square) | Tilted equal squares in the unit square | 28 | 22 | [json](records/tilted-squares-in-square.json) |
 | [P19](https://minmaxarena.com/en/problems/spread-points-in-an-l) | Spreading points in an L | 17 | 14 | [json](records/spread-points-in-an-l.json) |
 | [P20](https://minmaxarena.com/en/problems/spread-points-in-a-semicircle) | Spreading points in a half-disc | 15 | 14 | [json](records/spread-points-in-a-semicircle.json) |
@@ -72,7 +73,7 @@ once published. Data is CC BY 4.0; see
 | [P26](https://minmaxarena.com/en/problems/heilbronn-in-a-semicircle) | The smallest triangle in a half-disc | 10 | 10 | [json](records/heilbronn-in-a-semicircle.json) |
 | [P28](https://minmaxarena.com/en/problems/heilbronn-in-an-annulus) | The smallest triangle in an annulus | 10 | 10 | [json](records/heilbronn-in-an-annulus.json) |
 | [P29](https://minmaxarena.com/en/problems/heilbronn-in-triangle) | Heilbronn's problem in a triangle | 6 | 4 | [json](records/heilbronn-in-triangle.json) |
-| [P30](https://minmaxarena.com/en/problems/circles-in-a-quadrant) | Equal circles in a quadrant | 14 | 14 | [json](records/circles-in-a-quadrant.json) |
+| [P30](https://minmaxarena.com/en/problems/circles-in-a-quadrant) | Equal circles in a quadrant | 14 | 13 | [json](records/circles-in-a-quadrant.json) |
 | [P31](https://minmaxarena.com/en/problems/spread-points-in-a-quadrant) | Spreading points in a quadrant | 15 | 14 | [json](records/spread-points-in-a-quadrant.json) |
 | [P32](https://minmaxarena.com/en/problems/heilbronn-in-a-quadrant) | The smallest triangle in a quadrant | 10 | 10 | [json](records/heilbronn-in-a-quadrant.json) |
 | [P33](https://minmaxarena.com/en/problems/riesz-energy-in-a-square) | Riesz 2-energy in a square | 20 | 20 | [json](records/riesz-energy-in-a-square.json) |

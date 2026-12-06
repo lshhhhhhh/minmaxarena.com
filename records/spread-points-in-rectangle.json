@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-rectangle",
-  "generatedAt": "2026-11-13T13:14:39.233Z",
+  "generatedAt": "2026-12-06T14:31:56.737Z",
   "instances": [
     {
       "instanceId": "p17-n4-v2",
@@ -212,48 +212,54 @@
         "n": 8
       },
       "objective": "maximize",
-      "scoreStored": "521604937506172840",
-      "scoreDisplay": "0.722222221",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
-      "holder": "deeppig",
+      "scoreStored": "521604938271604938",
+      "scoreDisplay": "0.722222222",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.722222222",
+        "kind": "proven",
+        "exact": "13/18",
+        "source": "59.27% #210 extended the six-point strip argument to eight points. Four staggered columns attain the bound.",
+        "url": "https://minmaxarena.com/proofs/rectangle-eight-point-strips"
+      },
+      "holder": null,
       "method": "human",
-      "recordedAt": "2026-09-01T03:42:33.952Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "points": [
           [
-            "0.000000000",
-            "0.000000000"
+            "0",
+            "0"
           ],
           [
-            "0.000000000",
-            "0.722222222"
+            "2/3",
+            "5/18"
           ],
           [
-            "0.666666667",
-            "0.277777778"
+            "4/3",
+            "0"
           ],
           [
-            "0.666666667",
-            "1.000000000"
+            "2",
+            "5/18"
           ],
           [
-            "1.333333333",
-            "0.000000000"
+            "0",
+            "13/18"
           ],
           [
-            "1.333333333",
-            "0.722222222"
+            "2/3",
+            "1"
           ],
           [
-            "2.000000000",
-            "0.277777778"
+            "4/3",
+            "13/18"
           ],
           [
-            "2.000000000",
-            "1.000000000"
+            "2",
+            "1"
           ]
         ]
       }

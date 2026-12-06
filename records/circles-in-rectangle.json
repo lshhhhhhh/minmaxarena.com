@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-rectangle",
-  "generatedAt": "2026-12-05T14:31:07.110Z",
+  "generatedAt": "2026-12-06T14:31:56.530Z",
   "instances": [
     {
       "instanceId": "p12-n3-v1",
@@ -32,7 +32,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -71,7 +71,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -114,7 +114,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -161,7 +161,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -263,62 +263,55 @@
       "objective": "maximize",
       "scoreStored": "250000000",
       "scoreDisplay": "0.25",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.25",
-        "kind": "best",
-        "range": {
-          "lower": "0.249999999999999999999999999999",
-          "upper": "0.250000000000000000000000000001"
-        },
+        "kind": "proven",
         "exact": "1/4",
-        "precision": "rounded",
-        "publishedDisplay": "0.125",
-        "publishedMetric": "the radius in Packomania's 1 × 0.5 rectangle table (this problem's rectangle is that one doubled, and so is the radius)",
-        "source": "Packomania's crc table, compiled by Eckard Specht, keeps the best known packings of equal circles in a 1 × 0.5 rectangle; this problem's 2 × 1 rectangle is that one doubled, so the radius is twice the table's. The table cites Eckard Specht (1999–2010) for this row. It does not mark this row proved",
-        "url": "https://www.packomania.com/crc_500/crc.html"
+        "source": "59.27% #210 proved the four-by-two grid optimal. Packomania previously listed a packing at this radius by Eckard Specht.",
+        "url": "https://minmaxarena.com/proofs/rectangle-eight-point-strips"
       },
-      "holder": "SneakyZero",
+      "holder": null,
       "method": "human",
-      "recordedAt": "2026-08-24T22:46:21.496Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
-            "0.250000000",
-            "0.750000000"
+            "0.25",
+            "0.25"
           ],
           [
-            "0.250000000",
-            "0.250000000"
+            "0.75",
+            "0.25"
           ],
           [
-            "0.750000000",
-            "0.750000000"
+            "1.25",
+            "0.25"
           ],
           [
-            "0.750000000",
-            "0.250000000"
+            "1.75",
+            "0.25"
           ],
           [
-            "1.250000000",
-            "0.750000000"
+            "0.25",
+            "0.75"
           ],
           [
-            "1.250000000",
-            "0.250000000"
+            "0.75",
+            "0.75"
           ],
           [
-            "1.750000000",
-            "0.750000000"
+            "1.25",
+            "0.75"
           ],
           [
-            "1.750000000",
-            "0.250000000"
+            "1.75",
+            "0.75"
           ]
         ],
-        "radius": "0.250000000"
+        "radius": "0.25"
       }
     },
     {

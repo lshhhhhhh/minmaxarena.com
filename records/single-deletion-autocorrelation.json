@@ -1,0 +1,1044 @@
+{
+  "problem": "single-deletion-autocorrelation",
+  "code": "P102",
+  "title": "删一位后的低自相关序列",
+  "titleEn": "Low autocorrelation after one deletion",
+  "objective": "minimize",
+  "scoreLabel": "最坏删除能量",
+  "scoreLabelEn": "worst deletion energy",
+  "verifierVersion": "1.0.0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseName": "CC BY 4.0",
+  "source": "https://minmaxarena.com/problems/single-deletion-autocorrelation",
+  "generatedAt": "2026-12-06T14:31:59.927Z",
+  "instances": [
+    {
+      "instanceId": "p102-n32-v1",
+      "name": "n = 32",
+      "parameters": {
+        "n": 32
+      },
+      "objective": "minimize",
+      "scoreStored": "195",
+      "scoreDisplay": "195",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "195",
+        "kind": "proven",
+        "exact": "195",
+        "source": "Exhaustive proof by joegun #353, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n32-n39"
+      },
+      "holder": null,
+      "method": "human",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "answer": {
+        "sequence": "10101010000000011110000110011001"
+      }
+    },
+    {
+      "instanceId": "p102-n33-v1",
+      "name": "n = 33",
+      "parameters": {
+        "n": 33
+      },
+      "objective": "minimize",
+      "scoreStored": "204",
+      "scoreDisplay": "204",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "204",
+        "kind": "proven",
+        "exact": "204",
+        "source": "Exhaustive proof by joegun #353, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n32-n39"
+      },
+      "holder": null,
+      "method": "human",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "answer": {
+        "sequence": "101010100000000011110000110011001"
+      }
+    },
+    {
+      "instanceId": "p102-n34-v1",
+      "name": "n = 34",
+      "parameters": {
+        "n": 34
+      },
+      "objective": "minimize",
+      "scoreStored": "216",
+      "scoreDisplay": "216",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "216",
+        "kind": "proven",
+        "exact": "216",
+        "source": "Exhaustive proof by joegun #353, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n32-n39"
+      },
+      "holder": null,
+      "method": "human",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "answer": {
+        "sequence": "1010100110011000111100001011111111"
+      }
+    },
+    {
+      "instanceId": "p102-n35-v1",
+      "name": "n = 35",
+      "parameters": {
+        "n": 35
+      },
+      "objective": "minimize",
+      "scoreStored": "233",
+      "scoreDisplay": "233",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "233",
+        "kind": "proven",
+        "exact": "233",
+        "source": "Exhaustive proof by joegun #353, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n32-n39"
+      },
+      "holder": null,
+      "method": "human",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "answer": {
+        "sequence": "10110101010000000011110000110011001"
+      }
+    },
+    {
+      "instanceId": "p102-n36-v1",
+      "name": "n = 36",
+      "parameters": {
+        "n": 36
+      },
+      "objective": "minimize",
+      "scoreStored": "245",
+      "scoreDisplay": "245",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "245",
+        "kind": "proven",
+        "exact": "245",
+        "source": "Exhaustive proof by joegun #353, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n32-n39"
+      },
+      "holder": null,
+      "method": "human",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "answer": {
+        "sequence": "101100110011110000111101010000000010"
+      }
+    },
+    {
+      "instanceId": "p102-n37-v1",
+      "name": "n = 37",
+      "parameters": {
+        "n": 37
+      },
+      "objective": "minimize",
+      "scoreStored": "262",
+      "scoreDisplay": "262",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "262",
+        "kind": "proven",
+        "exact": "262",
+        "source": "Exhaustive proof by joegun #353, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n32-n39"
+      },
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T04:06:59.708Z",
+      "answer": {
+        "sequence": "1010101000011110000000001001100111001"
+      }
+    },
+    {
+      "instanceId": "p102-n38-v1",
+      "name": "n = 38",
+      "parameters": {
+        "n": 38
+      },
+      "objective": "minimize",
+      "scoreStored": "282",
+      "scoreDisplay": "282",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "282",
+        "kind": "proven",
+        "exact": "282",
+        "source": "Exhaustive proof by joegun #353, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n32-n39"
+      },
+      "holder": null,
+      "method": "human",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "answer": {
+        "sequence": "10101010110011001111111110110000111100"
+      }
+    },
+    {
+      "instanceId": "p102-n39-v1",
+      "name": "n = 39",
+      "parameters": {
+        "n": 39
+      },
+      "objective": "minimize",
+      "scoreStored": "295",
+      "scoreDisplay": "295",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "295",
+        "kind": "proven",
+        "exact": "295",
+        "source": "Exhaustive proof by joegun #353, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n32-n39"
+      },
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T04:08:38.678Z",
+      "answer": {
+        "sequence": "111111111000011110010101011001100110101"
+      }
+    },
+    {
+      "instanceId": "p102-n40-v1",
+      "name": "n = 40",
+      "parameters": {
+        "n": 40
+      },
+      "objective": "minimize",
+      "scoreStored": "299",
+      "scoreDisplay": "299",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T05:48:50.459Z",
+      "answer": {
+        "sequence": "0000000000111100001101010100110011001010"
+      }
+    },
+    {
+      "instanceId": "p102-n41-v1",
+      "name": "n = 41",
+      "parameters": {
+        "n": 41
+      },
+      "objective": "minimize",
+      "scoreStored": "316",
+      "scoreDisplay": "316",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T04:09:15.962Z",
+      "answer": {
+        "sequence": "00000000011110000110101010011100110011010"
+      }
+    },
+    {
+      "instanceId": "p102-n42-v1",
+      "name": "n = 42",
+      "parameters": {
+        "n": 42
+      },
+      "objective": "minimize",
+      "scoreStored": "320",
+      "scoreDisplay": "320",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T04:09:34.375Z",
+      "answer": {
+        "sequence": "010101011111101111000011110110000110011001"
+      }
+    },
+    {
+      "instanceId": "p102-n43-v1",
+      "name": "n = 43",
+      "parameters": {
+        "n": 43
+      },
+      "objective": "minimize",
+      "scoreStored": "349",
+      "scoreDisplay": "349",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T04:09:52.963Z",
+      "answer": {
+        "sequence": "1011010000010111111101011110001110011001101"
+      }
+    },
+    {
+      "instanceId": "p102-n44-v1",
+      "name": "n = 44",
+      "parameters": {
+        "n": 44
+      },
+      "objective": "minimize",
+      "scoreStored": "361",
+      "scoreDisplay": "361",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T05:25:05.900Z",
+      "answer": {
+        "sequence": "10010011010000111100000000010101011100111001"
+      }
+    },
+    {
+      "instanceId": "p102-n45-v1",
+      "name": "n = 45",
+      "parameters": {
+        "n": 45
+      },
+      "objective": "minimize",
+      "scoreStored": "374",
+      "scoreDisplay": "374",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T04:10:29.124Z",
+      "answer": {
+        "sequence": "100100110100001111000000000101010111001110011"
+      }
+    },
+    {
+      "instanceId": "p102-n46-v1",
+      "name": "n = 46",
+      "parameters": {
+        "n": 46
+      },
+      "objective": "minimize",
+      "scoreStored": "394",
+      "scoreDisplay": "394",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T04:10:47.540Z",
+      "answer": {
+        "sequence": "0101011100110001100000010000001111100100100101"
+      }
+    },
+    {
+      "instanceId": "p102-n47-v1",
+      "name": "n = 47",
+      "parameters": {
+        "n": 47
+      },
+      "objective": "minimize",
+      "scoreStored": "411",
+      "scoreDisplay": "411",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T05:23:27.720Z",
+      "answer": {
+        "sequence": "01011011011000001111110111111001100011000101010"
+      }
+    },
+    {
+      "instanceId": "p102-n48-v1",
+      "name": "n = 48",
+      "parameters": {
+        "n": 48
+      },
+      "objective": "minimize",
+      "scoreStored": "423",
+      "scoreDisplay": "423",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T05:23:58.417Z",
+      "answer": {
+        "sequence": "101010001110001111010000100111011001001001000000"
+      }
+    },
+    {
+      "instanceId": "p102-n49-v1",
+      "name": "n = 49",
+      "parameters": {
+        "n": 49
+      },
+      "objective": "minimize",
+      "scoreStored": "432",
+      "scoreDisplay": "432",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T05:24:31.213Z",
+      "answer": {
+        "sequence": "1011001001100111001010011110000111101010100000000"
+      }
+    },
+    {
+      "instanceId": "p102-n50-v1",
+      "name": "n = 50",
+      "parameters": {
+        "n": 50
+      },
+      "objective": "minimize",
+      "scoreStored": "456",
+      "scoreDisplay": "456",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T04:13:57.847Z",
+      "answer": {
+        "sequence": "11111111101010100001111000011010110001100110110010"
+      }
+    },
+    {
+      "instanceId": "p102-n51-v1",
+      "name": "n = 51",
+      "parameters": {
+        "n": 51
+      },
+      "objective": "minimize",
+      "scoreStored": "473",
+      "scoreDisplay": "473",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T05:18:22.264Z",
+      "answer": {
+        "sequence": "010101110001111100111011110110110110010000001011110"
+      }
+    },
+    {
+      "instanceId": "p102-n52-v1",
+      "name": "n = 52",
+      "parameters": {
+        "n": 52
+      },
+      "objective": "minimize",
+      "scoreStored": "489",
+      "scoreDisplay": "489",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T05:17:53.274Z",
+      "answer": {
+        "sequence": "1011011011001100111011110000000111100011110101110101"
+      }
+    },
+    {
+      "instanceId": "p102-n53-v1",
+      "name": "n = 53",
+      "parameters": {
+        "n": 53
+      },
+      "objective": "minimize",
+      "scoreStored": "514",
+      "scoreDisplay": "514",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T07:26:05.761Z",
+      "answer": {
+        "sequence": "00110011000100101101101000000000101010100011110001111"
+      }
+    },
+    {
+      "instanceId": "p102-n54-v1",
+      "name": "n = 54",
+      "parameters": {
+        "n": 54
+      },
+      "objective": "minimize",
+      "scoreStored": "522",
+      "scoreDisplay": "522",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T05:16:49.506Z",
+      "answer": {
+        "sequence": "010101011111000011110101100000000001100011001100100100"
+      }
+    },
+    {
+      "instanceId": "p102-n55-v1",
+      "name": "n = 55",
+      "parameters": {
+        "n": 55
+      },
+      "objective": "minimize",
+      "scoreStored": "527",
+      "scoreDisplay": "527",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T05:16:23.773Z",
+      "answer": {
+        "sequence": "0011100111001000000000011110000101101100100110101010100"
+      }
+    },
+    {
+      "instanceId": "p102-n56-v1",
+      "name": "n = 56",
+      "parameters": {
+        "n": 56
+      },
+      "objective": "minimize",
+      "scoreStored": "555",
+      "scoreDisplay": "555",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T07:02:30.568Z",
+      "answer": {
+        "sequence": "10011000110010010010100001010100000111000011111111100000"
+      }
+    },
+    {
+      "instanceId": "p102-n57-v1",
+      "name": "n = 57",
+      "parameters": {
+        "n": 57
+      },
+      "objective": "minimize",
+      "scoreStored": "568",
+      "scoreDisplay": "568",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T05:14:57.288Z",
+      "answer": {
+        "sequence": "010010011011001100011000110101111000011110000000000101010"
+      }
+    },
+    {
+      "instanceId": "p102-n58-v1",
+      "name": "n = 58",
+      "parameters": {
+        "n": 58
+      },
+      "objective": "minimize",
+      "scoreStored": "576",
+      "scoreDisplay": "576",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T06:51:57.453Z",
+      "answer": {
+        "sequence": "0011101111100110011111110010001010000011110010110100101010"
+      }
+    },
+    {
+      "instanceId": "p102-n59-v1",
+      "name": "n = 59",
+      "parameters": {
+        "n": 59
+      },
+      "objective": "minimize",
+      "scoreStored": "621",
+      "scoreDisplay": "621",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T07:04:02.065Z",
+      "answer": {
+        "sequence": "10101010100101111000011111000110001100000000001101101100100"
+      }
+    },
+    {
+      "instanceId": "p102-n60-v1",
+      "name": "n = 60",
+      "parameters": {
+        "n": 60
+      },
+      "objective": "minimize",
+      "scoreStored": "625",
+      "scoreDisplay": "625",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T06:53:12.212Z",
+      "answer": {
+        "sequence": "110011001100111000111100101101101011111010101111110100000010"
+      }
+    },
+    {
+      "instanceId": "p102-n61-v1",
+      "name": "n = 61",
+      "parameters": {
+        "n": 61
+      },
+      "objective": "minimize",
+      "scoreStored": "646",
+      "scoreDisplay": "646",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T06:51:25.587Z",
+      "answer": {
+        "sequence": "1010101010111100011111100011000110000000000110110110001001001"
+      }
+    },
+    {
+      "instanceId": "p102-n62-v1",
+      "name": "n = 62",
+      "parameters": {
+        "n": 62
+      },
+      "objective": "minimize",
+      "scoreStored": "682",
+      "scoreDisplay": "682",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T06:57:17.876Z",
+      "answer": {
+        "sequence": "11010001001101100110001100010101111100001101001011010111111111"
+      }
+    },
+    {
+      "instanceId": "p102-n63-v1",
+      "name": "n = 63",
+      "parameters": {
+        "n": 63
+      },
+      "objective": "minimize",
+      "scoreStored": "699",
+      "scoreDisplay": "699",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:28:30.739Z",
+      "answer": {
+        "sequence": "000000111110000000010000110011100111101001110010011001001010101"
+      }
+    },
+    {
+      "instanceId": "p102-n64-v1",
+      "name": "n = 64",
+      "parameters": {
+        "n": 64
+      },
+      "objective": "minimize",
+      "scoreStored": "723",
+      "scoreDisplay": "723",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:28:49.118Z",
+      "answer": {
+        "sequence": "0100101010101111111111110000011111010011001100110001110001101001"
+      }
+    },
+    {
+      "instanceId": "p102-n65-v1",
+      "name": "n = 65",
+      "parameters": {
+        "n": 65
+      },
+      "objective": "minimize",
+      "scoreStored": "736",
+      "scoreDisplay": "736",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "NUE_13",
+      "method": "ai",
+      "recordedAt": "2026-12-06T07:30:20.818Z",
+      "answer": {
+        "sequence": "10001100110011000011100001111110000000000010010010010110101010101"
+      }
+    },
+    {
+      "instanceId": "p102-n66-v1",
+      "name": "n = 66",
+      "parameters": {
+        "n": 66
+      },
+      "objective": "minimize",
+      "scoreStored": "752",
+      "scoreDisplay": "752",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-06T07:07:24.701Z",
+      "answer": {
+        "sequence": "110001100110011000011100001111110000000000010010010010110101010101"
+      }
+    },
+    {
+      "instanceId": "p102-n67-v1",
+      "name": "n = 67",
+      "parameters": {
+        "n": 67
+      },
+      "objective": "minimize",
+      "scoreStored": "777",
+      "scoreDisplay": "777",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:29:07.532Z",
+      "answer": {
+        "sequence": "0101010101110011100011000100110011111101111110000111111010010010010"
+      }
+    },
+    {
+      "instanceId": "p102-n68-v1",
+      "name": "n = 68",
+      "parameters": {
+        "n": 68
+      },
+      "objective": "minimize",
+      "scoreStored": "785",
+      "scoreDisplay": "785",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:29:25.786Z",
+      "answer": {
+        "sequence": "00101101001011111000011100001000011111111101010101110111100110011001"
+      }
+    },
+    {
+      "instanceId": "p102-n69-v1",
+      "name": "n = 69",
+      "parameters": {
+        "n": 69
+      },
+      "objective": "minimize",
+      "scoreStored": "814",
+      "scoreDisplay": "814",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "NUE_13",
+      "method": "ai",
+      "recordedAt": "2026-12-06T07:07:22.391Z",
+      "answer": {
+        "sequence": "101010100000010000001001111100011110000100101101101000001100111001100"
+      }
+    },
+    {
+      "instanceId": "p102-n70-v1",
+      "name": "n = 70",
+      "parameters": {
+        "n": 70
+      },
+      "objective": "minimize",
+      "scoreStored": "846",
+      "scoreDisplay": "846",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:29:44.308Z",
+      "answer": {
+        "sequence": "0100110011011011000100001001111011111001111011110000111110000101010101"
+      }
+    },
+    {
+      "instanceId": "p102-n71-v1",
+      "name": "n = 71",
+      "parameters": {
+        "n": 71
+      },
+      "objective": "minimize",
+      "scoreStored": "871",
+      "scoreDisplay": "871",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:33:44.745Z",
+      "answer": {
+        "sequence": "01010101010010100111001110011001001100000000001101101100001111000011111"
+      }
+    },
+    {
+      "instanceId": "p102-n72-v1",
+      "name": "n = 72",
+      "parameters": {
+        "n": 72
+      },
+      "objective": "minimize",
+      "scoreStored": "887",
+      "scoreDisplay": "887",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:30:02.659Z",
+      "answer": {
+        "sequence": "001110011100111111000000111111011111100111110011010010010010010101010101"
+      }
+    },
+    {
+      "instanceId": "p102-n73-v1",
+      "name": "n = 73",
+      "parameters": {
+        "n": 73
+      },
+      "objective": "minimize",
+      "scoreStored": "912",
+      "scoreDisplay": "912",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:30:20.978Z",
+      "answer": {
+        "sequence": "0101010101001011011010011111111000000001000011100000110000110011001100110"
+      }
+    },
+    {
+      "instanceId": "p102-n74-v1",
+      "name": "n = 74",
+      "parameters": {
+        "n": 74
+      },
+      "objective": "minimize",
+      "scoreStored": "940",
+      "scoreDisplay": "940",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:30:39.275Z",
+      "answer": {
+        "sequence": "01010101010010010010010000000000011111101000011110001101100110011000111001"
+      }
+    },
+    {
+      "instanceId": "p102-n75-v1",
+      "name": "n = 75",
+      "parameters": {
+        "n": 75
+      },
+      "objective": "minimize",
+      "scoreStored": "949",
+      "scoreDisplay": "949",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "qiboqi",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:07:51.666Z",
+      "answer": {
+        "sequence": "100110011001001100001100001110000000110000000111111110110100101101010101010"
+      }
+    },
+    {
+      "instanceId": "p102-n76-v1",
+      "name": "n = 76",
+      "parameters": {
+        "n": 76
+      },
+      "objective": "minimize",
+      "scoreStored": "969",
+      "scoreDisplay": "969",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:31:11.374Z",
+      "answer": {
+        "sequence": "0101010101000000111110000001000000101101001111001111000110100110011000110011"
+      }
+    },
+    {
+      "instanceId": "p102-n77-v1",
+      "name": "n = 77",
+      "parameters": {
+        "n": 77
+      },
+      "objective": "minimize",
+      "scoreStored": "1014",
+      "scoreDisplay": "1014",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:31:29.632Z",
+      "answer": {
+        "sequence": "10101010111101010010110111100000000000011000011110000110011000011011001100110"
+      }
+    },
+    {
+      "instanceId": "p102-n78-v1",
+      "name": "n = 78",
+      "parameters": {
+        "n": 78
+      },
+      "objective": "minimize",
+      "scoreStored": "1018",
+      "scoreDisplay": "1018",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:31:48.438Z",
+      "answer": {
+        "sequence": "001010101010000100001111000110000001111100010001100000000110011011011011011010"
+      }
+    },
+    {
+      "instanceId": "p102-n79-v1",
+      "name": "n = 79",
+      "parameters": {
+        "n": 79
+      },
+      "objective": "minimize",
+      "scoreStored": "1035",
+      "scoreDisplay": "1035",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:32:06.724Z",
+      "answer": {
+        "sequence": "1010101010111101111000110001111111111110011001100110000001111000001101101101101"
+      }
+    },
+    {
+      "instanceId": "p102-n80-v1",
+      "name": "n = 80",
+      "parameters": {
+        "n": 80
+      },
+      "objective": "minimize",
+      "scoreStored": "1059",
+      "scoreDisplay": "1059",
+      "status": "open",
+      "settled": false,
+      "recordStatus": "open",
+      "knownBest": null,
+      "holder": "joegun",
+      "method": "ai",
+      "recordedAt": "2026-12-06T08:32:24.950Z",
+      "answer": {
+        "sequence": "01010101010000100001110011100000000000011001100110011111100001111100100100100101"
+      }
+    }
+  ]
+}

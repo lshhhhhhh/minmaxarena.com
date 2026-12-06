@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-semicircle",
-  "generatedAt": "2026-12-05T14:31:06.851Z",
+  "generatedAt": "2026-12-06T14:31:56.132Z",
   "instances": [
     {
       "instanceId": "p09-n3-v2",
@@ -21,34 +21,35 @@
       "objective": "maximize",
       "scoreStored": "333333333",
       "scoreDisplay": "0.333333333",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.333333333",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/csc/csc.html"
+        "kind": "proven",
+        "exact": "1/3",
+        "source": "Two rectangles of diagonal 2/3 cover the possible centers.",
+        "url": "https://minmaxarena.com/proofs/circles-in-a-semicircle-n3"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
-            "0.422649731",
-            "0.333333333"
+            "1-sqrt(3)/3",
+            "1/3"
           ],
           [
-            "1.577350269",
-            "0.333333333"
+            "1+sqrt(3)/3",
+            "1/3"
           ],
           [
             "1",
-            "0.666666667"
+            "2/3"
           ]
         ],
-        "radius": "0.333333333"
+        "radius": "1/3"
       }
     },
     {
@@ -71,7 +72,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -114,7 +115,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -214,7 +215,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -269,7 +270,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -328,7 +329,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -460,7 +461,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -533,7 +534,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -608,7 +609,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [

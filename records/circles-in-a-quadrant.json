@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-quadrant",
-  "generatedAt": "2026-12-05T14:31:07.999Z",
+  "generatedAt": "2026-12-06T14:31:57.268Z",
   "instances": [
     {
       "instanceId": "p30-n3-v2",
@@ -21,34 +21,35 @@
       "objective": "maximize",
       "scoreStored": "240253073",
       "scoreDisplay": "0.240253073",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.240253073",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
+        "kind": "proven",
+        "exact": "1/(1 + √10)",
+        "source": "Two 45° sectors cover the possible centers, each of diameter twice the optimal circle radius.",
+        "url": "https://minmaxarena.com/proofs/circles-in-a-quadrant-n3"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
-            "0.720759219",
-            "0.240253074"
+            "1/(1+sqrt(10))",
+            "1/(1+sqrt(10))"
           ],
           [
-            "0.240253074",
-            "0.720759219"
+            "3/(1+sqrt(10))",
+            "1/(1+sqrt(10))"
           ],
           [
-            "0.240253073",
-            "0.240253073"
+            "1/(1+sqrt(10))",
+            "3/(1+sqrt(10))"
           ]
         ],
-        "radius": "0.240253073"
+        "radius": "1/(1+sqrt(10))"
       }
     },
     {
@@ -71,7 +72,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -114,7 +115,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -161,7 +162,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -214,7 +215,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -271,7 +272,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -330,7 +331,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -464,7 +465,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -535,7 +536,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -612,7 +613,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -691,7 +692,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
@@ -863,7 +864,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-04T14:11:40.856Z",
+      "recordedAt": "2026-12-06T10:06:54.265Z",
       "answer": {
         "centers": [
           [
