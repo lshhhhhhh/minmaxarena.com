@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-rectangle",
-  "generatedAt": "2026-12-06T14:31:56.530Z",
+  "generatedAt": "2026-12-07T17:17:06.724Z",
   "instances": [
     {
       "instanceId": "p12-n3-v1",
@@ -32,7 +32,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "centers": [
           [
@@ -71,7 +71,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "centers": [
           [
@@ -114,7 +114,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "centers": [
           [
@@ -161,7 +161,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "centers": [
           [
@@ -199,8 +199,8 @@
         "n": 7
       },
       "objective": "maximize",
-      "scoreStored": "254333094",
-      "scoreDisplay": "0.254333094",
+      "scoreStored": "254333095",
+      "scoreDisplay": "0.254333095",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
@@ -217,41 +217,41 @@
         "source": "Packomania's crc table, compiled by Eckard Specht, keeps the best known packings of equal circles in a 1 × 0.5 rectangle; this problem's 2 × 1 rectangle is that one doubled, so the radius is twice the table's. The table cites Eckard Specht (1999–2010) for this row. It does not mark this row proved",
         "url": "https://www.packomania.com/crc_500/crc.html"
       },
-      "holder": "Cphysics",
-      "method": "human",
-      "recordedAt": "2026-08-27T09:34:31.370Z",
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-07T12:24:58.812Z",
       "answer": {
         "centers": [
           [
-            "0.254333095",
-            "0.745666905"
+            "2/(4+sqrt(6)+sqrt(2))",
+            "1-2/(4+sqrt(6)+sqrt(2))"
           ],
           [
-            "0.762999285",
-            "0.745666905"
+            "6/(4+sqrt(6)+sqrt(2))",
+            "1-2/(4+sqrt(6)+sqrt(2))"
           ],
           [
-            "1.745666905",
-            "0.745666905"
+            "2-2/(4+sqrt(6)+sqrt(2))",
+            "1-2/(4+sqrt(6)+sqrt(2))"
           ],
           [
-            "1.254333095",
-            "0.614014405"
+            "1+2/(4+sqrt(6)+sqrt(2))",
+            "2*(1+sqrt(2))/(4+sqrt(6)+sqrt(2))"
           ],
           [
-            "0.385985593",
-            "0.254333095"
+            "(2+sqrt(6)-sqrt(2))/(4+sqrt(6)+sqrt(2))",
+            "2/(4+sqrt(6)+sqrt(2))"
           ],
           [
-            "1.614014407",
-            "0.254333095"
+            "1+2*(1+sqrt(2))/(4+sqrt(6)+sqrt(2))",
+            "2/(4+sqrt(6)+sqrt(2))"
           ],
           [
-            "0.894651783",
-            "0.254333095"
+            "(6+sqrt(6)-sqrt(2))/(4+sqrt(6)+sqrt(2))",
+            "2/(4+sqrt(6)+sqrt(2))"
           ]
         ],
-        "radius": "0.254333094"
+        "radius": "2/(4+sqrt(6)+sqrt(2))"
       }
     },
     {
@@ -275,7 +275,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "centers": [
           [
@@ -391,8 +391,8 @@
         "n": 10
       },
       "objective": "maximize",
-      "scoreStored": "211566334",
-      "scoreDisplay": "0.211566334",
+      "scoreStored": "211566335",
+      "scoreDisplay": "0.211566335",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
@@ -409,53 +409,53 @@
         "source": "Packomania's crc table, compiled by Eckard Specht, keeps the best known packings of equal circles in a 1 × 0.5 rectangle; this problem's 2 × 1 rectangle is that one doubled, so the radius is twice the table's. The table cites Eckard Specht (1999–2010) for this row. It does not mark this row proved",
         "url": "https://www.packomania.com/crc_500/crc.html"
       },
-      "holder": "Cphysics",
-      "method": "human",
-      "recordedAt": "2026-08-27T10:04:04.356Z",
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-07T13:10:18.249Z",
       "answer": {
         "centers": [
           [
-            "0.211566335",
-            "0.211566335"
+            "(17-2*sqrt(11))/49",
+            "(17-2*sqrt(11))/49"
           ],
           [
-            "0.211566335",
-            "0.634699005"
+            "(17-2*sqrt(11))/49",
+            "(51-6*sqrt(11))/49"
           ],
           [
-            "0.605783168",
-            "0.788433665"
+            "(33-sqrt(11))/49",
+            "(32+2*sqrt(11))/49"
           ],
           [
-            "1.000000000",
-            "0.634699005"
+            "1",
+            "(51-6*sqrt(11))/49"
           ],
           [
-            "0.605783167",
-            "0.365300996"
+            "(33-sqrt(11))/49",
+            "(6*sqrt(11)-2)/49"
           ],
           [
-            "1.394216832",
-            "0.365300995"
+            "(65+sqrt(11))/49",
+            "(6*sqrt(11)-2)/49"
           ],
           [
-            "1.394216832",
-            "0.788433665"
+            "(65+sqrt(11))/49",
+            "(32+2*sqrt(11))/49"
           ],
           [
-            "1.000000000",
-            "0.211566335"
+            "1",
+            "(17-2*sqrt(11))/49"
           ],
           [
-            "1.788433665",
-            "0.634699005"
+            "(81+2*sqrt(11))/49",
+            "(51-6*sqrt(11))/49"
           ],
           [
-            "1.788433665",
-            "0.211566335"
+            "(81+2*sqrt(11))/49",
+            "(17-2*sqrt(11))/49"
           ]
         ],
-        "radius": "0.211566334"
+        "radius": "(17-2*sqrt(11))/49"
       }
     },
     {

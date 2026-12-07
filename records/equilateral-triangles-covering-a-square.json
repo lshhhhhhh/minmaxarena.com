@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/equilateral-triangles-covering-a-square",
-  "generatedAt": "2026-12-06T14:31:58.758Z",
+  "generatedAt": "2026-12-07T17:17:11.231Z",
   "instances": [
     {
       "instanceId": "p76-n2-v1",
@@ -35,7 +35,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "side": "1.366025405",
         "triangles": [
@@ -77,7 +77,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "side": "1.077350270",
         "triangles": [
@@ -109,8 +109,8 @@
         "n": 4
       },
       "objective": "minimize",
-      "scoreStored": "910683604",
-      "scoreDisplay": "0.910683604",
+      "scoreStored": "910683603",
+      "scoreDisplay": "0.910683603",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
@@ -123,27 +123,27 @@
         "source": "Erich Friedman's construction appears in Friedman's public table (August 2002). Rescaling the largest square covered by unit triangles gives common side (√3 + 1) / 3 ≈ 0.910683602522959; optimality is open. The site's nine-decimal reconstruction of the source figure verifies at 0.910688928, with its gap from the published target explicitly preserved.",
         "url": "https://erich-friedman.github.io/packing/tricosqu/"
       },
-      "holder": "Sigmoid with Codex",
+      "holder": "joegun",
       "method": "ai",
-      "recordedAt": "2026-09-02T14:40:31.367Z",
+      "recordedAt": "2026-12-07T09:50:25.194Z",
       "answer": {
-        "side": "0.910683604",
+        "side": "0.910683603",
         "triangles": [
           {
             "down": false,
-            "turn": "-0.577350269",
-            "x": "0.438995765",
-            "y": "0.605662433"
+            "turn": "0.000000000",
+            "x": "0.333333334",
+            "y": "0.000000000"
           },
           {
             "down": true,
-            "turn": "-0.577350269",
-            "x": "0.561004235",
-            "y": "0.394337567"
+            "turn": "0.000000000",
+            "x": "0.666666666",
+            "y": "1.000000000"
           },
           {
-            "down": true,
-            "turn": "-1.000000000",
+            "down": false,
+            "turn": "1.000000000",
             "x": "1.000000000",
             "y": "0.333333334"
           },
@@ -289,8 +289,8 @@
         "n": 7
       },
       "objective": "minimize",
-      "scoreStored": "653129935",
-      "scoreDisplay": "0.653129935",
+      "scoreStored": "653129934",
+      "scoreDisplay": "0.653129934",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
@@ -303,23 +303,23 @@
         "source": "Maurizio Morandi's construction appears in Friedman's public table (April 2009). Rescaling the largest square covered by unit triangles gives common side 4(7√3 + 6) / 111 ≈ 0.653129933440798; optimality is open. The site's nine-decimal reconstruction of the source figure verifies at 0.653229052, with its gap from the published target explicitly preserved.",
         "url": "https://erich-friedman.github.io/packing/tricosqu/"
       },
-      "holder": "Sigmoid with Codex",
+      "holder": "joegun",
       "method": "ai",
-      "recordedAt": "2026-09-02T15:00:35.586Z",
+      "recordedAt": "2026-12-07T09:50:43.166Z",
       "answer": {
-        "side": "0.653129935",
+        "side": "0.653129934",
         "triangles": [
           {
             "down": false,
             "turn": "0.000000000",
             "x": "0.170050850",
-            "y": "-0.000000001"
+            "y": "0.000000000"
           },
           {
             "down": false,
             "turn": "0.000000000",
             "x": "0.829949150",
-            "y": "-0.000000001"
+            "y": "0.000000000"
           },
           {
             "down": false,
@@ -328,8 +328,8 @@
             "y": "0.597655369"
           },
           {
-            "down": true,
-            "turn": "-1.000000000",
+            "down": false,
+            "turn": "1.000000000",
             "x": "1.000000000",
             "y": "0.597655369"
           },
@@ -341,15 +341,15 @@
           },
           {
             "down": false,
-            "turn": "-0.267949192",
-            "x": "0.217186443",
-            "y": "0.798827684"
+            "turn": "1.000000000",
+            "x": "0.500000000",
+            "y": "0.962110168"
           },
           {
             "down": false,
-            "turn": "0.267949192",
-            "x": "0.782813557",
-            "y": "0.798827684"
+            "turn": "-1.000000000",
+            "x": "0.500000000",
+            "y": "0.962110168"
           }
         ]
       }

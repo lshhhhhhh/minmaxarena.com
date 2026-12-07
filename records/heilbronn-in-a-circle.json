@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/heilbronn-in-a-circle",
-  "generatedAt": "2026-11-21T13:34:54.896Z",
+  "generatedAt": "2026-12-07T17:17:07.822Z",
   "instances": [
     {
       "instanceId": "p22-n5-v2",
@@ -19,11 +19,11 @@
         "n": 5
       },
       "objective": "maximize",
-      "scoreStored": "1314327780172118236",
-      "scoreDisplay": "0.657163890086059118",
-      "status": "open",
+      "scoreStored": "1314327780297834015",
+      "scoreDisplay": "0.6571638901489170075",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.6571638901489170075",
         "kind": "best",
@@ -33,30 +33,30 @@
         "source": "MathWorld gives a closed form for the unit-area disc; converted to this site's radius-one disc, the published area is 0.6571638901489170075. Optimality is open; the exact construction is not writable on the nine-decimal grid, and the shown value is the area reached by the grid certificate",
         "url": "https://mathworld.wolfram.com/HeilbronnTriangleProblem.html"
       },
-      "holder": "Sigmoid with Codex",
+      "holder": "59.27%",
       "method": "ai",
-      "recordedAt": "2026-09-02T16:55:14.885Z",
+      "recordedAt": "2026-12-07T11:27:35.926Z",
       "answer": {
         "points": [
           [
-            "0.598438268",
-            "0.084168042"
+            "2",
+            "1"
           ],
           [
-            "1.746918552",
-            "0.335084459"
+            "(3+sqrt(5))/4",
+            "(4+sqrt(10+2*sqrt(5)))/4"
           ],
           [
-            "1.863182784",
-            "1.504891554"
+            "(3-sqrt(5))/4",
+            "(4+sqrt(10-2*sqrt(5)))/4"
           ],
           [
-            "0.786557747",
-            "1.976955682"
+            "(3-sqrt(5))/4",
+            "(4-sqrt(10-2*sqrt(5)))/4"
           ],
           [
-            "0.004902649",
-            "1.098900263"
+            "(3+sqrt(5))/4",
+            "(4-sqrt(10+2*sqrt(5)))/4"
           ]
         ]
       }
@@ -68,11 +68,11 @@
         "n": 6
       },
       "objective": "maximize",
-      "scoreStored": "866025403782596456",
-      "scoreDisplay": "0.433012701891298228",
-      "status": "open",
+      "scoreStored": "866025403784438646",
+      "scoreDisplay": "0.433012701892219323",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.433012701892219323",
         "kind": "best",
@@ -82,34 +82,34 @@
         "source": "MathWorld gives a closed form for the unit-area disc; converted to this site's radius-one disc, the published area is 0.433012701892219323. Optimality is open; the exact construction is not writable on the nine-decimal grid, and the shown value is the area reached by the grid certificate",
         "url": "https://mathworld.wolfram.com/HeilbronnTriangleProblem.html"
       },
-      "holder": "Sigmoid with Codex",
-      "method": "ai",
-      "recordedAt": "2026-09-02T15:54:26.596Z",
+      "holder": "59.27%",
+      "method": "human",
+      "recordedAt": "2026-12-07T11:04:57.623Z",
       "answer": {
         "points": [
           [
-            "1.589372644",
-            "0.192138696"
+            "2",
+            "1"
           ],
           [
-            "1.994314734",
-            "1.106481030"
+            "1.5",
+            "1+sqrt(3)/2"
           ],
           [
-            "1.404942090",
-            "1.914342334"
+            "0.5",
+            "1+sqrt(3)/2"
           ],
           [
-            "0.410627356",
-            "1.807861304"
+            "0",
+            "1"
           ],
           [
-            "0.005685266",
-            "0.893518970"
+            "0.5",
+            "1-sqrt(3)/2"
           ],
           [
-            "0.595057910",
-            "0.085657666"
+            "1.5",
+            "1-sqrt(3)/2"
           ]
         ]
       }
@@ -121,11 +121,11 @@
         "n": 7
       },
       "objective": "maximize",
-      "scoreStored": "588735052602002701",
-      "scoreDisplay": "0.2943675263010013505",
-      "status": "open",
+      "scoreStored": "588735052754236010",
+      "scoreDisplay": "0.294367526377118005",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.294367526377118005",
         "kind": "best",
@@ -134,38 +134,38 @@
         "source": "MathWorld gives a value for the unit-area disc; converted to this site's radius-one disc, the published area is 0.294367526377118005. Optimality is open; the exact construction is not writable on the nine-decimal grid, and the shown value is the area reached by the grid certificate",
         "url": "https://mathworld.wolfram.com/HeilbronnTriangleProblem.html"
       },
-      "holder": "Sigmoid with Codex",
+      "holder": "59.27%",
       "method": "ai",
-      "recordedAt": "2026-09-02T16:55:31.416Z",
+      "recordedAt": "2026-12-07T14:11:15.417Z",
       "answer": {
         "points": [
           [
-            "0.372947419",
-            "0.221023068"
+            "2.00000000000000000000",
+            "1.00000000000000000000"
           ],
           [
-            "1.218067800",
-            "0.024066378"
+            "1.62348980185873353052",
+            "1.78183148246802980871"
           ],
           [
-            "1.898978680",
-            "0.562007611"
+            "0.77747906604368559572",
+            "1.97492791218182360702"
           ],
           [
-            "1.902940278",
-            "1.429766046"
+            "0.09903113209758087377",
+            "1.43388373911755812048"
           ],
           [
-            "1.226969430",
-            "1.973901883"
+            "0.09903113209758087377",
+            "0.56611626088244187952"
           ],
           [
-            "0.380085972",
-            "1.784669738"
+            "0.77747906604368559572",
+            "0.02507208781817639298"
           ],
           [
-            "0.000010421",
-            "1.004565276"
+            "1.62348980185873353052",
+            "0.21816851753197019129"
           ]
         ]
       }
@@ -177,11 +177,11 @@
         "n": 8
       },
       "objective": "maximize",
-      "scoreStored": "433883738978934372",
-      "scoreDisplay": "0.216941869489467186",
-      "status": "open",
+      "scoreStored": "433883739117558120",
+      "scoreDisplay": "0.21694186955877906",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.21694186955877906",
         "kind": "best",
@@ -190,42 +190,42 @@
         "source": "MathWorld gives a value for the unit-area disc; converted to this site's radius-one disc, the published area is 0.21694186955877906. Optimality is open; the exact construction is not writable on the nine-decimal grid, and the shown value is the area reached by the grid certificate",
         "url": "https://mathworld.wolfram.com/HeilbronnTriangleProblem.html"
       },
-      "holder": "Sigmoid with Codex",
+      "holder": "59.27%",
       "method": "ai",
-      "recordedAt": "2026-09-02T16:44:20.635Z",
+      "recordedAt": "2026-12-07T14:20:42.717Z",
       "answer": {
         "points": [
           [
-            "0.766155273",
-            "1.972273955"
+            "2.00000000000000000000",
+            "1.00000000000000000000"
           ],
           [
-            "0.094045810",
-            "1.423375726"
+            "1.62348980185873353052",
+            "1.78183148246802980871"
           ],
           [
-            "0.104138330",
-            "0.555666940"
+            "0.77747906604368559572",
+            "1.97492791218182360702"
           ],
           [
-            "0.788832960",
-            "0.022550011"
+            "0.09903113209758087377",
+            "1.43388373911755812048"
           ],
           [
-            "1.632540678",
-            "0.225472860"
+            "0.09903113209758087377",
+            "0.56611626088244187952"
           ],
           [
-            "1.999932364",
-            "1.011630443"
+            "0.77747906604368559572",
+            "0.02507208781817639298"
           ],
           [
-            "1.614354585",
-            "1.789030065"
+            "1.62348980185873353052",
+            "0.21816851753197019129"
           ],
           [
-            "1.000000000",
-            "1.000000000"
+            "1",
+            "1"
           ]
         ]
       }
@@ -237,11 +237,11 @@
         "n": 9
       },
       "objective": "maximize",
-      "scoreStored": "347527504841215585",
-      "scoreDisplay": "0.1737637524206077925",
-      "status": "matched",
+      "scoreStored": "347527505017205439",
+      "scoreDisplay": "0.1737637525086027195",
+      "status": "ahead",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "ahead",
       "knownBest": {
         "display": "0.1737637483372125",
         "kind": "best",
@@ -254,46 +254,46 @@
         "source": "MathWorld gives 0.05531071895608711 for a unit-area disc; multiplication by pi converts to this radius-one disc. The comparison envelope spans the original publication and a precision reproduction of the same published configuration. Its upper end is not a newly published paper value. A local refinement of that configuration has fifteen-place coordinates checked by exact rational geometry, reaching the upper end to its rounding precision. Last-digit differences inside this source-reproduction envelope match the known configuration and earn no breakthrough points. Optimality remains open.",
         "url": "https://mathworld.wolfram.com/HeilbronnTriangleProblem.html"
       },
-      "holder": "Sigmoid with Codex",
+      "holder": "59.27%",
       "method": "ai",
-      "recordedAt": "2026-09-02T16:59:15.926Z",
+      "recordedAt": "2026-12-07T14:49:26.354Z",
       "answer": {
         "points": [
           [
-            "0.964439828",
-            "0.799277226"
+            "0.63566807435867372857",
+            "0.06873084021939011462"
           ],
           [
-            "0.383631123",
-            "0.212542441"
+            "1.48497646227182324144",
+            "0.15986386602457213577"
           ],
           [
-            "0.025954724",
-            "0.773646736"
+            "1.96528155667427313281",
+            "0.73878836866538269344"
           ],
           [
-            "0.880591579",
-            "1.992845219"
+            "1.91549336449574719239",
+            "1.40233307043326300999"
           ],
           [
-            "0.175363635",
-            "1.510887225"
+            "1.17821177964375861563",
+            "1.98399215525135383180"
           ],
           [
-            "1.308333331",
-            "0.048721620"
+            "0.52130107619304453318",
+            "1.87797912295570140430"
           ],
           [
-            "1.837002174",
-            "0.452800438"
+            "0.07006117786318723756",
+            "1.27612439162752099638"
           ],
           [
-            "1.453222065",
-            "1.891397644"
+            "0.17909956045958451874",
+            "0.42892866613499792386"
           ],
           [
-            "1.949957367",
-            "1.196499090"
+            "1.12625927175570650340",
+            "1.16003985566806358356"
           ]
         ]
       }
@@ -305,11 +305,11 @@
         "n": 10
       },
       "objective": "maximize",
-      "scoreStored": "300767466212061400",
-      "scoreDisplay": "0.1503837331060307",
-      "status": "open",
+      "scoreStored": "300767466360870593",
+      "scoreDisplay": "0.1503837331804352965",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.1503837331804352965",
         "kind": "best",
@@ -318,50 +318,50 @@
         "source": "Friedman/Cantrell's construction in MathWorld's public SVG; the closed form converts to 0.300767466360870593 here. The nine-decimal certificate reconstructed from the figure reaches 0.300767465878700442; optimality open",
         "url": "https://mathworld.wolfram.com/HeilbronnTriangleProblem.html"
       },
-      "holder": "Sigmoid with Codex",
+      "holder": "59.27%",
       "method": "ai",
-      "recordedAt": "2026-09-02T16:33:27.221Z",
+      "recordedAt": "2026-12-07T14:40:09.298Z",
       "answer": {
         "points": [
           [
-            "0.512220724",
-            "1.872966997"
+            "0.27359330128227889203",
+            "1.68726509300125374200"
           ],
           [
-            "0.065207027",
-            "1.355193042"
+            "0.00177469865161503707",
+            "1.05955037991420398902"
           ],
           [
-            "0.055593351",
-            "0.671220315"
+            "0.19703680856032592213",
+            "0.40397138223654619751"
           ],
           [
-            "0.487878042",
-            "0.141087257"
+            "0.76801431968550000305",
+            "0.02728079893063763548"
           ],
           [
-            "1.159790289",
-            "0.012849017"
+            "1.44754050886347724702",
+            "0.10573634037481997001"
           ],
           [
-            "1.756934884",
-            "0.346509693"
+            "1.91765752008551295926",
+            "0.60262778679114164847"
           ],
           [
-            "1.999901234",
-            "0.985945746"
+            "1.95839237903222110493",
+            "1.28545410806810862252"
           ],
           [
-            "1.775002684",
-            "1.631957941"
+            "1.55068479248490771592",
+            "1.83471327971097604097"
           ],
           [
-            "1.187471765",
-            "1.982269992"
+            "0.88530567135416111862",
+            "1.99340083097231215402"
           ],
           [
-            "1.000000000",
-            "1.000000000"
+            "0.98517668104477010277",
+            "1.00152612284102227242"
           ]
         ]
       }
@@ -373,8 +373,8 @@
         "n": 11
       },
       "objective": "maximize",
-      "scoreStored": "227876234679890624",
-      "scoreDisplay": "0.113938117339945312",
+      "scoreStored": "227876234862281765",
+      "scoreDisplay": "0.1139381174311408825",
       "status": "matched",
       "settled": false,
       "recordStatus": "matched",
@@ -393,54 +393,54 @@
         "source": "David Cantrell, August 2006; Friedman's original circle page reports minimum triangle area 0.113+ in a radius-one disc, with publication interval [0.113, 0.114). Values inside it match the known best at published precision; this does not prove exact equality or optimality. This corrects the previously cited, weaker MathWorld benchmark of about 0.10977332128. The exhibited site certificate remains the older MathWorld reconstruction, 0.109773321178321206, not an exact value for Cantrell's stronger construction.",
         "url": "https://web.archive.org/web/20110311004102/http://www2.stetson.edu/~efriedma/heilcirc/"
       },
-      "holder": "Joost de Winter",
+      "holder": "59.27%",
       "method": "ai",
-      "recordedAt": "2026-11-02T11:43:29.253Z",
+      "recordedAt": "2026-12-07T14:41:19.228Z",
       "answer": {
         "points": [
           [
-            "1.290476887",
-            "0.580923566"
+            "0.22203857341010794029",
+            "0.37168796069292131721"
           ],
           [
-            "1.966386326",
-            "1.257094280"
+            "0.97713768380705499516",
+            "0.00026137690979758536"
           ],
           [
-            "0.200027961",
-            "1.600037279"
+            "1.64752132746408988316",
+            "0.23795267175906792187"
           ],
           [
-            "1.177854162",
-            "1.251248137"
+            "1.97497665301844826921",
+            "0.77769272151154311011"
           ],
           [
-            "0.420103196",
-            "0.185310061"
+            "1.87613491410121784299",
+            "1.48206598333926407803"
           ],
           [
-            "1.047936897",
-            "0.001149634"
+            "1.19791916771037385931",
+            "1.98021834458085556965"
           ],
           [
-            "0.003496110",
-            "0.916453624"
+            "0.54950237370395343722",
+            "1.89277762556060261992"
           ],
           [
-            "1.427957524",
-            "1.903798848"
+            "0.00008223010601201895",
+            "0.98717605948884263006"
           ],
           [
-            "1.918493299",
-            "0.604563457"
+            "1.23998096019716388699",
+            "1.19278710471455782348"
           ],
           [
-            "0.718881034",
-            "1.959672927"
+            "0.93986138796318003692",
+            "0.69810419621389320442"
           ],
           [
-            "0.702314599",
-            "0.921634634"
+            "0.56405320276457787372",
+            "1.26448491357751123942"
           ]
         ]
       }
@@ -452,11 +452,11 @@
         "n": 12
       },
       "objective": "maximize",
-      "scoreStored": "209830765519969087",
-      "scoreDisplay": "0.1049153827599845435",
-      "status": "matched",
+      "scoreStored": "209830765680997125",
+      "scoreDisplay": "0.1049153828404985625",
+      "status": "ahead",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "ahead",
       "knownBest": {
         "display": "0.104915382696099",
         "kind": "best",
@@ -469,58 +469,58 @@
         "source": "MathWorld gives 0.03339560352492413 for a unit-area disc; multiplication by pi converts to this radius-one disc. The comparison envelope spans the original publication and a precision reproduction of the same published configuration. Its upper end is not a newly published paper value. A local refinement of that configuration has fifteen-place coordinates checked by exact rational geometry, reaching the upper end to its rounding precision. Last-digit differences inside this source-reproduction envelope match the known configuration and earn no breakthrough points. Optimality remains open.",
         "url": "https://mathworld.wolfram.com/HeilbronnTriangleProblem.html"
       },
-      "holder": "Sigmoid with Codex",
+      "holder": "59.27%",
       "method": "ai",
-      "recordedAt": "2026-09-02T16:59:32.295Z",
+      "recordedAt": "2026-12-07T14:42:35.050Z",
       "answer": {
         "points": [
           [
-            "1.441154469",
-            "0.102568814"
+            "0.65011685368770434704",
+            "0.06320664822672406371"
           ],
           [
-            "0.815762125",
-            "0.017118316"
+            "1.43729313722277307937",
+            "0.10068097310361271690"
           ],
           [
-            "1.890783209",
-            "0.545571486"
+            "1.88882179772443961121",
+            "0.54174700012995511612"
           ],
           [
-            "1.181845224",
-            "0.630076115"
+            "1.98622841388817679300",
+            "1.16538898282416229962"
           ],
           [
-            "1.556620971",
-            "1.830766570"
+            "0.65322607717892873415",
+            "0.77715652857367677669"
           ],
           [
-            "1.943319445",
-            "1.331886162"
+            "1.56018655478758569687",
+            "1.82836647918370963519"
           ],
           [
-            "0.948155033",
-            "1.998655145"
+            "0.95244784038566612568",
+            "1.99886875620174090741"
           ],
           [
-            "1.229440870",
-            "1.342444526"
+            "0.36365473242411885996",
+            "1.77140436894911363668"
           ],
           [
-            "0.002224560",
-            "1.066664616"
+            "0.00252030798964122376",
+            "1.07095254771267764792"
           ],
           [
-            "0.240918430",
-            "1.650995522"
+            "0.15873036188989426311",
+            "0.45938424366830397647"
           ],
           [
-            "0.161061758",
-            "0.455773369"
+            "1.36637506873324321837",
+            "0.81110670918012960501"
           ],
           [
-            "0.588713906",
-            "1.027479359"
+            "0.98039885408782804748",
+            "1.41173676224619361831"
           ]
         ]
       }
@@ -532,8 +532,8 @@
         "n": 13
       },
       "objective": "maximize",
-      "scoreStored": "171379545110196178",
-      "scoreDisplay": "0.085689772555098089",
+      "scoreStored": "171379545315502648",
+      "scoreDisplay": "0.085689772657751324",
       "status": "matched",
       "settled": false,
       "recordStatus": "matched",
@@ -552,62 +552,62 @@
         "source": "David Cantrell, June 2007; Friedman's original circle page reports minimum triangle area 0.0856+ in a radius-one disc, with publication interval [0.0856, 0.0857). Values inside it match the known best at published precision; this does not prove exact equality or optimality. MathWorld's sixteen-digit value 0.171316471464200 (site units) is the same construction; the exhibited site certificate is the reconstruction of MathWorld's figure, 0.171316470816143988.",
         "url": "https://web.archive.org/web/20110311004102/http://www2.stetson.edu/~efriedma/heilcirc/"
       },
-      "holder": "Joost de Winter",
+      "holder": "59.27%",
       "method": "ai",
-      "recordedAt": "2026-11-02T10:46:56.921Z",
+      "recordedAt": "2026-12-07T14:44:08.100Z",
       "answer": {
         "points": [
           [
-            "1.288867155",
-            "0.625643965"
+            "1.98727689393124354698",
+            "0.84098951383799847412"
           ],
           [
-            "1.896733341",
-            "1.442571254"
+            "1.90286322895728080148",
+            "1.29267161707458129622"
           ],
           [
-            "0.044736764",
-            "1.295756910"
+            "1.30787463570733498035",
+            "0.62268845717484007213"
           ],
           [
-            "1.274862844",
-            "1.300735649"
+            "1.42759145391653862621",
+            "1.80552945421785941309"
           ],
           [
-            "0.488028755",
-            "0.205560050"
+            "0.91644772116906601110",
+            "1.99650339522861529487"
           ],
           [
-            "1.033536805",
-            "0.000562517"
+            "0.39290773025353341631",
+            "1.79463134598006102970"
           ],
           [
-            "0.051291668",
-            "0.683847347"
+            "0.02175158471783548788",
+            "1.20682188492018288969"
           ],
           [
-            "1.517208323",
-            "1.855859539"
+            "0.13507313369524459145",
+            "0.49810208613281150332"
           ],
           [
-            "1.973334163",
-            "0.770608184"
+            "0.52630717161289401302",
+            "0.11930987042284631017"
           ],
           [
-            "0.974410620",
-            "1.911623462"
+            "1.10612302673392352306",
+            "0.06085821474303911546"
           ],
           [
-            "0.320875780",
-            "1.663030150"
+            "1.70978212368826629346",
+            "0.29557872200466953200"
           ],
           [
-            "0.556634293",
-            "0.798561073"
+            "0.57497845520853670997",
+            "0.79277220091920154647"
           ],
           [
-            "1.552256535",
-            "0.166325772"
+            "0.88719446196586069609",
+            "1.39149255956090389437"
           ]
         ]
       }
@@ -619,8 +619,8 @@
         "n": 14
       },
       "objective": "maximize",
-      "scoreStored": "153431771253573582",
-      "scoreDisplay": "0.076715885626786791",
+      "scoreStored": "153431771542057879",
+      "scoreDisplay": "0.0767158857710289395",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
@@ -632,66 +632,66 @@
         "source": "Hanyu Yang published all 14 points on August 25, 2026. The minimum over all 364 triangle areas gives the exact value of this construction. Optimality remains open.",
         "url": "https://github.com/SeverinVisionary/heilbronn-records/blob/a507164867e198469e4a60afd6373e8c603857a7/disk/configs/circle_n14_converged.json"
       },
-      "holder": "邱仲普",
+      "holder": "59.27%",
       "method": "ai",
-      "recordedAt": "2026-11-17T15:03:52.666Z",
+      "recordedAt": "2026-12-07T14:46:08.007Z",
       "answer": {
         "points": [
           [
-            "0.471682351",
-            "1.849046795"
+            "1.39920541354144599861",
+            "0.08313848493940859285"
           ],
           [
-            "0.042043210",
-            "1.286912510"
+            "1.90603805580037575182",
+            "0.57680377903214306296"
           ],
           [
-            "0.378326751",
-            "0.216723312"
+            "1.72898975022271539365",
+            "1.68452461173446716449"
           ],
           [
-            "1.245378745",
-            "0.734002047"
+            "0.79592012392957540866",
+            "1.29885957403087525162"
           ],
           [
-            "0.848569737",
-            "0.019410355"
+            "1.29244669617216311827",
+            "1.94813612225854031520"
           ],
           [
-            "1.517107135",
-            "0.144079320"
+            "0.61288568887813644507",
+            "1.92203172945655456265"
           ],
           [
-            "1.274105391",
-            "1.236287693"
+            "0.69444150071894092161",
+            "0.80609372283512046265"
           ],
           [
-            "1.942805398",
-            "1.333343636"
+            "0.01873592843007943270",
+            "0.80733235391996453148"
           ],
           [
-            "1.611319532",
-            "1.791383870"
+            "0.28007467227135733826",
+            "0.30594847273793391830"
           ],
           [
-            "0.958344581",
-            "1.961216117"
+            "0.90140351542091992436",
+            "0.04294705959321640313"
           ],
           [
-            "0.655201395",
-            "1.386250638"
+            "1.28495170533264151437",
+            "0.56770593445650056392"
           ],
           [
-            "0.015578436",
-            "0.824175701"
+            "1.99952648049797425008",
+            "1.03077035559321180656"
           ],
           [
-            "1.898653079",
-            "0.561339946"
+            "0.17470668361833357714",
+            "1.56470429601318834698"
           ],
           [
-            "0.613412913",
-            "0.655578662"
+            "1.43257206089706250299",
+            "1.28452951623228124118"
           ]
         ]
       }

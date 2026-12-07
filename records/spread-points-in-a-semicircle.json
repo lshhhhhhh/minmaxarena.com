@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-a-semicircle",
-  "generatedAt": "2026-09-08T09:50:35.765Z",
+  "generatedAt": "2026-12-07T17:17:07.487Z",
   "instances": [
     {
       "instanceId": "p20-n4-v2",
@@ -61,20 +61,20 @@
         "n": 5
       },
       "objective": "maximize",
-      "scoreStored": "999999998641312409",
-      "scoreDisplay": "0.999999999",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
+      "scoreStored": "1000000000000000000",
+      "scoreDisplay": "1",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "1",
         "kind": "proven",
         "source": "HwaterB #40's three-60-degree-sector proof, checked and formalized by MinMax Arena (2026). The five-point continuous optimum is 1; its unique attaining construction contains sqrt(3)/2, so finite-decimal certificates remain strictly below it",
         "url": "https://minmaxarena.com/proofs/spread-points-in-a-semicircle-n4-n5"
       },
-      "holder": "HwaterB",
+      "holder": "59.27%",
       "method": "human",
-      "recordedAt": "2026-08-29T03:36:58.598Z",
+      "recordedAt": "2026-12-07T10:35:25.293Z",
       "answer": {
         "points": [
           [
@@ -83,11 +83,11 @@
           ],
           [
             "0.500000000",
-            "0.866025403"
+            "sqrt(3)/2"
           ],
           [
             "1.500000000",
-            "0.866025403"
+            "sqrt(3)/2"
           ],
           [
             "2.000000000",
@@ -107,15 +107,15 @@
         "n": 6
       },
       "objective": "maximize",
-      "scoreStored": "585786437472363922",
+      "scoreStored": "585786437626904951",
       "scoreDisplay": "0.765366864",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
       "knownBest": null,
-      "holder": "HwaterB",
+      "holder": "59.27%",
       "method": "human",
-      "recordedAt": "2026-08-31T02:27:14.941Z",
+      "recordedAt": "2026-12-07T10:36:29.614Z",
       "answer": {
         "points": [
           [
@@ -131,16 +131,16 @@
             "0.000000000"
           ],
           [
-            "0.292893219",
-            "0.707106781"
+            "1-sqrt(2)/2",
+            "sqrt(2)/2"
           ],
           [
             "1.000000000",
             "1.000000000"
           ],
           [
-            "1.707106781",
-            "0.707106781"
+            "1+sqrt(2)/2",
+            "sqrt(2)/2"
           ]
         ]
       }

@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-regular-polygons",
-  "generatedAt": "2026-12-06T14:31:59.978Z",
+  "generatedAt": "2026-12-07T17:17:13.337Z",
   "instances": [
     {
       "instanceId": "p82-m5-n1-v1",
@@ -40,7 +40,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -80,7 +80,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -123,7 +123,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -171,7 +171,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -208,23 +208,27 @@
       "objective": "maximize",
       "scoreStored": "340440645",
       "scoreDisplay": "0.340440645",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.340440645254",
-        "kind": "best",
+        "display": "0.3404406452539164",
+        "kind": "proven",
         "range": {
           "lower": "0.340440645253",
           "upper": "0.340440645255"
         },
+        "exact": "((2+√5)√(10−2√5)−5−√5)/8",
+        "proofScope": "continuous",
         "certificateDisplay": "0.340440645",
-        "source": "Packomania (compiled by Eckard Specht), m=5, n=5. Eckard Specht, program cpt , 2023. Coordinates imported from the public archive, normalized, decimalized and exactly verified by MinMax Arena. The web-table target and grid certificate are separate.",
-        "url": "https://www.packomania.com/cpt/cpt.html"
+        "publishedDisplay": "0.340440645254",
+        "publishedMetric": "Radius published by Packomania",
+        "source": "Packomania lists the packing by Eckard Specht. The continuous optimality proof is by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/circles-in-regular-polygons-vertex-packings"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -282,7 +286,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -345,7 +349,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -413,7 +417,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -486,7 +490,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -564,7 +568,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -735,7 +739,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -828,7 +832,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -926,7 +930,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -1137,7 +1141,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -1250,7 +1254,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -1368,7 +1372,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -1619,7 +1623,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -1752,7 +1756,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -1890,7 +1894,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -2334,7 +2338,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -2492,7 +2496,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -2655,7 +2659,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -2823,7 +2827,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -2996,7 +3000,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -3174,7 +3178,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -3545,7 +3549,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -3738,7 +3742,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -3936,7 +3940,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -4139,7 +4143,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -4560,7 +4564,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -4778,7 +4782,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -5229,7 +5233,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -20150,8 +20154,8 @@
         "sides": 5
       },
       "objective": "maximize",
-      "scoreStored": "85586563",
-      "scoreDisplay": "0.085586563",
+      "scoreStored": "85586564",
+      "scoreDisplay": "0.085586564",
       "status": "ahead",
       "settled": false,
       "recordStatus": "ahead",
@@ -20165,35 +20169,35 @@
         "source": "Packomania (compiled by Eckard Specht), m=5, n=84. Eckard Specht, program cpt , 2023. The site cites the table's value and author; the configuration is not imported. The table does not mark this row proved.",
         "url": "https://www.packomania.com/cpt/cpt.html"
       },
-      "holder": "Joost de Winter",
+      "holder": "joegun",
       "method": "ai",
-      "recordedAt": "2026-12-05T09:32:27.926Z",
+      "recordedAt": "2026-12-06T19:45:02.793Z",
       "answer": {
         "placements": [
           {
             "turn": "0",
-            "x": "1.389315314",
-            "y": "0.305073199"
+            "x": "1.389315311",
+            "y": "0.305073197"
           },
           {
             "turn": "0",
-            "x": "1.489928354",
-            "y": "0.443555169"
+            "x": "1.489928351",
+            "y": "0.443555167"
           },
           {
             "turn": "0",
-            "x": "1.590541395",
-            "y": "0.582037139"
+            "x": "1.590541393",
+            "y": "0.582037136"
           },
           {
             "turn": "0",
-            "x": "1.691154436",
-            "y": "0.720519110"
+            "x": "1.691154433",
+            "y": "0.720519106"
           },
           {
             "turn": "0",
-            "x": "1.791767477",
-            "y": "0.859001080"
+            "x": "1.791767474",
+            "y": "0.859001076"
           },
           {
             "turn": "0",
@@ -20207,68 +20211,68 @@
           },
           {
             "turn": "0",
-            "x": "1.319692930",
-            "y": "0.461447633"
+            "x": "1.319692927",
+            "y": "0.461447632"
           },
           {
             "turn": "0",
-            "x": "1.420305971",
-            "y": "0.599929604"
+            "x": "1.420305967",
+            "y": "0.599929602"
           },
           {
             "turn": "0",
-            "x": "1.520919011",
-            "y": "0.738411574"
+            "x": "1.520919007",
+            "y": "0.738411572"
           },
           {
             "turn": "0",
-            "x": "1.621532052",
-            "y": "0.876893544"
+            "x": "1.621532050",
+            "y": "0.876893540"
           },
           {
             "turn": "0",
-            "x": "1.722145093",
-            "y": "1.015375514"
+            "x": "1.722145090",
+            "y": "1.015375510"
           },
           {
             "turn": "0",
-            "x": "1.219079889",
-            "y": "0.322965663"
+            "x": "1.219079887",
+            "y": "0.322965662"
           },
           {
             "turn": "0",
-            "x": "1.090546168",
-            "y": "0.209919998"
+            "x": "1.090546164",
+            "y": "0.209919999"
           },
           {
             "turn": "0",
-            "x": "1.762110968",
-            "y": "1.181817603"
+            "x": "1.762110970",
+            "y": "1.181817599"
           },
           {
             "turn": "0",
-            "x": "1.056330044",
-            "y": "0.377638503"
+            "x": "1.056330040",
+            "y": "0.377638507"
           },
           {
             "turn": "0",
-            "x": "1.188466631",
-            "y": "0.571356225"
+            "x": "1.188466627",
+            "y": "0.571356224"
           },
           {
             "turn": "0",
-            "x": "1.497365055",
-            "y": "0.994718825"
+            "x": "1.497365053",
+            "y": "0.994718821"
           },
           {
             "turn": "0",
-            "x": "1.289079672",
-            "y": "0.709838195"
+            "x": "1.289079668",
+            "y": "0.709838193"
           },
           {
             "turn": "0",
-            "x": "1.389692712",
-            "y": "0.848320165"
+            "x": "1.389692708",
+            "y": "0.848320163"
           },
           {
             "turn": "0",
@@ -20277,313 +20281,313 @@
           },
           {
             "turn": "0",
-            "x": "0.927750848",
-            "y": "0.262815403"
+            "x": "0.927750845",
+            "y": "0.262815405"
           },
           {
             "turn": "0",
-            "x": "1.661497927",
-            "y": "1.320299573"
+            "x": "1.661497930",
+            "y": "1.320299569"
           },
           {
             "turn": "0",
-            "x": "1.019368379",
-            "y": "0.544785168"
+            "x": "1.019368375",
+            "y": "0.544785169"
           },
           {
             "turn": "0",
-            "x": "1.326667376",
-            "y": "1.007468043"
+            "x": "1.326667374",
+            "y": "1.007468041"
           },
           {
             "turn": "0",
-            "x": "1.423057363",
-            "y": "1.148921960"
+            "x": "1.423057362",
+            "y": "1.148921956"
           },
           {
             "turn": "0",
-            "x": "1.219457288",
-            "y": "0.866212629"
+            "x": "1.219457284",
+            "y": "0.866212627"
           },
           {
             "turn": "0",
-            "x": "1.099305330",
-            "y": "0.717474336"
+            "x": "1.099305332",
+            "y": "0.717474338"
           },
           {
             "turn": "0",
-            "x": "0.892161954",
-            "y": "0.430247989"
+            "x": "0.892161950",
+            "y": "0.430247990"
           },
           {
             "turn": "0",
-            "x": "1.490917338",
-            "y": "1.306069228"
+            "x": "1.490917335",
+            "y": "1.306069224"
           },
           {
             "turn": "0",
-            "x": "0.764955529",
-            "y": "0.315710809"
+            "x": "0.764955526",
+            "y": "0.315710810"
           },
           {
             "turn": "0",
-            "x": "1.557163501",
-            "y": "1.463903590"
+            "x": "1.557163498",
+            "y": "1.463903586"
           },
           {
             "turn": "0",
-            "x": "0.856573059",
-            "y": "0.597680574"
+            "x": "0.856573057",
+            "y": "0.597680577"
           },
           {
             "turn": "0",
-            "x": "1.156431952",
-            "y": "1.025360507"
+            "x": "1.156431950",
+            "y": "1.025360505"
           },
           {
             "turn": "0",
-            "x": "1.048929906",
+            "x": "1.048929903",
             "y": "0.881066991"
           },
           {
             "turn": "0",
-            "x": "1.252821938",
-            "y": "1.166814424"
+            "x": "1.252821935",
+            "y": "1.166814422"
           },
           {
             "turn": "0",
-            "x": "0.931559231",
-            "y": "0.751554919"
+            "x": "0.931559233",
+            "y": "0.751554920"
           },
           {
             "turn": "0",
-            "x": "0.729366634",
-            "y": "0.483143394"
+            "x": "0.729366632",
+            "y": "0.483143398"
           },
           {
             "turn": "0",
-            "x": "1.320681914",
-            "y": "1.323961692"
+            "x": "1.320681911",
+            "y": "1.323961689"
           },
           {
             "turn": "0",
-            "x": "0.602160209",
-            "y": "0.368606215"
+            "x": "0.602160208",
+            "y": "0.368606218"
           },
           {
             "turn": "0",
-            "x": "1.386928077",
-            "y": "1.481796054"
+            "x": "1.386928073",
+            "y": "1.481796051"
           },
           {
             "turn": "0",
-            "x": "1.422516971",
-            "y": "1.649228639"
+            "x": "1.422516972",
+            "y": "1.649228635"
           },
           {
             "turn": "0",
-            "x": "0.985904570",
+            "x": "0.985904569",
             "y": "1.040214869"
           },
           {
             "turn": "0",
-            "x": "0.693777739",
-            "y": "0.650575980"
+            "x": "0.693777738",
+            "y": "0.650575983"
           },
           {
             "turn": "0",
-            "x": "0.872325245",
-            "y": "0.912152475"
+            "x": "0.872325244",
+            "y": "0.912152474"
           },
           {
             "turn": "0",
-            "x": "1.149528195",
-            "y": "1.321383973"
+            "x": "1.149528193",
+            "y": "1.321383971"
           },
           {
             "turn": "0",
-            "x": "0.566571315",
-            "y": "0.536038800"
+            "x": "0.566571313",
+            "y": "0.536038803"
           },
           {
             "turn": "0",
-            "x": "1.021631542",
-            "y": "1.207618046"
+            "x": "1.021631540",
+            "y": "1.207618045"
           },
           {
             "turn": "0",
-            "x": "0.729366634",
-            "y": "0.818008565"
+            "x": "0.729366632",
+            "y": "0.818008568"
           },
           {
             "turn": "0",
-            "x": "0.439364890",
-            "y": "0.421501621"
+            "x": "0.439364889",
+            "y": "0.421501623"
           },
           {
             "turn": "0",
-            "x": "1.217595016",
-            "y": "1.506827122"
+            "x": "1.217595012",
+            "y": "1.506827118"
           },
           {
             "turn": "0",
-            "x": "1.253183910",
-            "y": "1.674259708"
+            "x": "1.253183911",
+            "y": "1.674259705"
           },
           {
             "turn": "0",
-            "x": "0.818209621",
+            "x": "0.818209620",
             "y": "1.074546253"
           },
           {
             "turn": "0",
-            "x": "0.530982420",
-            "y": "0.703471386"
+            "x": "0.530982418",
+            "y": "0.703471388"
           },
           {
             "turn": "0",
-            "x": "1.052320807",
-            "y": "1.462277421"
+            "x": "1.052320803",
+            "y": "1.462277417"
           },
           {
             "turn": "0",
-            "x": "0.403775995",
-            "y": "0.588934206"
+            "x": "0.403775994",
+            "y": "0.588934208"
           },
           {
             "turn": "0",
-            "x": "1.281704743",
-            "y": "1.843040045"
+            "x": "1.281704745",
+            "y": "1.843040041"
           },
           {
             "turn": "0",
-            "x": "0.853936593",
-            "y": "1.241949430"
+            "x": "0.853936591",
+            "y": "1.241949429"
           },
           {
             "turn": "0",
-            "x": "0.566571315",
-            "y": "0.870903971"
+            "x": "0.566571313",
+            "y": "0.870903973"
           },
           {
             "turn": "0",
             "x": "0.276569570",
-            "y": "0.474397027"
+            "y": "0.474397028"
           },
           {
             "turn": "0",
-            "x": "0.657352309",
-            "y": "1.016021341"
+            "x": "0.657352307",
+            "y": "1.016021343"
           },
           {
             "turn": "0",
-            "x": "1.087909701",
-            "y": "1.629710006"
+            "x": "1.087909703",
+            "y": "1.629710003"
           },
           {
             "turn": "0",
-            "x": "0.889525487",
-            "y": "1.409382015"
+            "x": "0.889525483",
+            "y": "1.409382014"
           },
           {
             "turn": "0",
-            "x": "0.691003196",
-            "y": "1.189083433"
+            "x": "0.691003195",
+            "y": "1.189083432"
           },
           {
             "turn": "0",
-            "x": "1.116430534",
+            "x": "1.116430536",
             "y": "1.798490343"
           },
           {
             "turn": "0",
-            "x": "0.403775995",
-            "y": "0.818008565"
+            "x": "0.403775994",
+            "y": "0.818008568"
           },
           {
             "turn": "0",
-            "x": "0.925114382",
-            "y": "1.576814600"
+            "x": "0.925114383",
+            "y": "1.576814601"
           },
           {
             "turn": "0",
             "x": "0.276569570",
-            "y": "0.703471386"
+            "y": "0.703471388"
           },
           {
             "turn": "0",
-            "x": "0.726730168",
+            "x": "0.726730164",
             "y": "1.356486609"
           },
           {
             "turn": "0",
-            "x": "0.439364890",
-            "y": "0.985441150"
+            "x": "0.439364889",
+            "y": "0.985441153"
           },
           {
             "turn": "0",
-            "x": "0.530145884",
-            "y": "1.130558520"
+            "x": "0.530145883",
+            "y": "1.130558523"
           },
           {
             "turn": "0",
-            "x": "0.953635215",
-            "y": "1.745594937"
+            "x": "0.953635217",
+            "y": "1.745594938"
           },
           {
             "turn": "0",
-            "x": "0.762319062",
-            "y": "1.523919194"
+            "x": "0.762319061",
+            "y": "1.523919196"
           },
           {
             "turn": "0",
-            "x": "0.559890347",
-            "y": "1.299127518"
+            "x": "0.559890351",
+            "y": "1.299127522"
           },
           {
             "turn": "0",
             "x": "0.276569570",
-            "y": "0.932545744"
+            "y": "0.932545748"
           },
           {
             "turn": "0",
-            "x": "0.790839895",
-            "y": "1.692699531"
+            "x": "0.790839898",
+            "y": "1.692699532"
           },
           {
             "turn": "0",
-            "x": "0.599523743",
-            "y": "1.471023789"
+            "x": "0.599523742",
+            "y": "1.471023791"
           },
           {
             "turn": "0",
             "x": "0.391335927",
-            "y": "1.230718571"
+            "y": "1.230718575"
           },
           {
             "turn": "0",
             "x": "0.276569570",
-            "y": "1.103718873"
+            "y": "1.103718877"
           },
           {
             "turn": "0",
-            "x": "0.628044576",
-            "y": "1.639804125"
+            "x": "0.628044579",
+            "y": "1.639804127"
           },
           {
             "turn": "0",
             "x": "0.436728423",
-            "y": "1.418128383"
+            "y": "1.418128385"
           },
           {
             "turn": "0",
-            "x": "0.465249256",
-            "y": "1.586908720"
+            "x": "0.465249260",
+            "y": "1.586908721"
           },
           {
             "turn": "0",
             "x": "0.276569570",
-            "y": "1.357718269"
+            "y": "1.357718273"
           },
           {
             "turn": "0",
@@ -20591,7 +20595,7 @@
             "y": "1.533720489"
           }
         ],
-        "radius": "0.085586563"
+        "radius": "0.085586564"
       }
     },
     {
@@ -28534,7 +28538,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -28574,7 +28578,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -28619,7 +28623,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -28667,7 +28671,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -28720,7 +28724,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -28762,23 +28766,27 @@
       "objective": "maximize",
       "scoreStored": "316987297",
       "scoreDisplay": "0.316987297",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.316987298108",
-        "kind": "best",
+        "display": "0.3169872981077807",
+        "kind": "proven",
         "range": {
           "lower": "0.316987298107",
           "upper": "0.316987298109"
         },
+        "exact": "(3−√3)/4",
+        "proofScope": "continuous",
         "certificateDisplay": "0.316987297",
-        "source": "Packomania (compiled by Eckard Specht), m=6, n=6. Eckard Specht, program chx , 2020. Coordinates imported from the public archive, normalized, decimalized and exactly verified by MinMax Arena. The web-table target and grid certificate are separate.",
-        "url": "https://www.packomania.com/chx/chx.html"
+        "publishedDisplay": "0.316987298108",
+        "publishedMetric": "Radius published by Packomania",
+        "source": "Packomania lists the packing by Eckard Specht. The continuous optimality proof is by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/circles-in-regular-polygons-vertex-packings"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -28825,23 +28833,27 @@
       "objective": "maximize",
       "scoreStored": "316987297",
       "scoreDisplay": "0.316987297",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.316987298108",
-        "kind": "best",
+        "display": "0.3169872981077807",
+        "kind": "proven",
         "range": {
           "lower": "0.316987298107",
           "upper": "0.316987298109"
         },
+        "exact": "(3−√3)/4",
+        "proofScope": "continuous",
         "certificateDisplay": "0.316987297",
-        "source": "Packomania (compiled by Eckard Specht), m=6, n=7. Eckard Specht, program chx , 2020. Coordinates imported from the public archive, normalized, decimalized and exactly verified by MinMax Arena. The web-table target and grid certificate are separate.",
-        "url": "https://www.packomania.com/chx/chx.html"
+        "publishedDisplay": "0.316987298108",
+        "publishedMetric": "Radius published by Packomania",
+        "source": "Packomania lists the packing by Eckard Specht. The continuous optimality proof is by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/circles-in-regular-polygons-vertex-packings"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -28909,7 +28921,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -28982,7 +28994,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -29060,7 +29072,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -29143,7 +29155,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -29231,7 +29243,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -29324,7 +29336,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -29422,7 +29434,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -29525,7 +29537,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -29746,7 +29758,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -29864,7 +29876,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -29987,7 +29999,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -30115,7 +30127,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -30386,7 +30398,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -30529,7 +30541,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -30677,7 +30689,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -30830,7 +30842,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -30988,7 +31000,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -31151,7 +31163,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -31319,7 +31331,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -32432,7 +32444,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -32635,7 +32647,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -32843,7 +32855,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -33056,7 +33068,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -33497,7 +33509,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -33725,7 +33737,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -50956,8 +50968,8 @@
         "sides": 6
       },
       "objective": "maximize",
-      "scoreStored": "89648862",
-      "scoreDisplay": "0.089648862",
+      "scoreStored": "89648890",
+      "scoreDisplay": "0.08964889",
       "status": "ahead",
       "settled": false,
       "recordStatus": "ahead",
@@ -50971,458 +50983,458 @@
         "source": "Packomania (compiled by Eckard Specht), m=6, n=89. Eckard Specht, program chx , 2020. The site cites the table's value and author; the configuration is not imported. The table does not mark this row proved. The table prints 0.089648390877 and its radius.txt 0.089648390939; they agree to nine decimals, and the comparison window covers both.",
         "url": "https://www.packomania.com/chx/chx.html"
       },
-      "holder": "zzzcy",
+      "holder": "Joost de Winter",
       "method": "ai",
-      "recordedAt": "2026-11-19T05:39:51.195Z",
+      "recordedAt": "2026-12-06T19:11:32.679Z",
       "answer": {
         "placements": [
           {
             "turn": "0",
-            "x": "1.000012431",
-            "y": "0.999978472"
+            "x": "1.000013058",
+            "y": "0.999977382"
           },
           {
             "turn": "0",
-            "x": "0.910354246",
-            "y": "1.155271003"
+            "x": "0.910354374",
+            "y": "1.155270779"
           },
           {
             "turn": "0",
-            "x": "1.089651971",
-            "y": "1.155260238"
+            "x": "1.089652155",
+            "y": "1.155259470"
           },
           {
             "turn": "0",
-            "x": "1.179291435",
-            "y": "0.997387506"
+            "x": "1.179310840",
+            "y": "0.999977382"
           },
           {
             "turn": "0",
-            "x": "0.820714706",
-            "y": "0.999989236"
+            "x": "0.820715277",
+            "y": "0.999988691"
           },
           {
             "turn": "0",
-            "x": "1.000003109",
-            "y": "1.310547388"
+            "x": "1.000003265",
+            "y": "1.310547212"
           },
           {
             "turn": "0",
-            "x": "1.089642572",
-            "y": "0.842111122"
+            "x": "1.089661949",
+            "y": "0.844700949"
           },
           {
             "turn": "0",
-            "x": "0.641416981",
-            "y": "0.999989236"
+            "x": "0.641417496",
+            "y": "0.999988691"
           },
           {
             "turn": "0",
-            "x": "1.179300833",
-            "y": "1.310536623"
+            "x": "1.179301046",
+            "y": "1.310535903"
           },
           {
             "turn": "0",
-            "x": "0.731056521",
-            "y": "1.155271003"
+            "x": "0.731056593",
+            "y": "1.155270779"
           },
           {
             "turn": "0",
-            "x": "0.910363568",
-            "y": "0.844702087"
+            "x": "0.910364168",
+            "y": "0.844700949"
           },
           {
             "turn": "0",
-            "x": "1.268949696",
-            "y": "1.155260238"
+            "x": "1.268949937",
+            "y": "1.155259470"
           },
           {
             "turn": "0",
-            "x": "1.448247421",
-            "y": "1.155260238"
+            "x": "1.448247718",
+            "y": "1.155259470"
           },
           {
             "turn": "0",
-            "x": "0.731065844",
-            "y": "0.844712851"
+            "x": "0.731066387",
+            "y": "0.844712258"
           },
           {
             "turn": "0",
-            "x": "0.820705384",
-            "y": "1.310547388"
+            "x": "0.820705483",
+            "y": "1.310547212"
           },
           {
             "turn": "0",
-            "x": "1.358570593",
-            "y": "0.999967711"
+            "x": "1.358588951",
+            "y": "0.997321608"
           },
           {
             "turn": "0",
-            "x": "0.551768119",
-            "y": "0.844712851"
+            "x": "0.551768605",
+            "y": "0.844712258"
           },
           {
             "turn": "0",
-            "x": "0.551758796",
-            "y": "1.155271003"
+            "x": "0.551758811",
+            "y": "1.155270779"
           },
           {
             "turn": "0",
-            "x": "1.089651971",
-            "y": "1.465823773"
+            "x": "1.089652155",
+            "y": "1.465823646"
           },
           {
             "turn": "0",
-            "x": "1.268940297",
-            "y": "0.842111122"
+            "x": "1.268940061",
+            "y": "0.842045174"
           },
           {
             "turn": "0",
-            "x": "0.999993710",
-            "y": "0.686834737"
+            "x": "1.000013058",
+            "y": "0.689424515"
           },
           {
             "turn": "0",
-            "x": "0.462119256",
-            "y": "0.999989236"
+            "x": "0.462119714",
+            "y": "0.999988691"
           },
           {
             "turn": "0",
-            "x": "1.358598559",
-            "y": "1.310536623"
+            "x": "1.358598827",
+            "y": "1.310535903"
           },
           {
             "turn": "0",
-            "x": "0.641407658",
-            "y": "1.310547388"
+            "x": "0.641407702",
+            "y": "1.310547212"
           },
           {
             "turn": "0",
-            "x": "1.268949696",
-            "y": "1.465813008"
+            "x": "1.268949937",
+            "y": "1.465812337"
           },
           {
             "turn": "0",
-            "x": "0.820714706",
-            "y": "0.689425702"
+            "x": "0.820715277",
+            "y": "0.689424515"
           },
           {
             "turn": "0",
-            "x": "0.731056521",
-            "y": "1.465823773"
+            "x": "0.731056593",
+            "y": "1.465823646"
           },
           {
             "turn": "0",
-            "x": "1.537868318",
-            "y": "0.999967711"
+            "x": "1.537867230",
+            "y": "0.999966078"
           },
           {
             "turn": "0",
-            "x": "1.627545146",
-            "y": "1.155260238"
+            "x": "1.627545499",
+            "y": "1.155259470"
           },
           {
             "turn": "0",
-            "x": "0.910344847",
-            "y": "0.531558352"
+            "x": "0.912673971",
+            "y": "0.532837229"
           },
           {
             "turn": "0",
-            "x": "0.641416981",
-            "y": "0.689436467"
+            "x": "0.641417496",
+            "y": "0.689435824"
           },
           {
             "turn": "0",
-            "x": "0.372461071",
-            "y": "1.155271003"
+            "x": "0.372461030",
+            "y": "1.155270779"
           },
           {
             "turn": "0",
-            "x": "0.910354246",
-            "y": "1.465823773"
+            "x": "0.910354374",
+            "y": "1.465823646"
           },
           {
             "turn": "0",
-            "x": "1.448219456",
-            "y": "0.844691327"
+            "x": "1.448237842",
+            "y": "0.842045174"
           },
           {
             "turn": "0",
-            "x": "1.179291435",
-            "y": "0.686834737"
+            "x": "1.179291170",
+            "y": "0.686768741"
           },
           {
             "turn": "0",
-            "x": "0.462119256",
-            "y": "0.689436467"
+            "x": "0.462119714",
+            "y": "0.689435824"
           },
           {
             "turn": "0",
-            "x": "1.448247421",
-            "y": "1.465813008"
+            "x": "1.448247718",
+            "y": "1.465812337"
           },
           {
             "turn": "0",
-            "x": "0.462109933",
-            "y": "1.310547388"
+            "x": "0.462109920",
+            "y": "1.310547212"
           },
           {
             "turn": "0",
-            "x": "1.358589160",
-            "y": "0.686834737"
+            "x": "1.358588951",
+            "y": "0.686768741"
           },
           {
             "turn": "0",
-            "x": "1.179300834",
-            "y": "1.621100157"
+            "x": "1.179301046",
+            "y": "1.621100080"
           },
           {
             "turn": "0",
-            "x": "0.372470394",
-            "y": "0.844712851"
+            "x": "0.372470824",
+            "y": "0.844712258"
           },
           {
             "turn": "0",
-            "x": "1.089642572",
-            "y": "0.531558352"
+            "x": "1.091952082",
+            "y": "0.530181454"
           },
           {
             "turn": "0",
-            "x": "0.551758796",
-            "y": "1.465823773"
+            "x": "0.551758811",
+            "y": "1.465823646"
           },
           {
             "turn": "0",
-            "x": "1.717166044",
-            "y": "0.999967711"
+            "x": "1.717165011",
+            "y": "0.999966078"
           },
           {
             "turn": "0",
-            "x": "1.358598558",
-            "y": "1.621089393"
+            "x": "1.358598827",
+            "y": "1.621088771"
           },
           {
             "turn": "0",
-            "x": "0.847586483",
-            "y": "0.363602816"
+            "x": "0.823025080",
+            "y": "0.377560795"
           },
           {
             "turn": "0",
-            "x": "0.641407658",
-            "y": "1.621100157"
+            "x": "0.641407702",
+            "y": "1.621100080"
           },
           {
             "turn": "0",
-            "x": "0.282821531",
-            "y": "0.999989236"
+            "x": "0.282821933",
+            "y": "0.999988691"
           },
           {
             "turn": "0",
-            "x": "0.551768119",
-            "y": "0.534160082"
+            "x": "0.551768605",
+            "y": "0.534159390"
           },
           {
             "turn": "0",
-            "x": "1.627517181",
-            "y": "0.844691327"
+            "x": "1.627516121",
+            "y": "0.844689645"
           },
           {
             "turn": "0",
-            "x": "0.820705384",
-            "y": "1.621100157"
+            "x": "0.820705483",
+            "y": "1.621100080"
           },
           {
             "turn": "0",
-            "x": "1.448238022",
-            "y": "0.531558352"
+            "x": "1.445937912",
+            "y": "0.530186962"
           },
           {
             "turn": "0",
-            "x": "0.643670183",
-            "y": "0.377593663"
+            "x": "0.641446871",
+            "y": "0.378899920"
           },
           {
             "turn": "0",
-            "x": "0.372470394",
-            "y": "0.534160082"
+            "x": "0.372470824",
+            "y": "0.534159390"
           },
           {
             "turn": "0",
-            "x": "0.282812207",
-            "y": "1.310547387"
+            "x": "0.282812139",
+            "y": "1.310547212"
           },
           {
             "turn": "0",
-            "x": "1.537868318",
-            "y": "0.689414942"
+            "x": "1.537886733",
+            "y": "0.686768741"
           },
           {
             "turn": "0",
-            "x": "1.537896282",
-            "y": "1.621089393"
+            "x": "1.537896609",
+            "y": "1.621088771"
           },
           {
             "turn": "0",
-            "x": "1.000003109",
-            "y": "1.621100157"
+            "x": "1.000003265",
+            "y": "1.621100080"
           },
           {
             "turn": "0",
-            "x": "1.084451805",
-            "y": "0.352335780"
+            "x": "1.028270388",
+            "y": "0.362573769"
           },
           {
             "turn": "0",
-            "x": "0.282821531",
-            "y": "0.689436467"
+            "x": "0.282821933",
+            "y": "0.689435824"
           },
           {
             "turn": "0",
-            "x": "0.372461071",
-            "y": "1.465823773"
+            "x": "0.372461030",
+            "y": "1.465823646"
           },
           {
             "turn": "0",
-            "x": "1.627545145",
-            "y": "1.465813008"
+            "x": "1.627545499",
+            "y": "1.465812337"
           },
           {
             "turn": "0",
-            "x": "1.627517181",
-            "y": "0.534138557"
+            "x": "1.625235693",
+            "y": "0.530186962"
           },
           {
             "turn": "0",
-            "x": "1.896463768",
-            "y": "0.999967711"
+            "x": "1.896462793",
+            "y": "0.999966078"
           },
           {
             "turn": "0",
-            "x": "1.089651971",
-            "y": "1.776376541"
+            "x": "1.089652155",
+            "y": "1.776376513"
           },
           {
             "turn": "0",
-            "x": "0.193172667",
-            "y": "0.844712851"
+            "x": "0.193173042",
+            "y": "0.844712258"
           },
           {
             "turn": "0",
-            "x": "0.959628680",
-            "y": "0.223623459"
+            "x": "0.914954398",
+            "y": "0.223623487"
           },
           {
             "turn": "0",
-            "x": "0.462109933",
-            "y": "1.621100157"
+            "x": "0.462109920",
+            "y": "1.621100080"
           },
           {
             "turn": "0",
-            "x": "1.806814906",
-            "y": "0.844691327"
+            "x": "1.806813902",
+            "y": "0.844689645"
           },
           {
             "turn": "0",
-            "x": "0.551796081",
-            "y": "0.223623459"
+            "x": "0.551797981",
+            "y": "0.223623487"
           },
           {
             "turn": "0",
-            "x": "0.103523806",
-            "y": "0.999989236"
+            "x": "0.103524152",
+            "y": "0.999988691"
           },
           {
             "turn": "0",
-            "x": "0.731056521",
-            "y": "1.776376541"
+            "x": "0.731056593",
+            "y": "1.776376513"
           },
           {
             "turn": "0",
-            "x": "1.268949696",
-            "y": "1.776376541"
+            "x": "1.268949937",
+            "y": "1.776376513"
           },
           {
             "turn": "0",
-            "x": "1.717194008",
-            "y": "1.310536622"
+            "x": "1.717194390",
+            "y": "1.310535903"
           },
           {
             "turn": "0",
-            "x": "1.439568044",
-            "y": "0.223623459"
+            "x": "1.439358295",
+            "y": "0.223623487"
           },
           {
             "turn": "0",
-            "x": "0.551758796",
-            "y": "1.776376541"
+            "x": "0.551758811",
+            "y": "1.776376513"
           },
           {
             "turn": "0",
-            "x": "0.735544286",
-            "y": "0.223623459"
+            "x": "0.731095762",
+            "y": "0.223623487"
           },
           {
             "turn": "0",
-            "x": "0.193163346",
-            "y": "1.155271002"
+            "x": "0.193163248",
+            "y": "1.155270779"
           },
           {
             "turn": "0",
-            "x": "1.717166043",
-            "y": "0.689414942"
+            "x": "1.717165011",
+            "y": "0.689413211"
           },
           {
             "turn": "0",
-            "x": "0.462119256",
-            "y": "0.378883697"
+            "x": "0.462119714",
+            "y": "0.378882957"
           },
           {
             "turn": "0",
-            "x": "1.806842870",
-            "y": "1.155260238"
+            "x": "1.806843281",
+            "y": "1.155259470"
           },
           {
             "turn": "0",
-            "x": "0.910354246",
-            "y": "1.776376541"
+            "x": "0.910354374",
+            "y": "1.776376513"
           },
           {
             "turn": "0",
-            "x": "1.448247420",
-            "y": "1.776365777"
+            "x": "1.448247718",
+            "y": "1.776365204"
           },
           {
             "turn": "0",
-            "x": "1.209274931",
-            "y": "0.223623459"
+            "x": "1.141586379",
+            "y": "0.223623487"
           },
           {
             "turn": "0",
-            "x": "1.537896284",
-            "y": "1.310536623"
+            "x": "1.537896609",
+            "y": "1.310535903"
           },
           {
             "turn": "0",
-            "x": "0.731065843",
-            "y": "0.534149317"
+            "x": "0.733376189",
+            "y": "0.532837229"
           },
           {
             "turn": "0",
-            "x": "1.268940297",
-            "y": "0.531558352"
+            "x": "1.268945443",
+            "y": "0.501527576"
           },
           {
             "turn": "0",
-            "x": "1.324421488",
-            "y": "0.361060517"
+            "x": "1.290472337",
+            "y": "0.323526769"
           },
           {
             "turn": "0",
-            "x": "1.535643079",
-            "y": "0.375007944"
+            "x": "1.535586803",
+            "y": "0.374910528"
           }
         ],
-        "radius": "0.089648862"
+        "radius": "0.089648890"
       }
     },
     {
@@ -57030,7 +57042,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -57070,7 +57082,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -57161,7 +57173,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -57214,7 +57226,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -57272,7 +57284,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -57335,7 +57347,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -57403,7 +57415,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -57476,7 +57488,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -57554,7 +57566,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -57725,7 +57737,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -57916,7 +57928,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -58019,7 +58031,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -58358,7 +58370,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -58481,7 +58493,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -58609,7 +58621,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -58880,7 +58892,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -59023,7 +59035,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -59171,7 +59183,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -59645,7 +59657,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -59813,7 +59825,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -60728,7 +60740,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -61550,7 +61562,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -61991,7 +62003,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
@@ -62219,7 +62231,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-06T10:06:54.265Z",
+      "recordedAt": "2026-12-07T08:36:33.034Z",
       "answer": {
         "placements": [
           {
