@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-semicircle",
-  "generatedAt": "2026-12-07T17:17:06.376Z",
+  "generatedAt": "2026-12-08T16:54:42.039Z",
   "instances": [
     {
       "instanceId": "p09-n3-v2",
@@ -519,11 +519,11 @@
         "n": 12
       },
       "objective": "maximize",
-      "scoreStored": "174492345",
-      "scoreDisplay": "0.174492345",
-      "status": "open",
+      "scoreStored": "174492346",
+      "scoreDisplay": "0.174492346",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.174492346",
         "kind": "best",
@@ -532,61 +532,61 @@
         "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved; the table's figure is 0.174492346, the exact optimum is not writable on the nine-decimal grid, and shown here is the exact value the configuration's grid certificate reaches",
         "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/csc/csc.html"
       },
-      "holder": null,
-      "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "holder": "59.27%",
+      "method": "ai",
+      "recordedAt": "2026-12-08T07:32:01.124Z",
       "answer": {
         "centers": [
           [
-            "0.193144804",
-            "0.174492346"
+            "0.19314480374",
+            "0.17449234601"
           ],
           [
-            "0.542129496",
-            "0.174492346"
+            "0.54212949576",
+            "0.17449234601"
           ],
           [
             "1.02647278",
-            "0.174492346"
+            "0.174492346013"
           ],
           [
-            "1.806855196",
-            "0.174492346"
+            "1.806855196194",
+            "0.17449234601"
           ],
           [
-            "1.4",
+            "1.400000000001",
             "0.174497846"
           ],
           [
-            "0.784301138",
-            "0.425775475"
+            "0.784301137859",
+            "0.425775475224"
           ],
           [
-            "0.337345098",
-            "0.492291953"
+            "0.337345098114",
+            "0.492291953258"
           ],
           [
-            "1.662654902",
-            "0.492291953"
+            "1.662654901875",
+            "0.492291953283"
           ],
           [
-            "1.123004532",
-            "0.509860705"
+            "1.12300453229",
+            "0.509860704995"
           ],
           [
-            "0.599974365",
-            "0.722109672"
+            "0.599974365014",
+            "0.722109671828"
           ],
           [
-            "1.400025635",
-            "0.722109672"
+            "1.400025634998",
+            "0.722109671822"
           ],
           [
-            "0.948866468",
-            "0.822220622"
+            "0.948866468003",
+            "0.822220622001"
           ]
         ],
-        "radius": "0.174492345"
+        "radius": "0.17449234601"
       }
     },
     {
