@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/sum-of-radii",
-  "generatedAt": "2026-12-08T16:54:46.380Z",
+  "generatedAt": "2026-12-10T21:01:33.707Z",
   "instances": [
     {
       "instanceId": "p57-n1-v1",
@@ -32,7 +32,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "recordedAt": "2026-12-10T04:41:45.996Z",
       "answer": {
         "circles": [
           [
@@ -52,24 +52,30 @@
       "objective": "maximize",
       "scoreStored": "585786437",
       "scoreDisplay": "0.585786437",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
-      "holder": "Cphysics",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.585786437",
+        "kind": "proven",
+        "exact": "2−√2",
+        "source": "The maximum radius sum is 2−√2.",
+        "url": "https://minmaxarena.com/proofs/sum-of-radii-n2"
+      },
+      "holder": null,
       "method": "human",
-      "recordedAt": "2026-08-29T07:42:22.621Z",
+      "recordedAt": "2026-12-10T04:41:45.996Z",
       "answer": {
         "circles": [
           [
-            "0.707106782",
-            "0.292893218",
-            "0.292893218"
+            "1-sqrt(2)/2",
+            "1-sqrt(2)/2",
+            "1-sqrt(2)/2"
           ],
           [
-            "0.292893219",
-            "0.707106779",
-            "0.292893219"
+            "sqrt(2)/2",
+            "sqrt(2)/2",
+            "1-sqrt(2)/2"
           ]
         ]
       }

@@ -37,7 +37,7 @@ managed.
 
 ## The records
 
-78 problem families, 3062 sub-problems, 2794 still open.
+78 problem families, 3062 sub-problems, 2790 still open.
 `records/` holds today's snapshot of each family; the live files are at
 `https://minmaxarena.com/data/{slug}.json`, and the citable ones are the monthly frozen
 editions at `https://minmaxarena.com/data/editions/{YYYY-MM}/{slug}.json`, which never change
@@ -54,7 +54,7 @@ once published. Data is CC BY 4.0; see
 | [P06](https://minmaxarena.com/en/problems/graduated-circles-in-circle) | Packing circles of radius 1,2,…,n into a circle | 200 | 196 | [json](records/graduated-circles-in-circle.json) |
 | [P08](https://minmaxarena.com/en/problems/circles-in-an-l) | Equal circles in an L | 15 | 14 | [json](records/circles-in-an-l.json) |
 | [P09](https://minmaxarena.com/en/problems/circles-in-a-semicircle) | Equal circles in a half-disc | 14 | 13 | [json](records/circles-in-a-semicircle.json) |
-| [P10](https://minmaxarena.com/en/problems/circles-in-a-cross) | Equal circles in a plus sign | 16 | 13 | [json](records/circles-in-a-cross.json) |
+| [P10](https://minmaxarena.com/en/problems/circles-in-a-cross) | Equal circles in a plus sign | 16 | 11 | [json](records/circles-in-a-cross.json) |
 | [P100](https://minmaxarena.com/en/problems/rectangle-free-matrices) | Rectangle-free binary matrices | 32 | 1 | [json](records/rectangle-free-matrices.json) |
 | [P101](https://minmaxarena.com/en/problems/staircase-queens) | Three armies of queens on a staircase | 39 | 39 | [json](records/staircase-queens.json) |
 | [P102](https://minmaxarena.com/en/problems/single-deletion-autocorrelation) | Low autocorrelation after one deletion | 49 | 41 | [json](records/single-deletion-autocorrelation.json) |
@@ -73,7 +73,7 @@ once published. Data is CC BY 4.0; see
 | [P26](https://minmaxarena.com/en/problems/heilbronn-in-a-semicircle) | The smallest triangle in a half-disc | 10 | 10 | [json](records/heilbronn-in-a-semicircle.json) |
 | [P28](https://minmaxarena.com/en/problems/heilbronn-in-an-annulus) | The smallest triangle in an annulus | 10 | 10 | [json](records/heilbronn-in-an-annulus.json) |
 | [P29](https://minmaxarena.com/en/problems/heilbronn-in-triangle) | Heilbronn's problem in a triangle | 6 | 4 | [json](records/heilbronn-in-triangle.json) |
-| [P30](https://minmaxarena.com/en/problems/circles-in-a-quadrant) | Equal circles in a quadrant | 14 | 13 | [json](records/circles-in-a-quadrant.json) |
+| [P30](https://minmaxarena.com/en/problems/circles-in-a-quadrant) | Equal circles in a quadrant | 14 | 12 | [json](records/circles-in-a-quadrant.json) |
 | [P31](https://minmaxarena.com/en/problems/spread-points-in-a-quadrant) | Spreading points in a quadrant | 15 | 14 | [json](records/spread-points-in-a-quadrant.json) |
 | [P32](https://minmaxarena.com/en/problems/heilbronn-in-a-quadrant) | The smallest triangle in a quadrant | 10 | 10 | [json](records/heilbronn-in-a-quadrant.json) |
 | [P33](https://minmaxarena.com/en/problems/riesz-energy-in-a-square) | Riesz 2-energy in a square | 20 | 20 | [json](records/riesz-energy-in-a-square.json) |
@@ -84,7 +84,7 @@ once published. Data is CC BY 4.0; see
 | [P54](https://minmaxarena.com/en/problems/star-discrepancy) | Minimum star discrepancy in the unit square | 29 | 29 | [json](records/star-discrepancy.json) |
 | [P55](https://minmaxarena.com/en/problems/optimal-quantization) | Optimal quantization in the unit square | 25 | 25 | [json](records/optimal-quantization.json) |
 | [P56](https://minmaxarena.com/en/problems/uniform-mesh) | The most uniform sampling mesh in the unit square | 36 | 29 | [json](records/uniform-mesh.json) |
-| [P57](https://minmaxarena.com/en/problems/sum-of-radii) | Sum of radii in the unit square | 30 | 29 | [json](records/sum-of-radii.json) |
+| [P57](https://minmaxarena.com/en/problems/sum-of-radii) | Sum of radii in the unit square | 30 | 28 | [json](records/sum-of-radii.json) |
 | [P58](https://minmaxarena.com/en/problems/heilbronn-in-equilateral) | The smallest triangle in an equilateral triangle | 10 | 7 | [json](records/heilbronn-in-equilateral.json) |
 | [P59](https://minmaxarena.com/en/problems/l2-star-discrepancy) | Minimum L2-star discrepancy in the unit hypercube | 25 | 25 | [json](records/l2-star-discrepancy.json) |
 | [P60](https://minmaxarena.com/en/problems/line-packing) | Line packing in real projective space | 32 | 31 | [json](records/line-packing.json) |

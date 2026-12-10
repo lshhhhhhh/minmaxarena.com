@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-quadrant",
-  "generatedAt": "2026-12-07T17:17:08.476Z",
+  "generatedAt": "2026-12-10T21:01:32.625Z",
   "instances": [
     {
       "instanceId": "p30-n3-v2",
@@ -33,7 +33,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "recordedAt": "2026-12-10T04:41:45.996Z",
       "answer": {
         "centers": [
           [
@@ -61,38 +61,39 @@
       "objective": "maximize",
       "scoreStored": "205604646",
       "scoreDisplay": "0.205604646",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.205604646",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
+        "kind": "proven",
+        "exact": "1/(1+√2+√6)",
+        "source": "The maximum radius is 1/(1+√2+√6).",
+        "url": "https://minmaxarena.com/proofs/circles-in-a-quadrant-n4"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "recordedAt": "2026-12-10T04:41:45.996Z",
       "answer": {
         "centers": [
           [
-            "0.767326988",
-            "0.205604647"
+            "1/(1+sqrt(2)*(1+sqrt(3)))",
+            "1/(1+sqrt(2)*(1+sqrt(3)))"
           ],
           [
-            "0.210897681",
-            "0.22599577"
+            "1/(1+sqrt(2)*(1+sqrt(3)))",
+            "(2+sqrt(3))*1/(1+sqrt(2)*(1+sqrt(3)))"
           ],
           [
-            "0.561722341",
-            "0.561722341"
+            "(2+sqrt(3))*1/(1+sqrt(2)*(1+sqrt(3)))",
+            "1/(1+sqrt(2)*(1+sqrt(3)))"
           ],
           [
-            "0.205604647",
-            "0.767326988"
+            "(1+sqrt(3))*1/(1+sqrt(2)*(1+sqrt(3)))",
+            "(1+sqrt(3))*1/(1+sqrt(2)*(1+sqrt(3)))"
           ]
         ],
-        "radius": "0.205604646"
+        "radius": "1/(1+sqrt(2)*(1+sqrt(3)))"
       }
     },
     {
@@ -115,7 +116,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "recordedAt": "2026-12-10T04:41:45.996Z",
       "answer": {
         "centers": [
           [
@@ -162,7 +163,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "recordedAt": "2026-12-10T04:41:45.996Z",
       "answer": {
         "centers": [
           [
@@ -257,11 +258,11 @@
         "n": 8
       },
       "objective": "maximize",
-      "scoreStored": "150154806",
-      "scoreDisplay": "0.150154806",
-      "status": "open",
+      "scoreStored": "150154807",
+      "scoreDisplay": "0.150154807",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.150154807",
         "kind": "best",
@@ -270,45 +271,45 @@
         "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved; the table's figure is 0.150154807, the exact optimum is not writable on the nine-decimal grid, and shown here is the exact value the configuration's grid certificate reaches",
         "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
       },
-      "holder": null,
-      "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "holder": "Joost de Winter",
+      "method": "ai",
+      "recordedAt": "2026-12-09T21:26:47.017Z",
       "answer": {
         "centers": [
           [
-            "0.536165362",
-            "0.150154807"
+            "0.5361653620435044665713874074",
+            "0.1501548070847413219701743141"
           ],
           [
-            "0.836474976",
-            "0.150154807"
+            "0.8364749762129871105117360357",
+            "0.1501548070847413219701743141"
           ],
           [
-            "0.152484519",
-            "0.22743405"
+            "0.1524789678300157909989860408",
+            "0.2274284988300157909989860408"
           ],
           [
-            "0.43171456",
-            "0.43171456"
+            "0.4317145595861040807909971845",
+            "0.4317145595861040807909971845"
           ],
           [
-            "0.732024174",
-            "0.43171456"
+            "0.7320241737555867247313458128",
+            "0.4317145595861040807909971845"
           ],
           [
-            "0.150154807",
-            "0.536165362"
+            "0.1501548070847413219701743141",
+            "0.5361653620435044665713874074"
           ],
           [
-            "0.43171456",
-            "0.732024174"
+            "0.4317145595861040807909971845",
+            "0.7320241737555867247313458128"
           ],
           [
-            "0.150154807",
-            "0.836474976"
+            "0.1501548070847413219701743141",
+            "0.8364749762129871105117360357"
           ]
         ],
-        "radius": "0.150154806"
+        "radius": "0.150154807"
       }
     },
     {
@@ -331,7 +332,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "recordedAt": "2026-12-10T04:41:45.996Z",
       "answer": {
         "centers": [
           [
@@ -450,11 +451,11 @@
         "n": 11
       },
       "objective": "maximize",
-      "scoreStored": "127840595",
-      "scoreDisplay": "0.127840595",
-      "status": "open",
+      "scoreStored": "127840596",
+      "scoreDisplay": "0.127840596",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.127840596",
         "kind": "best",
@@ -463,57 +464,57 @@
         "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved; the table's figure is 0.127840596, the exact optimum is not writable on the nine-decimal grid, and shown here is the exact value the configuration's grid certificate reaches",
         "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
       },
-      "holder": null,
-      "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "holder": "Joost de Winter",
+      "method": "ai",
+      "recordedAt": "2026-12-09T21:26:29.493Z",
       "answer": {
         "centers": [
           [
-            "0.127840596",
-            "0.127840596"
+            "0.1278405961258678628909298896",
+            "0.1278405961258678628909298896"
           ],
           [
-            "0.862739131",
-            "0.127840596"
+            "0.8627391307621697707916511769",
+            "0.1278405961258678628909298896"
           ],
           [
-            "0.383521788",
-            "0.127840596"
+            "0.3835217883776035886727896687",
+            "0.1278405961258678628909298896"
           ],
           [
-            "0.62313046",
-            "0.217062548"
+            "0.6231304595698866797322204228",
+            "0.2170625483614999416175493352"
           ],
           [
-            "0.217062548",
-            "0.367449267"
+            "0.2170625483614999416175493352",
+            "0.3674492673181509539503606437"
           ],
           [
-            "0.467328881",
-            "0.41979079"
+            "0.4673288805925510631010673133",
+            "0.4197907902505818322309741408"
           ],
           [
-            "0.749692826",
-            "0.443821947"
+            "0.7496872748300157909989860408",
+            "0.4438163958300157909989860408"
           ],
           [
-            "0.127840596",
-            "0.607057939"
+            "0.1278405961258678628909298896",
+            "0.6070579385104340450097913977"
           ],
           [
-            "0.585212787",
-            "0.646674586"
+            "0.5852127865636467561756827589",
+            "0.6466745860233670559184897233"
           ],
           [
-            "0.372534902",
-            "0.788593541"
+            "0.3725349024112188694546460865",
+            "0.78859354058446685016528977"
           ],
           [
-            "0.127840596",
-            "0.862739131"
+            "0.1278405961258678628909298896",
+            "0.8627391307621697707916511769"
           ]
         ],
-        "radius": "0.127840595"
+        "radius": "0.127840596"
       }
     },
     {
@@ -536,7 +537,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "recordedAt": "2026-12-10T04:41:45.996Z",
       "answer": {
         "centers": [
           [
@@ -598,11 +599,11 @@
         "n": 13
       },
       "objective": "maximize",
-      "scoreStored": "118280293",
-      "scoreDisplay": "0.118280293",
-      "status": "open",
+      "scoreStored": "118280294",
+      "scoreDisplay": "0.118280294",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.118280294",
         "kind": "best",
@@ -611,65 +612,65 @@
         "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved; the table's figure is 0.118280294, the exact optimum is not writable on the nine-decimal grid, and shown here is the exact value the configuration's grid certificate reaches",
         "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
       },
-      "holder": null,
-      "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "holder": "Joost de Winter",
+      "method": "ai",
+      "recordedAt": "2026-12-09T21:26:39.042Z",
       "answer": {
         "centers": [
           [
-            "0.8737502",
-            "0.118280294"
+            "0.8737501999505733528593149632",
+            "0.1182802940431665409697512992"
           ],
           [
-            "0.409221089",
-            "0.118280294"
+            "0.4092210892000402312293362595",
+            "0.1182802940431665409697512992"
           ],
           [
-            "0.160488362",
-            "0.11990848"
+            "0.1604828108300157909989860408",
+            "0.1199029288300157909989860408"
           ],
           [
-            "0.641485645",
-            "0.163158888"
+            "0.6414856445753067920443256114",
+            "0.1631588875157954109303616124"
           ],
           [
-            "0.346326834",
-            "0.346326834"
+            "0.3463268343399902282675995331",
+            "0.3463268343399902282675995331"
           ],
           [
-            "0.810855945",
-            "0.346326834"
+            "0.8108559450905233498975782368",
+            "0.3463268343399902282675995331"
           ],
           [
-            "0.57859139",
-            "0.391205428"
+            "0.578591389715256789082588885",
+            "0.3912054278126190982282098463"
           ],
           [
-            "0.118280294",
-            "0.409221089"
+            "0.1182802940431665409697512992",
+            "0.4092210892000402312293362595"
           ],
           [
-            "0.391205428",
-            "0.57859139"
+            "0.3912054278126190982282098463",
+            "0.578591389715256789082588885"
           ],
           [
-            "0.623469983",
-            "0.623469983"
+            "0.6234699831878856590431991982",
+            "0.6234699831878856590431991982"
           ],
           [
-            "0.163158888",
-            "0.641485645"
+            "0.1631588875157954109303616124",
+            "0.6414856445753067920443256114"
           ],
           [
-            "0.346326834",
-            "0.810855945"
+            "0.3463268343399902282675995331",
+            "0.8108559450905233498975782368"
           ],
           [
-            "0.118280294",
-            "0.8737502"
+            "0.1182802940431665409697512992",
+            "0.8737501999505733528593149632"
           ]
         ],
-        "radius": "0.118280293"
+        "radius": "0.118280294"
       }
     },
     {
@@ -692,7 +693,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "recordedAt": "2026-12-10T04:41:45.996Z",
       "answer": {
         "centers": [
           [
@@ -864,7 +865,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-07T08:36:33.034Z",
+      "recordedAt": "2026-12-10T04:41:45.996Z",
       "answer": {
         "centers": [
           [
