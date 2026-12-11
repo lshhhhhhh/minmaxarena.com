@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-triangle",
-  "generatedAt": "2026-12-10T21:01:31.457Z",
+  "generatedAt": "2026-12-11T22:08:26.618Z",
   "instances": [
     {
       "instanceId": "p16-n4-v2",
@@ -7370,21 +7370,18 @@
       "objective": "maximize",
       "scoreStored": "13174496065145096",
       "scoreDisplay": "0.114780207",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.114780101",
+        "display": "0.11478020763679205264755873",
         "kind": "best",
         "range": {
-          "lower": "0.114780098",
-          "upper": "0.114780102"
+          "lower": "0.11478020763679205264755873",
+          "upper": "0.11478020763679205264755874"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.114780101843661777760004140266",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Eckard Specht (2009–2010) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_54.txt gives an original radius of 0.0479873609428869115594175930427084940081605160.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "joegun",
       "method": "ai",
@@ -10040,21 +10037,18 @@
       "objective": "maximize",
       "scoreStored": "10853351487329655",
       "scoreDisplay": "0.104179419",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.104179401",
+        "display": "0.10417941969184535631406699",
         "kind": "best",
         "range": {
-          "lower": "0.104179398",
-          "upper": "0.104179402"
+          "lower": "0.10417941969184535631406699",
+          "upper": "0.10417941969184535631406700"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.104179401422913080565102119096",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites David W. Cantrell (2010-10-26) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_64.txt gives an original radius of 0.0442245732074907082170406322429805618526725050.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "joegun",
       "method": "ai",
@@ -10919,21 +10913,18 @@
       "objective": "maximize",
       "scoreStored": "10337395595266263",
       "scoreDisplay": "0.101672983",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.10165641",
+        "display": "0.10167298360560814936136689",
         "kind": "best",
         "range": {
-          "lower": "0.101656407",
-          "upper": "0.101656411"
+          "lower": "0.10167298360560814936136689",
+          "upper": "0.10167298360560814936136690"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.101656410685815891681288042758",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Eckard Specht (2009–2010) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_67.txt gives an original radius of 0.0433179421430053613178642908913049197108605990.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "joegun",
       "method": "ai",
@@ -11220,21 +11211,18 @@
       "objective": "maximize",
       "scoreStored": "10165406661128387",
       "scoreDisplay": "0.100823641",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.100821641",
+        "display": "0.10082364138002747202222911",
         "kind": "best",
         "range": {
-          "lower": "0.100821638",
-          "upper": "0.100821642"
+          "lower": "0.10082364138002747202222911",
+          "upper": "0.10082364138002747202222912"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.100821641235024471939076071659",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Claudia Orquídea López Soto (2011-02-26) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_68.txt gives an original radius of 0.0430092155055464745140051936977786830738750990.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "joegun",
       "method": "ai",
@@ -12785,21 +12773,18 @@
       "objective": "maximize",
       "scoreStored": "9402385257148377",
       "scoreDisplay": "0.096965897",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.096965881",
+        "display": "0.09696589739258012504539232",
         "kind": "best",
         "range": {
-          "lower": "0.096965878",
-          "upper": "0.096965882"
+          "lower": "0.09696589739258012504539232",
+          "upper": "0.09696589739258012504539233"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.096965881252392168466377198381",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites David W. Cantrell (2011-03-09) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_73.txt gives an original radius of 0.0415973001419866617743263152781673466455626530.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -14109,21 +14094,18 @@
       "objective": "maximize",
       "scoreStored": "8865458180704508",
       "scoreDisplay": "0.094156562",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.094155925",
+        "display": "0.09415656206927114020202334",
         "kind": "best",
         "range": {
-          "lower": "0.094155922",
-          "upper": "0.094155926"
+          "lower": "0.09415656206927114020202334",
+          "upper": "0.09415656206927114020202335"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.094155925556115242070254814202",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites David W. Cantrell (2010-10-26) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_77.txt gives an original radius of 0.0405590153133428099692289622816929607780419700.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "joegun",
       "method": "ai",
@@ -14795,21 +14777,18 @@
       "objective": "maximize",
       "scoreStored": "8613487228974767",
       "scoreDisplay": "0.092808874",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.092749675",
+        "display": "0.09280887473175594762803633",
         "kind": "best",
         "range": {
-          "lower": "0.092749672",
-          "upper": "0.092749676"
+          "lower": "0.09280887473175594762803633",
+          "upper": "0.09280887473175594762803634"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.092749675936786006890440995718",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Eckard Specht (2009–2010) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_79.txt gives an original radius of 0.0400578806831947281542973843532685308828327320.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "joegun",
       "method": "ai",
@@ -16580,21 +16559,18 @@
       "objective": "maximize",
       "scoreStored": "8052425695324486",
       "scoreDisplay": "0.089735309",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.089733673",
+        "display": "0.08973530907800165744149692",
         "kind": "best",
         "range": {
-          "lower": "0.08973367",
-          "upper": "0.089733674"
+          "lower": "0.08973530907800165744149692",
+          "upper": "0.08973530907800165744149693"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.089733673317322938087103263967",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Eckard Specht (2009–2010) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_84.txt gives an original radius of 0.0389075017129793075416194547758742007645489400.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -18080,21 +18056,18 @@
       "objective": "maximize",
       "scoreStored": "7667241637522191",
       "scoreDisplay": "0.087562786",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.087562505",
+        "display": "0.08756278683049204551526081",
         "kind": "best",
         "range": {
-          "lower": "0.087562502",
-          "upper": "0.087562506"
+          "lower": "0.08756278683049204551526081",
+          "upper": "0.08756278683049204551526082"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.087562505947546614958533776458",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Eckard Specht (2011-03-18) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_88.txt gives an original radius of 0.0380880315169675612864436352649063588315643470.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "joegun",
       "method": "ai",
@@ -20045,21 +20018,18 @@
       "objective": "maximize",
       "scoreStored": "7212947663068942",
       "scoreDisplay": "0.084929074",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.084928599",
+        "display": "0.08492907430950217709303555",
         "kind": "best",
         "range": {
-          "lower": "0.084928596",
-          "upper": "0.0849286"
+          "lower": "0.08492907430950217709303555",
+          "upper": "0.08492907430950217709303556"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.084928599119251415876899847013",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites David W. Cantrell (2010-10-26) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_93.txt gives an original radius of 0.0370874826996926319836072513287843965896642880.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "joegun",
       "method": "ai",
@@ -21272,21 +21242,18 @@
       "objective": "maximize",
       "scoreStored": "6966751938638966",
       "scoreDisplay": "0.08346707",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.08346674",
+        "display": "0.08346707098394531554413067",
         "kind": "best",
         "range": {
-          "lower": "0.083466737",
-          "upper": "0.083466741"
+          "lower": "0.08346707098394531554413067",
+          "upper": "0.08346707098394531554413068"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.083466740924861234781902767178",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Eckard Specht (2009–2010) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_96.txt gives an original radius of 0.0365286677931094518274526047755145966570910990.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "joegun",
       "method": "ai",
@@ -21689,21 +21656,18 @@
       "objective": "maximize",
       "scoreStored": "6898482101929309",
       "scoreDisplay": "0.083057101",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.08305386",
+        "display": "0.08305710145393534980945011",
         "kind": "best",
         "range": {
-          "lower": "0.083053857",
-          "upper": "0.083053861"
+          "lower": "0.08305710145393534980945011",
+          "upper": "0.08305710145393534980945012"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.083053860023443209730331620826",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Eckard Specht (2009–2010) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_97.txt gives an original radius of 0.0363715284199199281759987132516758815589993240.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -22110,21 +22074,18 @@
       "objective": "maximize",
       "scoreStored": "6819577597530500",
       "scoreDisplay": "0.082580733",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.082580102",
+        "display": "0.08258073381564552901887920",
         "kind": "best",
         "range": {
-          "lower": "0.082580099",
-          "upper": "0.082580103"
+          "lower": "0.08258073381564552901887920",
+          "upper": "0.08258073381564552901887921"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.08258010267682411184523584988",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Eckard Specht (2009–2010) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_98.txt gives an original radius of 0.0361886968311703851470510085096520935535529960.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -22539,17 +22500,14 @@
       "settled": false,
       "recordStatus": "ahead",
       "knownBest": {
-        "display": "0.082104664",
+        "display": "0.08210514028834774108440272",
         "kind": "best",
         "range": {
-          "lower": "0.082104661",
-          "upper": "0.082104665"
+          "lower": "0.08210514028834774108440272",
+          "upper": "0.08210514028834774108440273"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.08210466473041079330198208051",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Eckard Specht (2009–2010) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Moki & Julio’s public coordinate certificate crt_99.txt gives an original radius of 0.0360059021783856820661453455181355844751476500.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crt.zip"
       },
       "holder": "joegun",
       "method": "ai",

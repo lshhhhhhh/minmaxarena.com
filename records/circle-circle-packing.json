@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circle-circle-packing",
-  "generatedAt": "2026-12-10T21:01:28.946Z",
+  "generatedAt": "2026-12-11T22:08:23.705Z",
   "instances": [
     {
       "instanceId": "p02-n1-v1",
@@ -83680,19 +83680,18 @@
       "objective": "maximize",
       "scoreStored": "65072911",
       "scoreDisplay": "0.065072911",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.065072910980",
+        "display": "0.065072911027",
         "kind": "best",
         "range": {
-          "lower": "0.0650729109795",
-          "upper": "0.0650729109805"
+          "lower": "0.0650729110265",
+          "upper": "0.0650729110275"
         },
-        "precision": "rounded",
         "certificateDisplay": "0.06507291",
-        "source": "Packomania's cci radius table and public coordinates (Eckard Specht); the source precision is preserved and the coordinates are conservatively repaired to the site's nine-place grid",
+        "source": "Row 197 of Packomania’s cci table, reference [27].",
         "url": "https://www.packomania.com/cci/cci197.html"
       },
       "holder": "Joost de Winter",
