@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/equilateral-triangles-covering-a-disc",
-  "generatedAt": "2026-12-02T00:01:55.174Z",
+  "generatedAt": "2026-12-12T20:53:24.694Z",
   "instances": [
     {
       "instanceId": "p78-n7-v1",
@@ -1178,8 +1178,8 @@
         "n": 18
       },
       "objective": "minimize",
-      "scoreStored": "677850412",
-      "scoreDisplay": "0.677850412",
+      "scoreStored": "677850411",
+      "scoreDisplay": "0.677850411",
       "status": "matched",
       "settled": false,
       "recordStatus": "matched",
@@ -1197,119 +1197,119 @@
         "source": "Maurizio Morandi's arrangement (August 2009), listed in Friedman's table only as the truncated r = 1.475+; as a common side s = 1/r the true value lies between 0.677506775067750 and 0.677966101694916, and the upper end is shown. Inside the window is level; only below its lower end is ahead. The site reconstructed the same contact topology from the public raster, and its nine-decimal certificate verifies at 0.687854879 without pretending to be unpublished source coordinates. Optimality is open",
         "url": "https://erich-friedman.github.io/packing/tricovcir/"
       },
-      "holder": "zzzcy",
+      "holder": "Joost de Winter",
       "method": "ai",
-      "recordedAt": "2026-10-04T14:52:49.778Z",
+      "recordedAt": "2026-12-12T08:44:50.400Z",
       "answer": {
-        "side": "0.677850412",
+        "side": "0.677850411",
         "triangles": [
           {
             "down": false,
-            "turn": "0.577659581",
-            "x": "1.156842693",
-            "y": "1.706554998"
+            "turn": "0.548796437",
+            "x": "0.457614059",
+            "y": "0.512006828"
           },
           {
             "down": true,
-            "turn": "0.577659581",
-            "x": "1.267041469",
-            "y": "1.897629531"
-          },
-          {
-            "down": true,
-            "turn": "0.000231953",
-            "x": "1.344791051",
-            "y": "1.604147731"
-          },
-          {
-            "down": true,
-            "turn": "0.577659581",
-            "x": "0.380918372",
-            "y": "1.875927820"
+            "turn": "0.548796438",
+            "x": "-0.076375267",
+            "y": "1.122763158"
           },
           {
             "down": false,
-            "turn": "0.577659581",
-            "x": "0.836549339",
-            "y": "1.289103450"
-          },
-          {
-            "down": false,
-            "turn": "0.000231953",
-            "x": "1.744935323",
-            "y": "1.122945441"
-          },
-          {
-            "down": false,
-            "turn": "0.577659581",
-            "x": "2.041177665",
-            "y": "0.829565000"
+            "turn": "-0.606628093",
+            "x": "0.304451604",
+            "y": "1.027021669"
           },
           {
             "down": true,
-            "turn": "0.577659581",
-            "x": "0.085352178",
-            "y": "1.415693420"
-          },
-          {
-            "down": true,
-            "turn": "0.000231953",
-            "x": "0.128307335",
-            "y": "1.122195478"
+            "turn": "0.548796437",
+            "x": "0.352601490",
+            "y": "0.347070736"
           },
           {
             "down": false,
-            "turn": "0.000231953",
-            "x": "1.012289225",
-            "y": "1.006312424"
+            "turn": "-0.606628093",
+            "x": "0.637203684",
+            "y": "0.436051951"
           },
           {
             "down": false,
-            "turn": "0.577659581",
-            "x": "1.169595824",
-            "y": "0.712867530"
-          },
-          {
-            "down": true,
-            "turn": "-0.577041040",
-            "x": "1.638879820",
-            "y": "0.939054964"
+            "turn": "-0.021683472",
+            "x": "0.365062161",
+            "y": "1.318185914"
           },
           {
             "down": false,
-            "turn": "0.577659581",
-            "x": "1.780718244",
-            "y": "0.352085024"
-          },
-          {
-            "down": true,
-            "turn": "0.577659581",
-            "x": "0.361177000",
-            "y": "0.938462230"
+            "turn": "-0.606628093",
+            "x": "0.488580291",
+            "y": "1.716400529"
           },
           {
             "down": false,
-            "turn": "0.577659581",
-            "x": "1.169449315",
-            "y": "0.351801453"
+            "turn": "-0.021683472",
+            "x": "1.053421352",
+            "y": "-0.003258599"
+          },
+          {
+            "down": true,
+            "turn": "-0.021683472",
+            "x": "1.475982163",
+            "y": "0.456215800"
+          },
+          {
+            "down": true,
+            "turn": "-0.606628093",
+            "x": "0.988514548",
+            "y": "1.008397458"
+          },
+          {
+            "down": true,
+            "turn": "-0.021683472",
+            "x": "1.176432977",
+            "y": "1.282982690"
+          },
+          {
+            "down": true,
+            "turn": "-0.606628093",
+            "x": "1.097777198",
+            "y": "1.580189331"
           },
           {
             "down": false,
-            "turn": "-0.577041040",
-            "x": "0.219883234",
-            "y": "0.351360944"
+            "turn": "-0.606628093",
+            "x": "1.032374954",
+            "y": "1.705742149"
           },
           {
             "down": true,
-            "turn": "-0.577041040",
-            "x": "1.475110529",
-            "y": "0.294282047"
+            "turn": "-0.606628093",
+            "x": "1.531483903",
+            "y": "0.747601703"
+          },
+          {
+            "down": false,
+            "turn": "0.548796437",
+            "x": "1.653382268",
+            "y": "1.148925784"
           },
           {
             "down": true,
-            "turn": "-0.577041039",
-            "x": "0.864155861",
-            "y": "0.293454743"
+            "turn": "-0.021683472",
+            "x": "1.778912461",
+            "y": "0.907945222"
+          },
+          {
+            "down": true,
+            "turn": "-0.606628093",
+            "x": "1.745347083",
+            "y": "1.732523627"
+          },
+          {
+            "down": false,
+            "turn": "-0.021683472",
+            "x": "1.846058724",
+            "y": "0.905031924"
           }
         ]
       }
