@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-a-quadrant",
-  "generatedAt": "2026-12-12T20:53:21.717Z",
+  "generatedAt": "2026-12-13T20:05:12.590Z",
   "instances": [
     {
       "instanceId": "p31-n4-v2",
@@ -151,10 +151,17 @@
       "objective": "maximize",
       "scoreStored": "267949192431122706",
       "scoreDisplay": "0.51763809",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.51763809",
+        "kind": "proven",
+        "exact": "(√6−√2)/2",
+        "proofScope": "continuous",
+        "source": "Continuous optimality proved by joegun #353.",
+        "url": "https://minmaxarena.com/proofs/spread-points-in-a-quadrant-n7"
+      },
       "holder": "59.27%",
       "method": "ai",
       "recordedAt": "2026-12-07T13:26:51.026Z",

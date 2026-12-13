@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-quadrant",
-  "generatedAt": "2026-12-10T21:01:32.625Z",
+  "generatedAt": "2026-12-13T20:05:12.533Z",
   "instances": [
     {
       "instanceId": "p30-n3-v2",
@@ -33,7 +33,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -73,7 +73,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -105,18 +105,20 @@
       "objective": "maximize",
       "scoreStored": "180960531",
       "scoreDisplay": "0.180960531",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.180960531",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
+        "display": "0.1809605316538683",
+        "kind": "proven",
+        "exact": "1/(1+√(12+6√2))",
+        "proofScope": "continuous",
+        "source": "Construction source: Eckard Specht. Continuous optimality proved by joegun #353.",
+        "url": "https://minmaxarena.com/proofs/circles-in-a-quadrant-n5-n7"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -163,7 +165,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -203,16 +205,17 @@
       "objective": "maximize",
       "scoreStored": "163243161",
       "scoreDisplay": "0.163243161",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.163243161",
-        "kind": "best",
-        "precision": "rounded",
+        "display": "0.163243161142004",
+        "kind": "proven",
+        "exact": "sin(π/16)/(1+sin(π/16))",
+        "proofScope": "continuous",
         "certificateDisplay": "0.16324316",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved; the table's figure is 0.163243161, the exact optimum is not writable on the nine-decimal grid, and shown here is the exact value the configuration's grid certificate reaches",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
+        "source": "Construction source: Eckard Specht. Continuous optimality proved by joegun #353.",
+        "url": "https://minmaxarena.com/proofs/circles-in-a-quadrant-n5-n7"
       },
       "holder": "59.27%",
       "method": "ai",
@@ -332,7 +335,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -537,7 +540,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -693,7 +696,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -865,7 +868,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [

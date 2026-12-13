@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-semicircle",
-  "generatedAt": "2026-12-10T21:01:30.573Z",
+  "generatedAt": "2026-12-13T20:05:10.778Z",
   "instances": [
     {
       "instanceId": "p09-n3-v2",
@@ -33,7 +33,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -61,18 +61,20 @@
       "objective": "maximize",
       "scoreStored": "276768653",
       "scoreDisplay": "0.276768653",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.276768653",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/csc/csc.html"
+        "display": "0.2767686539141552",
+        "kind": "proven",
+        "exact": "1/(1+√(4+2√2))",
+        "proofScope": "continuous",
+        "source": "Construction source: Eckard Specht. Continuous optimality proved by joegun #353.",
+        "url": "https://minmaxarena.com/proofs/circles-in-a-semicircle-n4-n5"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -104,18 +106,20 @@
       "objective": "maximize",
       "scoreStored": "261203874",
       "scoreDisplay": "0.261203874",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.261203874",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/csc/csc.html"
+        "display": "0.2612038749637414",
+        "kind": "proven",
+        "exact": "1/(1+2√2)",
+        "proofScope": "continuous",
+        "source": "Construction source: Eckard Specht. Continuous optimality proved by joegun #353.",
+        "url": "https://minmaxarena.com/proofs/circles-in-a-semicircle-n4-n5"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -215,7 +219,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -270,7 +274,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -329,7 +333,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -461,7 +465,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [
@@ -609,7 +613,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-10T04:41:45.996Z",
+      "recordedAt": "2026-12-13T04:51:33.262Z",
       "answer": {
         "centers": [
           [

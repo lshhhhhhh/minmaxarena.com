@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-an-l",
-  "generatedAt": "2026-12-08T16:54:41.933Z",
+  "generatedAt": "2026-12-13T20:05:10.692Z",
   "instances": [
     {
       "instanceId": "p08-n4-v2",
@@ -65,12 +65,18 @@
       "objective": "maximize",
       "scoreStored": "345967316",
       "scoreDisplay": "0.345967316",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.34602076124567474048443",
         "kind": "best",
+        "range": {
+          "lower": "0.345960906417574814046012",
+          "upper": "0.34602076124567474048443",
+          "lowerInclusive": false,
+          "upperInclusive": true
+        },
         "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
         "url": "https://erich-friedman.github.io/packing/cirinl/"
       },
@@ -112,14 +118,19 @@
       "objective": "maximize",
       "scoreStored": "311696387",
       "scoreDisplay": "0.311696387",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.311720698254364089775562",
-        "kind": "best",
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "display": "0.311696387796493",
+        "kind": "proven",
+        "range": {
+          "lower": "0.311696387796493",
+          "upper": "0.311696387796495"
+        },
+        "proofScope": "continuous",
+        "source": "Construction source: David W. Cantrell. Continuous optimality proved by 59.27% #210. The radius is the unique root of the contact equation in the stated interval.",
+        "url": "https://minmaxarena.com/proofs/circles-in-an-l-n6-n8"
       },
       "holder": "HwaterB",
       "method": "human",
@@ -163,12 +174,18 @@
       "objective": "maximize",
       "scoreStored": "294667021",
       "scoreDisplay": "0.294667021",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.294681007809046706939738",
         "kind": "best",
+        "range": {
+          "lower": "0.294637595757218621096051",
+          "upper": "0.294681007809046706939738",
+          "lowerInclusive": false,
+          "upperInclusive": true
+        },
         "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
         "url": "https://erich-friedman.github.io/packing/cirinl/"
       },
@@ -218,14 +235,19 @@
       "objective": "maximize",
       "scoreStored": "281046846",
       "scoreDisplay": "0.281046846",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.281056773468240584598089",
-        "kind": "best",
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "display": "0.281046846696219",
+        "kind": "proven",
+        "range": {
+          "lower": "0.281046846696219",
+          "upper": "0.281046846696221"
+        },
+        "proofScope": "continuous",
+        "source": "Construction source: Erich Friedman. Continuous optimality proved by 59.27% #210. The radius is the unique root of the contact equation in the stated interval.",
+        "url": "https://minmaxarena.com/proofs/circles-in-an-l-n6-n8"
       },
       "holder": "邱仲普",
       "method": "ai",
@@ -341,12 +363,18 @@
       "objective": "maximize",
       "scoreStored": "262181923",
       "scoreDisplay": "0.262181923",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.262191924488725747246985",
         "kind": "best",
+        "range": {
+          "lower": "0.262157556691571634552365",
+          "upper": "0.262191924488725747246985",
+          "lowerInclusive": false,
+          "upperInclusive": true
+        },
         "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
         "url": "https://erich-friedman.github.io/packing/cirinl/"
       },
@@ -556,12 +584,18 @@
       "objective": "maximize",
       "scoreStored": "226950611",
       "scoreDisplay": "0.226950611",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.226963231956423059464367",
         "kind": "best",
+        "range": {
+          "lower": "0.226937478724611369567684",
+          "upper": "0.226963231956423059464367",
+          "lowerInclusive": false,
+          "upperInclusive": true
+        },
         "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
         "url": "https://erich-friedman.github.io/packing/cirinl/"
       },
@@ -635,12 +669,18 @@
       "objective": "maximize",
       "scoreStored": "220121448",
       "scoreDisplay": "0.220121448",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.220143093010456796917997",
         "kind": "best",
+        "range": {
+          "lower": "0.220118864186660796830288",
+          "upper": "0.220143093010456796917997",
+          "lowerInclusive": false,
+          "upperInclusive": true
+        },
         "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
         "url": "https://erich-friedman.github.io/packing/cirinl/"
       },
@@ -718,12 +758,18 @@
       "objective": "maximize",
       "scoreStored": "212480025",
       "scoreDisplay": "0.212480025",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.212494687632809179770506",
         "kind": "best",
+        "range": {
+          "lower": "0.212472113035164134707319",
+          "upper": "0.212494687632809179770506",
+          "lowerInclusive": false,
+          "upperInclusive": true
+        },
         "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
         "url": "https://erich-friedman.github.io/packing/cirinl/"
       },
@@ -805,12 +851,18 @@
       "objective": "maximize",
       "scoreStored": "207560473",
       "scoreDisplay": "0.207560473",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.207576543850544888427608",
         "kind": "best",
+        "range": {
+          "lower": "0.2075550020755500207555",
+          "upper": "0.207576543850544888427608",
+          "lowerInclusive": false,
+          "upperInclusive": true
+        },
         "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
         "url": "https://erich-friedman.github.io/packing/cirinl/"
       },
@@ -896,12 +948,18 @@
       "objective": "maximize",
       "scoreStored": "199914964",
       "scoreDisplay": "0.199914964",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.199915036109653397306145",
         "kind": "best",
+        "range": {
+          "lower": "0.199914836279744828702972",
+          "upper": "0.199915036109653397306145",
+          "lowerInclusive": false,
+          "upperInclusive": true
+        },
         "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
         "url": "https://erich-friedman.github.io/packing/cirinl/"
       },
@@ -991,12 +1049,18 @@
       "objective": "maximize",
       "scoreStored": "194668325",
       "scoreDisplay": "0.194668325",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
+      "recordStatus": "matched",
       "knownBest": {
         "display": "0.19466842127803711937457",
         "kind": "best",
+        "range": {
+          "lower": "0.194668231799250332639341",
+          "upper": "0.19466842127803711937457",
+          "lowerInclusive": false,
+          "upperInclusive": true
+        },
         "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
         "url": "https://erich-friedman.github.io/packing/cirinl/"
       },

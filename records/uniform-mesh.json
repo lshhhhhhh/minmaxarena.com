@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/uniform-mesh",
-  "generatedAt": "2026-12-11T22:08:28.925Z",
+  "generatedAt": "2026-12-13T20:05:13.556Z",
   "instances": [
     {
       "instanceId": "p56-n5-v1",
@@ -223,10 +223,20 @@
       "objective": "minimize",
       "scoreStored": "1396096124776238",
       "scoreDisplay": "1.181565116605",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "1.181565116604344294",
+        "kind": "proven",
+        "range": {
+          "lower": "1.181565116604344294",
+          "upper": "1.181565116604344295"
+        },
+        "proofScope": "continuous",
+        "source": "Construction source: joegun #353. Continuous optimality proved by Yakup Akyar #370. Checked in Lean 4.36.0.",
+        "url": "https://minmaxarena.com/proofs/uniform-mesh-n9"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-08T06:00:01.569Z",

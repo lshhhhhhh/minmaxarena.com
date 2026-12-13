@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-right-triangle",
-  "generatedAt": "2026-10-19T10:57:01.266Z",
+  "generatedAt": "2026-12-13T20:05:10.948Z",
   "instances": [
     {
       "instanceId": "p11-n2-v1",
@@ -144,10 +144,17 @@
       "objective": "maximize",
       "scoreStored": "122549019",
       "scoreDisplay": "0.122549019",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.1225490196078431",
+        "kind": "proven",
+        "exact": "25/204",
+        "proofScope": "continuous",
+        "source": "Continuous optimality proved by 59.27% #210 · joegun #353.",
+        "url": "https://minmaxarena.com/proofs/circles-in-right-triangle-n5"
+      },
       "holder": "邱仲普",
       "method": "ai",
       "recordedAt": "2026-09-02T03:24:20.204Z",
