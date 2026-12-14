@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/single-deletion-autocorrelation",
-  "generatedAt": "2026-12-13T20:05:16.532Z",
+  "generatedAt": "2026-12-14T22:58:08.859Z",
   "instances": [
     {
       "instanceId": "p102-n32-v1",
@@ -33,7 +33,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-13T04:51:33.262Z",
+      "recordedAt": "2026-12-14T21:44:51.009Z",
       "answer": {
         "sequence": "10101010000000011110000110011001"
       }
@@ -59,7 +59,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-13T04:51:33.262Z",
+      "recordedAt": "2026-12-14T21:44:51.009Z",
       "answer": {
         "sequence": "101010100000000011110000110011001"
       }
@@ -85,7 +85,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-13T04:51:33.262Z",
+      "recordedAt": "2026-12-14T21:44:51.009Z",
       "answer": {
         "sequence": "1010100110011000111100001011111111"
       }
@@ -111,7 +111,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-13T04:51:33.262Z",
+      "recordedAt": "2026-12-14T21:44:51.009Z",
       "answer": {
         "sequence": "10110101010000000011110000110011001"
       }
@@ -137,7 +137,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-13T04:51:33.262Z",
+      "recordedAt": "2026-12-14T21:44:51.009Z",
       "answer": {
         "sequence": "101100110011110000111101010000000010"
       }
@@ -189,7 +189,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-13T04:51:33.262Z",
+      "recordedAt": "2026-12-14T21:44:51.009Z",
       "answer": {
         "sequence": "10101010110011001111111110110000111100"
       }
@@ -229,10 +229,16 @@
       "objective": "minimize",
       "scoreStored": "299",
       "scoreDisplay": "299",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "299",
+        "kind": "proven",
+        "exact": "299",
+        "source": "Exhaustive proof by Jordan D. Endres #358, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n40-n47"
+      },
       "holder": "59.27%",
       "method": "ai",
       "recordedAt": "2026-12-06T05:48:50.459Z",
@@ -249,10 +255,16 @@
       "objective": "minimize",
       "scoreStored": "316",
       "scoreDisplay": "316",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "316",
+        "kind": "proven",
+        "exact": "316",
+        "source": "Exhaustive proof by Jordan D. Endres #358, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n40-n47"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-06T04:09:15.962Z",
@@ -269,10 +281,16 @@
       "objective": "minimize",
       "scoreStored": "320",
       "scoreDisplay": "320",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "320",
+        "kind": "proven",
+        "exact": "320",
+        "source": "Exhaustive proof by Jordan D. Endres #358, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n40-n47"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-06T04:09:34.375Z",
@@ -289,10 +307,16 @@
       "objective": "minimize",
       "scoreStored": "349",
       "scoreDisplay": "349",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "349",
+        "kind": "proven",
+        "exact": "349",
+        "source": "Exhaustive proof by Jordan D. Endres #358, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n40-n47"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-06T04:09:52.963Z",
@@ -309,10 +333,16 @@
       "objective": "minimize",
       "scoreStored": "361",
       "scoreDisplay": "361",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "361",
+        "kind": "proven",
+        "exact": "361",
+        "source": "Exhaustive proof by Jordan D. Endres #358, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n40-n47"
+      },
       "holder": "59.27%",
       "method": "ai",
       "recordedAt": "2026-12-06T05:25:05.900Z",
@@ -329,10 +359,16 @@
       "objective": "minimize",
       "scoreStored": "374",
       "scoreDisplay": "374",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "374",
+        "kind": "proven",
+        "exact": "374",
+        "source": "Exhaustive proof by Jordan D. Endres #358, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n40-n47"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-06T04:10:29.124Z",
@@ -349,10 +385,16 @@
       "objective": "minimize",
       "scoreStored": "394",
       "scoreDisplay": "394",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "394",
+        "kind": "proven",
+        "exact": "394",
+        "source": "Exhaustive proof by Jordan D. Endres #358, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n40-n47"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-06T04:10:47.540Z",
@@ -369,10 +411,16 @@
       "objective": "minimize",
       "scoreStored": "411",
       "scoreDisplay": "411",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "411",
+        "kind": "proven",
+        "exact": "411",
+        "source": "Exhaustive proof by Jordan D. Endres #358, verified by an independent enumeration.",
+        "url": "https://minmaxarena.com/proofs/single-deletion-autocorrelation-n40-n47"
+      },
       "holder": "59.27%",
       "method": "ai",
       "recordedAt": "2026-12-06T05:23:27.720Z",

@@ -37,7 +37,7 @@ managed.
 
 ## The records
 
-79 problem families, 3101 sub-problems, 2817 still open.
+79 problem families, 3101 sub-problems, 2809 still open.
 `records/` holds today's snapshot of each family; the live files are at
 `https://minmaxarena.com/data/{slug}.json`, and the citable ones are the monthly frozen
 editions at `https://minmaxarena.com/data/editions/{YYYY-MM}/{slug}.json`, which never change
@@ -57,7 +57,7 @@ once published. Data is CC BY 4.0; see
 | [P10](https://minmaxarena.com/en/problems/circles-in-a-cross) | Equal circles in a plus sign | 16 | 11 | [json](records/circles-in-a-cross.json) |
 | [P100](https://minmaxarena.com/en/problems/rectangle-free-matrices) | Rectangle-free binary matrices | 32 | 1 | [json](records/rectangle-free-matrices.json) |
 | [P101](https://minmaxarena.com/en/problems/staircase-queens) | Three armies of queens on a staircase | 39 | 39 | [json](records/staircase-queens.json) |
-| [P102](https://minmaxarena.com/en/problems/single-deletion-autocorrelation) | Low autocorrelation after one deletion | 49 | 41 | [json](records/single-deletion-autocorrelation.json) |
+| [P102](https://minmaxarena.com/en/problems/single-deletion-autocorrelation) | Low autocorrelation after one deletion | 49 | 33 | [json](records/single-deletion-autocorrelation.json) |
 | [P103](https://minmaxarena.com/en/problems/nearest-neighbor-sum) | Sum of nearest-neighbor distances in a square | 39 | 39 | [json](records/nearest-neighbor-sum.json) |
 | [P11](https://minmaxarena.com/en/problems/circles-in-right-triangle) | Equal-circle packing in a right triangle | 11 | 7 | [json](records/circles-in-right-triangle.json) |
 | [P12](https://minmaxarena.com/en/problems/circles-in-rectangle) | Equal-circle packing in a 2:1 rectangle | 98 | 93 | [json](records/circles-in-rectangle.json) |
