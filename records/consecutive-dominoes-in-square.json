@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/consecutive-dominoes-in-square",
-  "generatedAt": "2026-12-16T16:08:16.090Z",
+  "generatedAt": "2026-12-18T11:28:40.039Z",
   "instances": [
     {
       "instanceId": "p95-n1-v1",
@@ -28,7 +28,7 @@
         "display": "2",
         "kind": "proven",
         "source": "The largest domino, 1 × 2, needs a square of side 2 on its own: a square holds the projections of what it contains on both of its sides, and turned through θ (0 ≤ θ ≤ 90°, the rest by symmetry) the domino projects to lengths 1 sin θ + 2 cos θ and 1 cos θ + 2 sin θ. The first is at least 2 exactly when tan(θ/2) ≤ 1/2 (θ ≤ 53.13°), the second exactly when θ ≥ 36.87°, so one of them always is. The square of side 2 holds all 1 pieces: 1 × 2 lying in [0, 2] × [0, 1]. So s = 2 is optimal (Friedman's table marks it Trivial).",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "human",
@@ -60,7 +60,7 @@
         "display": "4",
         "kind": "proven",
         "source": "The largest domino, 2 × 4, needs a square of side 4 on its own: a square holds the projections of what it contains on both of its sides, and turned through θ (0 ≤ θ ≤ 90°, the rest by symmetry) the domino projects to lengths 2 sin θ + 4 cos θ and 2 cos θ + 4 sin θ. The first is at least 4 exactly when tan(θ/2) ≤ 1/2 (θ ≤ 53.13°), the second exactly when θ ≥ 36.87°, so one of them always is. The square of side 4 holds all 2 pieces: 2 × 4 standing in [0, 2] × [0, 4], 1 × 2 standing in [2, 3] × [0, 2]. So s = 4 is optimal (Friedman's table marks it Trivial).",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "human",
@@ -97,7 +97,7 @@
         "display": "6",
         "kind": "proven",
         "source": "The largest domino, 3 × 6, needs a square of side 6 on its own: a square holds the projections of what it contains on both of its sides, and turned through θ (0 ≤ θ ≤ 90°, the rest by symmetry) the domino projects to lengths 3 sin θ + 6 cos θ and 3 cos θ + 6 sin θ. The first is at least 6 exactly when tan(θ/2) ≤ 1/2 (θ ≤ 53.13°), the second exactly when θ ≥ 36.87°, so one of them always is. The square of side 6 holds all 3 pieces: 3 × 6 standing in [0, 3] × [0, 6], 2 × 4 standing in [3, 5] × [0, 4], 1 × 2 standing in [5, 6] × [0, 2]. So s = 6 is optimal (Friedman's table marks it Trivial).",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "human",
@@ -139,7 +139,7 @@
         "display": "8",
         "kind": "proven",
         "source": "The largest domino, 4 × 8, needs a square of side 8 on its own: a square holds the projections of what it contains on both of its sides, and turned through θ (0 ≤ θ ≤ 90°, the rest by symmetry) the domino projects to lengths 4 sin θ + 8 cos θ and 4 cos θ + 8 sin θ. The first is at least 8 exactly when tan(θ/2) ≤ 1/2 (θ ≤ 53.13°), the second exactly when θ ≥ 36.87°, so one of them always is. The square of side 8 holds all 4 pieces: 4 × 8 standing in [0, 4] × [0, 8], 3 × 6 standing in [4, 7] × [0, 6], 2 × 4 lying in [4, 8] × [6, 8], 1 × 2 standing in [7, 8] × [0, 2]. So s = 8 is optimal (Friedman's table marks it Trivial).",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "human",
@@ -366,7 +366,7 @@
         "display": "21",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (1998). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "human",
@@ -435,7 +435,7 @@
         "display": "24",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (1998). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "human",
@@ -509,7 +509,7 @@
         "display": "28",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (1998). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "human",
@@ -593,7 +593,7 @@
         "display": "32",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (1998). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "ai",
@@ -675,7 +675,7 @@
         "display": "37",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (1998). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "ai",
@@ -762,7 +762,7 @@
         "display": "41",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (1998). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "ai",
@@ -854,7 +854,7 @@
         "display": "46",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (2004). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "qiboqi",
       "method": "ai",
@@ -951,7 +951,7 @@
         "display": "50",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (2004). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "NUE_13",
       "method": "human",
@@ -1053,7 +1053,7 @@
         "display": "55",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (2004). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "CCHES",
       "method": "ai",
@@ -1160,7 +1160,7 @@
         "display": "60",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (2004). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "CCHES",
       "method": "ai",
@@ -1272,7 +1272,7 @@
         "display": "66",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (2004). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "CCHES",
       "method": "ai",
@@ -1389,7 +1389,7 @@
         "display": "71",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (2004). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "CCHES",
       "method": "ai",
@@ -1511,7 +1511,7 @@
         "display": "76",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Maurizio Morandi (2014). The table calls every row probably optimal except possibly this one. The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -1658,7 +1658,7 @@
         "display": "82",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (2014). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -1811,7 +1811,7 @@
         "display": "88",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (2014). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -1970,7 +1970,7 @@
         "display": "94",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (2014). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -2135,7 +2135,7 @@
         "display": "100",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Erich Friedman (2014). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -2306,7 +2306,7 @@
         "display": "106",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by M. Sun and N. Sun (June 2026). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -2483,7 +2483,7 @@
         "display": "112",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Ryan Chi and d/dx (September 2026). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -2670,7 +2670,7 @@
           "upper": "118"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -2863,7 +2863,7 @@
           "upper": "125"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -3058,7 +3058,7 @@
         "display": "132",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Matthew Sun (June 2026). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "zzzcy",
       "method": "ai",
@@ -3263,7 +3263,7 @@
           "upper": "138"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -3474,7 +3474,7 @@
           "upper": "145"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -3691,7 +3691,7 @@
           "upper": "152"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -3914,7 +3914,7 @@
           "upper": "159"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -4143,7 +4143,7 @@
           "upper": "166"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -4374,7 +4374,7 @@
         "display": "174",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Matthew Sun (June 2026). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -4615,7 +4615,7 @@
           "upper": "181"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -4862,7 +4862,7 @@
           "upper": "188"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -5115,7 +5115,7 @@
           "upper": "196"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -5370,7 +5370,7 @@
         "display": "204",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Rowan Jones (October 2026). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -5631,7 +5631,7 @@
         "display": "212",
         "kind": "best",
         "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Rowan Jones (October 2026). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "zzzcy",
       "method": "ai",
@@ -5902,7 +5902,7 @@
           "upper": "219"
         },
         "source": "Yanis Gomes (2026-11), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision a48f7932cd03; optimality is unproved.",
-        "url": "https://erich-friedman.github.io/packing/domino/"
+        "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
       "method": "ai",
