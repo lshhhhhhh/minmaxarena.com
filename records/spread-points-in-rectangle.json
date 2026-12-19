@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-rectangle",
-  "generatedAt": "2026-12-18T11:28:32.443Z",
+  "generatedAt": "2026-12-19T10:53:07.704Z",
   "instances": [
     {
       "instanceId": "p17-n4-v2",
@@ -181,7 +181,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "points": [
           [
@@ -236,7 +236,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "points": [
           [
@@ -401,10 +401,16 @@
       "objective": "maximize",
       "scoreStored": "361111111111111111",
       "scoreDisplay": "0.600925212",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.600925212",
+        "kind": "proven",
+        "exact": "√13/6",
+        "source": "59.27% #210 applied the six-point square theorem to the two halves. Rational coordinates attain the bound.",
+        "url": "https://minmaxarena.com/proofs/eleven-points-rectangle"
+      },
       "holder": "59.27%",
       "method": "human",
       "recordedAt": "2026-12-07T10:40:53.209Z",

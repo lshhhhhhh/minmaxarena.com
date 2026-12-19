@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/unit-circles-in-minimum-area-triangle",
-  "generatedAt": "2026-12-18T11:28:36.692Z",
+  "generatedAt": "2026-12-19T10:53:10.821Z",
   "instances": [
     {
       "instanceId": "p66-n4-v1",
@@ -149,20 +149,21 @@
       "objective": "minimize",
       "scoreStored": "48248711306032995785",
       "scoreDisplay": "24.1243556530164978925",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "24.124355652982141054692124390535",
-        "kind": "best",
+        "kind": "proven",
         "range": {
           "lower": "24.124355652982141054692124390535",
           "upper": "24.124355652982141054692124390542"
         },
         "exact": "12 + 7√3",
+        "proofScope": "continuous",
         "certificateDisplay": "24.124355666451007344",
-        "source": "Friedman's current table says the best known construction for this row is equilateral; the standard triangular-lattice construction is generated and verified exactly on the nine-decimal grid here. External comparisons use a rigorous rational enclosure of the continuous area 12 + 7√3, not the outward-repaired site certificate. Improving that grid certificate is not by itself a literature breakthrough",
-        "url": "https://erich-friedman.github.io/packing/cirinttt/"
+        "source": "Equilateral construction catalogued by Friedman. 59.27% #210 used Oler's inequality to prove minimal area among all triangles.",
+        "url": "https://minmaxarena.com/proofs/unit-disks-triangular-counts"
       },
       "holder": "joegun",
       "method": "ai",
@@ -453,20 +454,21 @@
       "objective": "minimize",
       "scoreStored": "77569219381763525688",
       "scoreDisplay": "38.784609690881762844",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "38.78460969082652752232935609806",
-        "kind": "best",
+        "kind": "proven",
         "range": {
           "lower": "38.784609690826527522329356098060",
           "upper": "38.784609690826527522329356098072"
         },
         "exact": "18 + 12√3",
+        "proofScope": "continuous",
         "certificateDisplay": "38.784609709944460208",
-        "source": "Friedman's current table says the best known construction for this row is equilateral; the standard triangular-lattice construction is generated and verified exactly on the nine-decimal grid here. External comparisons use a rigorous rational enclosure of the continuous area 18 + 12√3, not the outward-repaired site certificate. Improving that grid certificate is not by itself a literature breakthrough",
-        "url": "https://erich-friedman.github.io/packing/cirinttt/"
+        "source": "Equilateral construction catalogued by Friedman. 59.27% #210 used Oler's inequality to prove minimal area among all triangles.",
+        "url": "https://minmaxarena.com/proofs/unit-disks-triangular-counts"
       },
       "holder": "joegun",
       "method": "ai",
@@ -923,20 +925,21 @@
       "objective": "minimize",
       "scoreStored": "113817930687779431605",
       "scoreDisplay": "56.9089653438897158025",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "56.908965343808668577021480488595",
-        "kind": "best",
+        "kind": "proven",
         "range": {
           "lower": "56.908965343808668577021480488595",
           "upper": "56.908965343808668577021480488614"
         },
         "exact": "24 + 19√3",
+        "proofScope": "continuous",
         "certificateDisplay": "56.908965369437913072",
-        "source": "Friedman's current table says the best known construction for this row is equilateral; the standard triangular-lattice construction is generated and verified exactly on the nine-decimal grid here. External comparisons use a rigorous rational enclosure of the continuous area 24 + 19√3, not the outward-repaired site certificate. Improving that grid certificate is not by itself a literature breakthrough",
-        "url": "https://erich-friedman.github.io/packing/cirinttt/"
+        "source": "Equilateral construction catalogued by Friedman. 59.27% #210 used Oler's inequality to prove minimal area among all triangles.",
+        "url": "https://minmaxarena.com/proofs/unit-disks-triangular-counts"
       },
       "holder": "joegun",
       "method": "ai",
@@ -1619,20 +1622,21 @@
       "objective": "minimize",
       "scoreStored": "156994845224080713536",
       "scoreDisplay": "78.497422612040356768",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "78.49742261192856421876849756214",
-        "kind": "best",
+        "kind": "proven",
         "range": {
           "lower": "78.497422611928564218768497562140",
           "upper": "78.497422611928564218768497562168"
         },
         "exact": "30 + 28√3",
+        "proofScope": "continuous",
         "certificateDisplay": "78.497422644931365936",
-        "source": "Friedman's current table says the best known construction for this row is equilateral; the standard triangular-lattice construction is generated and verified exactly on the nine-decimal grid here. External comparisons use a rigorous rational enclosure of the continuous area 30 + 28√3, not the outward-repaired site certificate. Improving that grid certificate is not by itself a literature breakthrough",
-        "url": "https://erich-friedman.github.io/packing/cirinttt/"
+        "source": "Equilateral construction catalogued by Friedman. 59.27% #210 used Oler's inequality to prove minimal area among all triangles.",
+        "url": "https://minmaxarena.com/proofs/unit-disks-triangular-counts"
       },
       "holder": "joegun",
       "method": "ai",
@@ -2613,20 +2617,21 @@
       "objective": "minimize",
       "scoreStored": "207099962990667371481",
       "scoreDisplay": "103.5499814953336857405",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "103.549981495186214447570407318695",
-        "kind": "best",
+        "kind": "proven",
         "range": {
           "lower": "103.549981495186214447570407318695",
           "upper": "103.549981495186214447570407318734"
         },
         "exact": "36 + 39√3",
+        "proofScope": "continuous",
         "certificateDisplay": "103.5499815364248188",
-        "source": "Friedman's current table says the best known construction for this row is equilateral; the standard triangular-lattice construction is generated and verified exactly on the nine-decimal grid here. External comparisons use a rigorous rational enclosure of the continuous area 36 + 39√3, not the outward-repaired site certificate. Improving that grid certificate is not by itself a literature breakthrough",
-        "url": "https://erich-friedman.github.io/packing/cirinttt/"
+        "source": "Equilateral construction catalogued by Friedman. 59.27% #210 used Oler's inequality to prove minimal area among all triangles.",
+        "url": "https://minmaxarena.com/proofs/unit-disks-triangular-counts"
       },
       "holder": "joegun",
       "method": "ai",
@@ -3989,20 +3994,21 @@
       "objective": "minimize",
       "scoreStored": "264133283987539405440",
       "scoreDisplay": "132.06664199376970272",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "132.06664199358161926342720975826",
-        "kind": "best",
+        "kind": "proven",
         "range": {
           "lower": "132.066641993581619263427209758260",
           "upper": "132.066641993581619263427209758312"
         },
         "exact": "42 + 52√3",
+        "proofScope": "continuous",
         "certificateDisplay": "132.066642043918271664",
-        "source": "Friedman's current table says the best known construction for this row is equilateral; the standard triangular-lattice construction is generated and verified exactly on the nine-decimal grid here. External comparisons use a rigorous rational enclosure of the continuous area 42 + 52√3, not the outward-repaired site certificate. Improving that grid certificate is not by itself a literature breakthrough",
-        "url": "https://erich-friedman.github.io/packing/cirinttt/"
+        "source": "Equilateral construction catalogued by Friedman. 59.27% #210 used Oler's inequality to prove minimal area among all triangles.",
+        "url": "https://minmaxarena.com/proofs/unit-disks-triangular-counts"
       },
       "holder": "joegun",
       "method": "ai",
@@ -5843,20 +5849,21 @@
       "objective": "minimize",
       "scoreStored": "328094808214696815413",
       "scoreDisplay": "164.0474041073484077065",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "164.047404107114778666338904880835",
-        "kind": "best",
+        "kind": "proven",
         "range": {
           "lower": "164.047404107114778666338904880835",
           "upper": "164.047404107114778666338904880902"
         },
         "exact": "48 + 67√3",
+        "proofScope": "continuous",
         "certificateDisplay": "164.047404167411724528",
-        "source": "Friedman's current table says the best known construction for this row is equilateral; the standard triangular-lattice construction is generated and verified exactly on the nine-decimal grid here. External comparisons use a rigorous rational enclosure of the continuous area 48 + 67√3, not the outward-repaired site certificate. Improving that grid certificate is not by itself a literature breakthrough",
-        "url": "https://erich-friedman.github.io/packing/cirinttt/"
+        "source": "Equilateral construction catalogued by Friedman. 59.27% #210 used Oler's inequality to prove minimal area among all triangles.",
+        "url": "https://minmaxarena.com/proofs/unit-disks-triangular-counts"
       },
       "holder": "joegun",
       "method": "ai",

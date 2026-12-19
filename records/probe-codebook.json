@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/probe-codebook",
-  "generatedAt": "2026-12-18T11:28:37.126Z",
+  "generatedAt": "2026-12-19T10:53:11.106Z",
   "instances": [
     {
       "instanceId": "p70-n9-v1",
@@ -35,7 +35,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "sequences": [
           "000212332",
@@ -58,10 +58,15 @@
       "objective": "minimize",
       "scoreStored": "521496771",
       "scoreDisplay": "16 · 1 · 1734",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "16 · 1 · 1734",
+        "kind": "proven",
+        "source": "CCHES #41 proved optimality by a four-clique search, independently replayed here. The codebook of My-Nlll #107 attains the optimum.",
+        "url": "https://minmaxarena.com/proofs/probe-codebook-n13"
+      },
       "holder": "My-Nlll",
       "method": "ai",
       "recordedAt": "2026-09-04T10:04:11.183Z",

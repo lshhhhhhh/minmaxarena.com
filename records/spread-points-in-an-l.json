@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-an-l",
-  "generatedAt": "2026-12-09T19:07:54.491Z",
+  "generatedAt": "2026-12-19T10:53:07.971Z",
   "instances": [
     {
       "instanceId": "p19-n4-v2",
@@ -211,10 +211,16 @@
       "objective": "maximize",
       "scoreStored": "1000000000000000000",
       "scoreDisplay": "1",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "1",
+        "kind": "proven",
+        "exact": "1",
+        "source": "HwaterB #40 attained 1 on the lattice. 59.27% #210 proved the bound with two nested strips.",
+        "url": "https://minmaxarena.com/proofs/eight-points-l-strip"
+      },
       "holder": "HwaterB",
       "method": "human",
       "recordedAt": "2026-08-29T04:56:50.809Z",

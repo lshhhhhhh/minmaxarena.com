@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-a-cross",
-  "generatedAt": "2026-12-18T11:28:33.014Z",
+  "generatedAt": "2026-12-19T10:53:08.138Z",
   "instances": [
     {
       "instanceId": "p21-n4-v2",
@@ -32,7 +32,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "points": [
           [
@@ -74,7 +74,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "points": [
           [
@@ -449,10 +449,16 @@
       "objective": "maximize",
       "scoreStored": "1000000000000000000",
       "scoreDisplay": "1",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "1",
+        "kind": "proven",
+        "exact": "1",
+        "source": "NUE_13 #31 attained 1 on the lattice. 59.27% #210 proved the bound with four symmetric strips.",
+        "url": "https://minmaxarena.com/proofs/twelve-points-cross-strip"
+      },
       "holder": "NUE_13",
       "method": "human",
       "recordedAt": "2026-08-30T08:02:50.065Z",

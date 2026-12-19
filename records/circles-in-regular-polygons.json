@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-regular-polygons",
-  "generatedAt": "2026-12-18T11:28:41.493Z",
+  "generatedAt": "2026-12-19T10:53:14.216Z",
   "instances": [
     {
       "instanceId": "p82-m5-n1-v1",
@@ -40,7 +40,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -80,7 +80,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -107,23 +107,27 @@
       "objective": "maximize",
       "scoreStored": "389795792",
       "scoreDisplay": "0.389795792",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.389795792433",
-        "kind": "best",
+        "display": "0.3897957924331042",
+        "kind": "proven",
         "range": {
           "lower": "0.389795792432",
           "upper": "0.389795792434"
         },
+        "exact": "(1+√5)(√(25+10√5)−√15)/(4(1+√5+√(25+10√5)−√15))",
+        "proofScope": "continuous",
         "certificateDisplay": "0.389795792",
-        "source": "Packomania (compiled by Eckard Specht), m=5, n=3. Eckard Specht, program cpt , 2023. Coordinates imported from the public archive, normalized, decimalized and exactly verified by MinMax Arena. The web-table target and grid certificate are separate.",
-        "url": "https://www.packomania.com/cpt/cpt.html"
+        "publishedDisplay": "0.389795792433",
+        "publishedMetric": "Radius published by Packomania",
+        "source": "Packomania lists the packing by Eckard Specht. The continuous optimality proof is by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/three-disks-pentagon-octagon"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -171,7 +175,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -228,7 +232,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -290,7 +294,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -353,7 +357,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -421,7 +425,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -494,7 +498,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -572,7 +576,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -743,7 +747,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -836,7 +840,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -934,7 +938,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -1145,7 +1149,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -1258,7 +1262,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -1376,7 +1380,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -1627,7 +1631,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -1760,7 +1764,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -1898,7 +1902,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -2342,7 +2346,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -2500,7 +2504,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -2663,7 +2667,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -2831,7 +2835,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -3004,7 +3008,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -3182,7 +3186,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -3553,7 +3557,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -3746,7 +3750,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -3944,7 +3948,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -4147,7 +4151,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -4568,7 +4572,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -4786,7 +4790,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -5237,7 +5241,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -28542,7 +28546,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -28582,7 +28586,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -28627,7 +28631,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -28673,7 +28677,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -28726,7 +28730,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -28788,7 +28792,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -28855,7 +28859,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -28923,7 +28927,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -28996,7 +29000,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -29074,7 +29078,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -29157,7 +29161,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -29245,7 +29249,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -29338,7 +29342,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -29436,7 +29440,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -29539,7 +29543,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -29760,7 +29764,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -29878,7 +29882,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -29985,23 +29989,27 @@
       "objective": "maximize",
       "scoreStored": "193997690",
       "scoreDisplay": "0.19399769",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.193997690565",
-        "kind": "best",
+        "display": "0.193997690565051",
+        "kind": "proven",
         "range": {
           "lower": "0.193997690564",
           "upper": "0.193997690566"
         },
+        "exact": "√3/(2(2√3+1))",
+        "proofScope": "continuous",
         "certificateDisplay": "0.193997690",
-        "source": "Packomania (compiled by Eckard Specht), m=6, n=19. Eckard Specht, program chx , 2020. Coordinates imported from the public archive, normalized, decimalized and exactly verified by MinMax Arena. The web-table target and grid certificate are separate.",
-        "url": "https://www.packomania.com/chx/chx.html"
+        "publishedDisplay": "0.193997690565",
+        "publishedMetric": "Radius published by Packomania",
+        "source": "Packomania lists the packing by Eckard Specht. The continuous optimality proof is by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/hexagonal-rings"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -30129,7 +30137,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -30400,7 +30408,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -30543,7 +30551,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -30691,7 +30699,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -30844,7 +30852,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -31002,7 +31010,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -31165,7 +31173,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -31333,7 +31341,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -32446,7 +32454,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -32649,7 +32657,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -32857,7 +32865,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -33054,23 +33062,27 @@
       "objective": "maximize",
       "scoreStored": "139768253",
       "scoreDisplay": "0.139768253",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.139768253701",
-        "kind": "best",
+        "display": "0.1397682537005985",
+        "kind": "proven",
         "range": {
           "lower": "0.1397682537",
           "upper": "0.139768253702"
         },
+        "exact": "√3/(2(3√3+1))",
+        "proofScope": "continuous",
         "certificateDisplay": "0.139768253",
-        "source": "Packomania (compiled by Eckard Specht), m=6, n=37. Eckard Specht, program chx , 2020. Coordinates imported from the public archive, normalized, decimalized and exactly verified by MinMax Arena. The web-table target and grid certificate are separate.",
-        "url": "https://www.packomania.com/chx/chx.html"
+        "publishedDisplay": "0.139768253701",
+        "publishedMetric": "Radius published by Packomania",
+        "source": "Packomania lists the packing by Eckard Specht. The continuous optimality proof is by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/hexagonal-rings"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -33511,7 +33523,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -33739,7 +33751,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -39646,18 +39658,22 @@
       "objective": "maximize",
       "scoreStored": "109233501",
       "scoreDisplay": "0.109233501",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.109233502047",
-        "kind": "best",
+        "display": "0.1092335020471396",
+        "kind": "proven",
         "range": {
           "lower": "0.109233502046",
           "upper": "0.109233502048"
         },
-        "source": "Packomania (compiled by Eckard Specht), m=6, n=61. Eckard Specht, program chx , 2020. The site cites the table's value and author; the configuration is not imported. The table does not mark this row proved.",
-        "url": "https://www.packomania.com/chx/chx.html"
+        "exact": "√3/(2(4√3+1))",
+        "proofScope": "continuous",
+        "publishedDisplay": "0.109233502047",
+        "publishedMetric": "Radius published by Packomania",
+        "source": "Packomania lists the packing by Eckard Specht. The continuous optimality proof is by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/hexagonal-rings"
       },
       "holder": "NUE_13",
       "method": "ai",
@@ -51931,18 +51947,22 @@
       "objective": "maximize",
       "scoreStored": "89648305",
       "scoreDisplay": "0.089648305",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.089648305354",
-        "kind": "best",
+        "display": "0.08964830535426435",
+        "kind": "proven",
         "range": {
           "lower": "0.089648305353",
           "upper": "0.089648305355"
         },
-        "source": "Packomania (compiled by Eckard Specht), m=6, n=91. Eckard Specht, program chx , 2020. The site cites the table's value and author; the configuration is not imported. The table does not mark this row proved.",
-        "url": "https://www.packomania.com/chx/chx.html"
+        "exact": "√3/(2(5√3+1))",
+        "proofScope": "continuous",
+        "publishedDisplay": "0.089648305354",
+        "publishedMetric": "Radius published by Packomania",
+        "source": "Packomania lists the packing by Eckard Specht. The continuous optimality proof is by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/hexagonal-rings"
       },
       "holder": "joegun",
       "method": "ai",
@@ -57044,7 +57064,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -57084,7 +57104,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -57111,19 +57131,23 @@
       "objective": "maximize",
       "scoreStored": "435387434",
       "scoreDisplay": "0.435387434",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.435387434219",
-        "kind": "best",
+        "display": "0.4353874342190316",
+        "kind": "proven",
         "range": {
           "lower": "0.435387434218",
           "upper": "0.43538743422"
         },
+        "exact": "√2/(1+√6−√3+2√(2−√2))",
+        "proofScope": "continuous",
         "certificateDisplay": "0.435387433",
-        "source": "Packomania (compiled by Eckard Specht), m=8, n=3. Eckard Specht, program coc , 2020. Coordinates imported from the public archive, normalized, decimalized and exactly verified by MinMax Arena. The web-table target and grid certificate are separate.",
-        "url": "https://www.packomania.com/coc/coc.html"
+        "publishedDisplay": "0.435387434219",
+        "publishedMetric": "Radius published by Packomania",
+        "source": "Packomania lists the packing by Eckard Specht. The continuous optimality proof is by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/three-disks-pentagon-octagon"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -57179,7 +57203,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -57232,7 +57256,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -57290,7 +57314,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -57353,7 +57377,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -57421,7 +57445,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -57478,23 +57502,27 @@
       "objective": "maximize",
       "scoreStored": "270598050",
       "scoreDisplay": "0.27059805",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.270598050073",
-        "kind": "best",
+        "display": "0.2705980500730985",
+        "kind": "proven",
         "range": {
           "lower": "0.270598050072",
           "upper": "0.270598050074"
         },
+        "exact": "√(4−2√2)/4",
+        "proofScope": "continuous",
         "certificateDisplay": "0.270598050",
-        "source": "Packomania (compiled by Eckard Specht), m=8, n=9. Eckard Specht, program coc , 2020. Coordinates imported from the public archive, normalized, decimalized and exactly verified by MinMax Arena. The web-table target and grid certificate are separate.",
-        "url": "https://www.packomania.com/coc/coc.html"
+        "publishedDisplay": "0.270598050073",
+        "publishedMetric": "Radius published by Packomania",
+        "source": "Packomania lists the packing by Eckard Specht. The continuous optimality proof is by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/nine-disks-regular-octagon"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -57572,7 +57600,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -57743,7 +57771,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -57934,7 +57962,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -58037,7 +58065,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -58376,7 +58404,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -58499,7 +58527,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -58627,7 +58655,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -58898,7 +58926,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -59041,7 +59069,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -59189,7 +59217,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -59663,7 +59691,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -59831,7 +59859,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -60746,7 +60774,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -61568,7 +61596,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -62009,7 +62037,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
@@ -62237,7 +62265,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-18T06:36:24.800Z",
+      "recordedAt": "2026-12-19T08:06:26.088Z",
       "answer": {
         "placements": [
           {
