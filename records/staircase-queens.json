@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/staircase-queens",
-  "generatedAt": "2026-11-29T14:24:30.099Z",
+  "generatedAt": "2026-12-20T10:56:33.655Z",
   "instances": [
     {
       "instanceId": "p101-n12-v1",
@@ -21,10 +21,16 @@
       "objective": "maximize",
       "scoreStored": "6",
       "scoreDisplay": "6",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "6",
+        "kind": "proven",
+        "exact": "6",
+        "source": "Ada Folio & Andre N. Pan Arabica Systems #372 excluded seven queens per team by exhaustive search. The board by 59.27% #210 attains six.",
+        "url": "https://minmaxarena.com/proofs/staircase-twelve"
+      },
       "holder": "59.27%",
       "method": "ai",
       "recordedAt": "2026-11-29T05:28:04.421Z",

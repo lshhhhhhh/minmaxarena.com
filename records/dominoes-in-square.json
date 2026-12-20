@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/dominoes-in-square",
-  "generatedAt": "2026-12-19T10:53:15.246Z",
+  "generatedAt": "2026-12-20T10:56:34.952Z",
   "instances": [
     {
       "instanceId": "p90-n1-v1",
@@ -35,7 +35,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -70,7 +70,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -110,7 +110,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -156,7 +156,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -275,7 +275,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -334,7 +334,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -399,7 +399,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -560,7 +560,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -633,24 +633,19 @@
       "objective": "minimize",
       "scoreStored": "5000000000000000000",
       "scoreDisplay": "5",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "5",
-        "kind": "best",
-        "range": {
-          "lower": "5",
-          "upper": "5"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "5",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 5.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "5",
+        "source": "Applying the reduction of 59.27% #210 gives 22 unit squares. S(22) = 5 gives the lower bound, attained by pairing adjacent cells along a serpentine path.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -740,7 +735,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -1068,7 +1063,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -1177,7 +1172,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -1287,7 +1282,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -1402,7 +1397,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -1829,7 +1824,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -1977,7 +1972,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -2114,24 +2109,20 @@
       "objective": "minimize",
       "scoreStored": "7000000042000000253",
       "scoreDisplay": "7.000000043",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "7",
-        "kind": "best",
-        "range": {
-          "lower": "7",
-          "upper": "7"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "7.000000043",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 7.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "7",
+        "proofScope": "continuous",
+        "source": "Applying the reduction of 59.27% #210 gives 46 unit squares. S(46) = 7 gives the lower bound, attained by pairing adjacent cells along a serpentine path.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -2287,7 +2278,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -2791,8 +2782,8 @@
         "sides": 5
       },
       "objective": "minimize",
-      "scoreStored": "7950474016801450523",
-      "scoreDisplay": "7.950474017",
+      "scoreStored": "7927354735901603898",
+      "scoreDisplay": "7.927354736",
       "status": "ahead",
       "settled": false,
       "recordStatus": "ahead",
@@ -2808,175 +2799,164 @@
         "source": "Yanis Gomes (2026-10), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision 22e2c6494baa; optimality is unproved.",
         "url": "https://erich-friedman.github.io/packing/dominsqu/"
       },
-      "holder": "Joost de Winter",
+      "holder": "Yanis Gomes",
       "method": "ai",
-      "recordedAt": "2026-12-15T07:22:34.437Z",
+      "recordedAt": "2026-12-19T15:53:04.460Z",
       "answer": {
         "placements": [
           {
-            "quarter": 0,
-            "turn": "0.000000000",
-            "x": "0.377335996",
-            "y": "0.937110667"
+            "turn": "0.316173417",
+            "x": "0.527130798",
+            "y": "0.365370761"
           },
           {
-            "quarter": 0,
-            "turn": "0.000000000",
-            "x": "0.748442670",
-            "y": "0.937110667"
-          },
-          {
-            "quarter": 3,
-            "turn": "0.000000000",
-            "x": "0.937110667",
-            "y": "0.874221335"
-          },
-          {
-            "quarter": 3,
-            "turn": "0.000000000",
-            "x": "0.188667998",
-            "y": "0.874221335"
-          },
-          {
-            "quarter": 3,
-            "turn": "0.000000000",
-            "x": "0.062889333",
-            "y": "0.874221335"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.270862858",
-            "x": "0.515368288",
-            "y": "0.808537090"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.224875467",
-            "x": "0.716163960",
-            "y": "0.763540210"
+            "turn": "0.329306040",
+            "x": "0.672835244",
+            "y": "0.622020075"
           },
           {
             "quarter": 1,
-            "turn": "0.318173534",
-            "x": "0.375565129",
-            "y": "0.670853480"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.000000000",
-            "x": "0.125778665",
-            "y": "0.685553337"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.224875467",
-            "x": "0.779588983",
-            "y": "0.654407795"
+            "turn": "0.000000002",
+            "x": "0.936927257",
+            "y": "0.252290970"
           },
           {
             "quarter": 1,
-            "turn": "0.270862858",
-            "x": "0.573465286",
-            "y": "0.623957813"
+            "turn": "0.000000002",
+            "x": "0.063072743",
+            "y": "0.129253165"
           },
           {
-            "quarter": 3,
-            "turn": "0.295940576",
-            "x": "0.521231891",
-            "y": "0.462759195"
+            "turn": "0.329306040",
+            "x": "0.312207415",
+            "y": "0.680429659"
           },
           {
-            "quarter": 3,
+            "quarter": 2,
+            "turn": "0.000000002",
+            "x": "0.129437308",
+            "y": "0.936927257"
+          },
+          {
+            "quarter": 2,
             "turn": "0.000000000",
-            "x": "0.937110667",
-            "y": "0.503868413"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.318173534",
-            "x": "0.483669999",
-            "y": "0.193478578"
-          },
-          {
-            "quarter": 3,
-            "turn": "0.000000000",
-            "x": "0.062889333",
-            "y": "0.496885339"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.237653229",
-            "x": "0.733597146",
-            "y": "0.490088647"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.318173534",
-            "x": "0.404895505",
-            "y": "0.291817761"
-          },
-          {
-            "quarter": 3,
-            "turn": "0.318173534",
-            "x": "0.326911885",
-            "y": "0.521903425"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.000000000",
-            "x": "0.874221335",
-            "y": "0.315200415"
+            "x": "0.495416087",
+            "y": "0.936927257"
           },
           {
             "quarter": 1,
+            "turn": "0.329306040",
+            "x": "0.507206379",
+            "y": "0.734915029"
+          },
+          {
+            "turn": "0.000000003",
+            "x": "0.317109697",
+            "y": "0.189218228"
+          },
+          {
+            "quarter": 2,
+            "turn": "0.000000004",
+            "x": "0.873854084",
+            "y": "0.810781772"
+          },
+          {
+            "quarter": 2,
+            "turn": "0.000000002",
+            "x": "0.873852886",
+            "y": "0.936927257"
+          },
+          {
             "turn": "0.000000000",
-            "x": "0.685553337",
-            "y": "0.251557330"
+            "x": "0.868153058",
+            "y": "0.063072743"
+          },
+          {
+            "quarter": 1,
+            "turn": "0.000000004",
+            "x": "0.936927256",
+            "y": "0.621563546"
+          },
+          {
+            "quarter": 1,
+            "turn": "0.000000060",
+            "x": "0.063072759",
+            "y": "0.381544385"
+          },
+          {
+            "turn": "0.000000002",
+            "x": "0.252290970",
+            "y": "0.063072743"
+          },
+          {
+            "turn": "0.329306040",
+            "x": "0.387160282",
+            "y": "0.578966605"
+          },
+          {
+            "turn": "0.317308996",
+            "x": "0.734421686",
+            "y": "0.197988132"
+          },
+          {
+            "quarter": 2,
+            "turn": "0.000000003",
+            "x": "0.252291019",
+            "y": "0.315363712"
+          },
+          {
+            "turn": "0.329306036",
+            "x": "0.734908631",
+            "y": "0.511042682"
+          },
+          {
+            "quarter": 2,
+            "turn": "0.329293070",
+            "x": "0.265145497",
+            "y": "0.802503388"
+          },
+          {
+            "quarter": 2,
+            "turn": "0.000000001",
+            "x": "0.504581939",
+            "y": "0.063072743"
+          },
+          {
+            "turn": "0.329283175",
+            "x": "0.462099641",
+            "y": "0.477487102"
+          },
+          {
+            "turn": "0.316173417",
+            "x": "0.582739433",
+            "y": "0.250273178"
+          },
+          {
+            "quarter": 1,
+            "turn": "0.329306040",
+            "x": "0.197410147",
+            "y": "0.517375940"
           },
           {
             "quarter": 3,
-            "turn": "0.318173534",
-            "x": "0.249786464",
-            "y": "0.413166982"
+            "turn": "0.000000001",
+            "x": "0.063072743",
+            "y": "0.747709030"
           },
           {
             "quarter": 3,
-            "turn": "0.296312619",
-            "x": "0.194120759",
-            "y": "0.265514641"
+            "turn": "0.000000505",
+            "x": "0.684634547",
+            "y": "0.873851978"
           },
           {
-            "quarter": 3,
-            "turn": "0.000000000",
-            "x": "0.811332002",
-            "y": "0.126532417"
-          },
-          {
-            "quarter": 3,
-            "turn": "0.000000000",
-            "x": "0.937110667",
-            "y": "0.126532417"
-          },
-          {
-            "quarter": 3,
-            "turn": "0.000000000",
-            "x": "0.063043091",
-            "y": "0.128007870"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.000000000",
-            "x": "0.251711089",
-            "y": "0.062889333"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.000000000",
-            "x": "0.622664004",
-            "y": "0.062889333"
+            "quarter": 2,
+            "turn": "0.329306036",
+            "x": "0.790822559",
+            "y": "0.395515170"
           }
         ],
-        "radius": "0.125778664"
+        "radius": "0.126145484"
       }
     },
     {
@@ -3006,7 +2986,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -3180,7 +3160,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -3359,7 +3339,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -3538,7 +3518,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -3723,7 +3703,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -4631,7 +4611,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -4865,7 +4845,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -5104,7 +5084,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -5331,24 +5311,20 @@
       "objective": "minimize",
       "scoreStored": "9000000009000000010",
       "scoreDisplay": "9.00000001",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
         "display": "9",
-        "kind": "best",
-        "range": {
-          "lower": "9",
-          "upper": "9"
-        },
-        "comparisonUncertain": true,
-        "certificateDisplay": "9.00000001",
-        "source": "Compiled by Erich Friedman; Trivial. Source expression: s = 9.",
-        "url": "https://erich-friedman.github.io/packing/dominsqu/"
+        "kind": "proven",
+        "exact": "9",
+        "proofScope": "continuous",
+        "source": "Applying the reduction of 59.27% #210 gives 78 unit squares. S(78) = 9 gives the lower bound, attained by pairing adjacent cells along a serpentine path.",
+        "url": "https://minmaxarena.com/proofs/dominoes-in-square-unit-square-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -5593,7 +5569,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {

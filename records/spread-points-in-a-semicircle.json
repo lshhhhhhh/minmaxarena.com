@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-a-semicircle",
-  "generatedAt": "2026-12-12T20:53:20.827Z",
+  "generatedAt": "2026-12-20T10:56:30.118Z",
   "instances": [
     {
       "instanceId": "p20-n4-v2",
@@ -109,10 +109,18 @@
       "objective": "maximize",
       "scoreStored": "585786437626904951",
       "scoreDisplay": "0.765366864",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.765366864",
+        "kind": "proven",
+        "exact": "√(2−√2)",
+        "proofScope": "continuous",
+        "certificateDisplay": "0.765366864",
+        "source": "Optimality proved by 59.27% #210.",
+        "url": "https://minmaxarena.com/proofs/six-points-half-disc"
+      },
       "holder": "59.27%",
       "method": "human",
       "recordedAt": "2026-12-07T10:36:29.614Z",

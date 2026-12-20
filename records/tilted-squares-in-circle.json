@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/tilted-squares-in-circle",
-  "generatedAt": "2026-12-19T10:53:05.893Z",
+  "generatedAt": "2026-12-20T10:56:29.014Z",
   "instances": [
     {
       "instanceId": "p05-n3-v2",
@@ -80,7 +80,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -132,7 +132,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -315,18 +315,22 @@
       "objective": "maximize",
       "scoreStored": "255392997450411559",
       "scoreDisplay": "0.505364222",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "open",
       "knownBest": {
         "display": "0.505364222",
-        "kind": "best",
-        "precision": "rounded",
+        "kind": "proven",
+        "range": {
+          "lower": "0.505364222566666815",
+          "upper": "0.505364222566666835"
+        },
+        "proofScope": "continuous",
         "certificateDisplay": "0.50536393",
         "publishedDisplay": "1.97877086533976321…",
         "publishedMetric": "container radius for unit squares",
-        "source": "David W. Cantrell's 2002 packing, with continuous radius 1.97877086533976321... computed to 36 places by David Ellsworth in 2023. The site reconstructed the figure's contact topology and repaired it inward to a nine-decimal certificate scoring 0.255392702294683108; optimality open",
-        "url": "https://erich-friedman.github.io/packing/squincir/"
+        "source": "David W. Cantrell found the packing in 2002. David Ellsworth computed its radius in 2023. The-Anh Vu-Le proved the minimum radius R₈ for eight independently rotated unit squares in Lean 4. We report side 1/R₈ and compare 1/R₈², rounding the bounds in Proposition 11.4 outwards. We checked the theorem and the author's axiom audit without rebuilding Lean locally.",
+        "url": "https://github.com/vltanh/lean4-squares-in-circles/blob/d330fa3256eaf0dd6149917b71b9d5561d7ca9c0/docs/proof/11-eight.md"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -673,7 +677,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -884,7 +888,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {

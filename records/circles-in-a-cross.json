@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-cross",
-  "generatedAt": "2026-12-19T10:53:06.705Z",
+  "generatedAt": "2026-12-20T10:56:29.445Z",
   "instances": [
     {
       "instanceId": "p10-n3-v2",
@@ -33,7 +33,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -73,7 +73,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -117,7 +117,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -171,7 +171,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -274,10 +274,23 @@
       "objective": "maximize",
       "scoreStored": "357823968",
       "scoreDisplay": "0.357823968",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.357823968488502848",
+        "kind": "proven",
+        "range": {
+          "lower": "0.357823968488502848",
+          "upper": "0.357823968488502849",
+          "lowerInclusive": false,
+          "upperInclusive": false
+        },
+        "proofScope": "continuous",
+        "certificateDisplay": "0.357823968",
+        "source": "Optimality proved by 59.27% #210. Construction by Sigmoid with Codex #71.",
+        "url": "https://minmaxarena.com/proofs/cross-eight-disks"
+      },
       "holder": "Sigmoid with Codex",
       "method": "ai",
       "recordedAt": "2026-09-02T21:06:33.473Z",
@@ -346,7 +359,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -398,10 +411,23 @@
       "objective": "maximize",
       "scoreStored": "311743331",
       "scoreDisplay": "0.311743331",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.311743331443943398",
+        "kind": "proven",
+        "range": {
+          "lower": "0.311743331443943398",
+          "upper": "0.311743331443943399",
+          "lowerInclusive": false,
+          "upperInclusive": false
+        },
+        "proofScope": "continuous",
+        "certificateDisplay": "0.311743331",
+        "source": "Optimality proved by 59.27% #210. Construction by bowen2147483647 #42.",
+        "url": "https://minmaxarena.com/proofs/cross-ten-disks"
+      },
       "holder": "bowen2147483647",
       "method": "human",
       "recordedAt": "2026-08-30T10:04:55.234Z",
@@ -596,10 +622,23 @@
       "objective": "maximize",
       "scoreStored": "280809859",
       "scoreDisplay": "0.280809859",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.280809859256332531",
+        "kind": "proven",
+        "range": {
+          "lower": "0.280809859256332531",
+          "upper": "0.280809859256332532",
+          "lowerInclusive": false,
+          "upperInclusive": false
+        },
+        "proofScope": "continuous",
+        "certificateDisplay": "0.280809859",
+        "source": "Optimality proved by 59.27% #210. Construction by Sigmoid with Codex #71.",
+        "url": "https://minmaxarena.com/proofs/cross-thirteen-disks"
+      },
       "holder": "Sigmoid with Codex",
       "method": "ai",
       "recordedAt": "2026-09-02T21:05:36.388Z",

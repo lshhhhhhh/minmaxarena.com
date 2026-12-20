@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-rectangle",
-  "generatedAt": "2026-12-19T10:53:06.966Z",
+  "generatedAt": "2026-12-20T10:56:29.549Z",
   "instances": [
     {
       "instanceId": "p12-n3-v1",
@@ -32,7 +32,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -71,7 +71,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -114,7 +114,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -161,7 +161,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -201,21 +201,17 @@
       "objective": "maximize",
       "scoreStored": "254333095",
       "scoreDisplay": "0.254333095",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.254333095030249817754744760428",
-        "kind": "best",
-        "range": {
-          "lower": "0.254333095030249817754744760427",
-          "upper": "0.254333095030249817754744760429"
-        },
-        "precision": "rounded",
-        "publishedDisplay": "0.127166547515124908877372380214",
-        "publishedMetric": "the radius in Packomania's 1 × 0.5 rectangle table (this problem's rectangle is that one doubled, and so is the radius)",
-        "source": "Packomania's crc table, compiled by Eckard Specht, keeps the best known packings of equal circles in a 1 × 0.5 rectangle; this problem's 2 × 1 rectangle is that one doubled, so the radius is twice the table's. The table cites Eckard Specht (1999–2010) for this row. It does not mark this row proved",
-        "url": "https://www.packomania.com/crc_500/crc.html"
+        "display": "0.2543330950302498",
+        "kind": "proven",
+        "exact": "2/(4+√6+√2)",
+        "proofScope": "continuous",
+        "certificateDisplay": "0.254333095",
+        "source": "Optimality proved by 59.27% #210. Construction by Eckard Specht.",
+        "url": "https://minmaxarena.com/proofs/rectangle-seven-disks"
       },
       "holder": "59.27%",
       "method": "ai",
@@ -275,7 +271,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [

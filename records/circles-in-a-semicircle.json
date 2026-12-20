@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-semicircle",
-  "generatedAt": "2026-12-19T10:53:06.608Z",
+  "generatedAt": "2026-12-20T10:56:29.375Z",
   "instances": [
     {
       "instanceId": "p09-n3-v2",
@@ -33,7 +33,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -74,7 +74,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -119,7 +119,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -219,7 +219,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -274,7 +274,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -322,18 +322,21 @@
       "objective": "maximize",
       "scoreStored": "205604646",
       "scoreDisplay": "0.205604646",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.205604646",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/csc/csc.html"
+        "display": "0.2056046467595682",
+        "kind": "proven",
+        "exact": "1/(1+√2+√6)",
+        "proofScope": "continuous",
+        "certificateDisplay": "0.205604646",
+        "source": "59.27% #210 reflected the nine disks across the diameter and applied the eighteen-disk theorem. Packing listed by Packomania.",
+        "url": "https://minmaxarena.com/proofs/semicircle-nine-disks"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -465,7 +468,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -613,7 +616,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [

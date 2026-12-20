@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/squares-in-triangle",
-  "generatedAt": "2026-12-19T10:53:14.802Z",
+  "generatedAt": "2026-12-20T10:56:34.670Z",
   "instances": [
     {
       "instanceId": "p85-n3-v1",
@@ -80,7 +80,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -117,25 +117,21 @@
       "objective": "minimize",
       "scoreStored": "4309401092825526190",
       "scoreDisplay": "4.309401093",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "open",
       "knownBest": {
-        "display": "4.309",
-        "kind": "best",
-        "range": {
-          "lower": "4.309",
-          "upper": "4.31",
-          "upperInclusive": false
-        },
-        "truncated": true,
+        "display": "4.309401077",
+        "kind": "proven",
+        "exact": "2+4/√3",
+        "proofScope": "continuous",
         "certificateDisplay": "4.309401093",
-        "source": "Compiled by Erich Friedman; Found by Erich Friedman in 1997. Source expression: s = 2 + 4 / √3 = 4.309+.",
-        "url": "https://erich-friedman.github.io/packing/squintri/"
+        "source": "Erich Friedman gave the packing in 1997. Hiroaki Hosono proved that five independently rotated squares require height at least 2+√3. The minimum side is 2+4/√3, the same as for six squares.",
+        "url": "https://minmaxarena.com/proofs/squares-in-triangle-optimality"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -250,7 +246,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -320,7 +316,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -475,7 +471,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -645,7 +641,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -740,7 +736,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -1050,7 +1046,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -1285,7 +1281,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -1675,7 +1671,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -1955,7 +1951,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -2105,7 +2101,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -2260,7 +2256,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -2924,7 +2920,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -3479,7 +3475,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -3674,7 +3670,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -3874,7 +3870,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -4079,7 +4075,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {
@@ -4289,7 +4285,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "placements": [
           {

@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/tilted-squares-in-square",
-  "generatedAt": "2026-12-19T10:53:07.874Z",
+  "generatedAt": "2026-12-20T10:56:30.014Z",
   "instances": [
     {
       "instanceId": "p18-n3-v1",
@@ -33,7 +33,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -77,7 +77,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -655,7 +655,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -742,19 +742,19 @@
       "objective": "maximize",
       "scoreStored": "62500000000000000",
       "scoreDisplay": "0.25",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.25",
-        "kind": "best",
+        "kind": "proven",
         "exact": "1/4",
-        "source": "thirteen cells of the 4 × 4 grid; s(13) = 4 is believed optimal but not proved",
-        "url": "https://erich-friedman.github.io/papers/squares/squares.html"
+        "source": "Bentz proved S(13) = 4. Thus 13 unit squares require side at least 4. Taking 13 cells of a 4 × 4 grid attains it, giving side 1/4 after scaling.",
+        "url": "https://minmaxarena.com/proofs/square-grid-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -859,7 +859,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -970,7 +970,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -1623,7 +1623,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -1770,7 +1770,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -1911,19 +1911,19 @@
       "objective": "maximize",
       "scoreStored": "40000000000000000",
       "scoreDisplay": "0.2",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.2",
-        "kind": "best",
+        "kind": "proven",
         "exact": "1/5",
-        "source": "twenty-two cells of the 5 × 5 grid; s(22) = 5 is believed optimal but not proved",
-        "url": "https://erich-friedman.github.io/papers/squares/squares.html"
+        "source": "Bentz proved S(22) = 5. Thus 22 unit squares require side at least 5. Taking 22 cells of a 5 × 5 grid attains it, giving side 1/5 after scaling.",
+        "url": "https://minmaxarena.com/proofs/square-grid-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -2070,19 +2070,19 @@
       "objective": "maximize",
       "scoreStored": "40000000000000000",
       "scoreDisplay": "0.2",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.2",
-        "kind": "best",
+        "kind": "proven",
         "exact": "1/5",
-        "source": "twenty-three cells of the 5 × 5 grid; s(23) = 5 is believed optimal but not proved",
-        "url": "https://erich-friedman.github.io/papers/squares/squares.html"
+        "source": "Bentz proved S(22) = 5. Thus 23 unit squares require side at least 5. Taking 23 cells of a 5 × 5 grid attains it, giving side 1/5 after scaling.",
+        "url": "https://minmaxarena.com/proofs/square-grid-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -2235,19 +2235,19 @@
       "objective": "maximize",
       "scoreStored": "40000000000000000",
       "scoreDisplay": "0.2",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.2",
-        "kind": "best",
+        "kind": "proven",
         "exact": "1/5",
-        "source": "twenty-four cells of the 5 × 5 grid; s(24) = 5 is believed optimal but not proved",
-        "url": "https://erich-friedman.github.io/papers/squares/squares.html"
+        "source": "Bentz proved S(22) = 5. Thus 24 unit squares require side at least 5. Taking 24 cells of a 5 × 5 grid attains it, giving side 1/5 after scaling.",
+        "url": "https://minmaxarena.com/proofs/square-grid-bounds"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {
@@ -2418,7 +2418,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "squares": [
           {

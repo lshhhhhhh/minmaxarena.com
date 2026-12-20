@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/graduated-circles-in-square",
-  "generatedAt": "2026-12-19T10:53:07.235Z",
+  "generatedAt": "2026-12-20T10:56:29.752Z",
   "instances": [
     {
       "instanceId": "p13-n2-v1",
@@ -31,7 +31,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -65,7 +65,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -103,7 +103,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -154,7 +154,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -190,20 +190,28 @@
       "objective": "minimize",
       "scoreStored": "19422903276",
       "scoreDisplay": "19.422903276",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "19.4229032754",
-        "kind": "best",
-        "precision": "rounded",
+        "display": "19.422903275356726919",
+        "kind": "proven",
+        "range": {
+          "lower": "19.422903275356726919",
+          "upper": "19.422903275356726920",
+          "lowerInclusive": false,
+          "upperInclusive": false
+        },
+        "proofScope": "continuous",
         "certificateDisplay": "19.422903276",
-        "source": "value from Packomania (Eckard Specht), whose csqn table does not mark this row proved",
-        "url": "https://www.packomania.com/csqn/csqn.html"
+        "publishedDisplay": "19.4229032754",
+        "publishedMetric": "Side published by Packomania",
+        "source": "Optimality proved by 59.27% #210. Construction by Claudia O. López, John E. Beasley.",
+        "url": "https://minmaxarena.com/proofs/graduated-disks-six"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -374,7 +382,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -439,7 +447,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -658,7 +666,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -1103,7 +1111,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [
@@ -1309,7 +1317,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "centers": [
           [

@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/sum-of-radii",
-  "generatedAt": "2026-12-19T10:53:09.939Z",
+  "generatedAt": "2026-12-20T10:56:31.342Z",
   "instances": [
     {
       "instanceId": "p57-n1-v1",
@@ -32,7 +32,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "circles": [
           [
@@ -64,7 +64,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "circles": [
           [
@@ -89,10 +89,17 @@
       "objective": "maximize",
       "scoreStored": "796287456",
       "scoreDisplay": "0.796287456",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.7962874561479638",
+        "kind": "proven",
+        "exact": "4 − 3/√2 − √(4 − 2√2)",
+        "proofScope": "continuous",
+        "source": "David W. Cantrell found the 3-disk packing in 2011. In 2026 Novain Shibu proved that it maximizes the sum of radii even when the disks can have different sizes.",
+        "url": "https://minmaxarena.com/proofs/sum-of-radii-n3-n5"
+      },
       "holder": "59.27%",
       "method": "ai",
       "recordedAt": "2026-12-07T11:43:01.091Z",
@@ -125,10 +132,17 @@
       "objective": "maximize",
       "scoreStored": "1006788474",
       "scoreDisplay": "1.006788474",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "1.006788474669022",
+        "kind": "proven",
+        "exact": "6 − 2√2 − 2√(4 − 2√2)",
+        "proofScope": "continuous",
+        "source": "David W. Cantrell found the 4-disk packing in 2011. In 2026 Novain Shibu proved that it maximizes the sum of radii even when the disks can have different sizes.",
+        "url": "https://minmaxarena.com/proofs/sum-of-radii-n3-n5"
+      },
       "holder": "邱仲普",
       "method": "ai",
       "recordedAt": "2026-09-02T04:24:13.762Z",
@@ -166,10 +180,17 @@
       "objective": "maximize",
       "scoreStored": "1103553390",
       "scoreDisplay": "1.10355339",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "1.103553390593274",
+        "kind": "proven",
+        "exact": "(3 + √2)/4",
+        "proofScope": "continuous",
+        "source": "David W. Cantrell found the 5-disk packing in 2011. In 2026 Novain Shibu proved that it maximizes the sum of radii even when the disks can have different sizes.",
+        "url": "https://minmaxarena.com/proofs/sum-of-radii-n3-n5"
+      },
       "holder": "NUE_13",
       "method": "human",
       "recordedAt": "2026-08-27T02:45:16.138Z",

@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/heilbronn-in-a-cross",
-  "generatedAt": "2026-12-07T17:17:07.981Z",
+  "generatedAt": "2026-12-20T10:56:30.369Z",
   "instances": [
     {
       "instanceId": "p25-n5-v2",
@@ -21,10 +21,16 @@
       "objective": "maximize",
       "scoreStored": "2000000000000000000",
       "scoreDisplay": "1",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "1",
+        "kind": "proven",
+        "exact": "1",
+        "source": "Optimality proved by 59.27% #210. Construction by qwert #5.",
+        "url": "https://minmaxarena.com/proofs/heilbronn-cross-five"
+      },
       "holder": "qwert",
       "method": "human",
       "recordedAt": "2026-08-24T02:34:56.780Z",

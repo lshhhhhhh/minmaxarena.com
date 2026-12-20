@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spherical-code-on-s2",
-  "generatedAt": "2026-12-19T10:53:11.007Z",
+  "generatedAt": "2026-12-20T10:56:31.972Z",
   "instances": [
     {
       "instanceId": "p68-n15-v1",
@@ -1783,8 +1783,8 @@
         "n": 31
       },
       "objective": "minimize",
-      "scoreStored": "791118613404311257",
-      "scoreDisplay": "0.791118613404311257",
+      "scoreStored": "791118613401655454",
+      "scoreDisplay": "0.791118613401655454",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
@@ -1796,9 +1796,9 @@
         "source": "three-dimensional spherical code from spherical-codes.org, maintained by Cohn; the published largest inner product is 0.791118613299. The same directions are rewritten in stereographic coordinates, whose exact nine-decimal-grid certificate has largest inner product 0.791118613964637913; optimality is open",
         "url": "https://spherical-codes.org/data/3/31"
       },
-      "holder": "Shuaizhi Cheng",
+      "holder": "Joost de Winter",
       "method": "ai",
-      "recordedAt": "2026-12-19T10:07:46.456Z",
+      "recordedAt": "2026-12-20T08:29:07.062Z",
       "answer": {
         "points": [
           [
@@ -1850,7 +1850,7 @@
             "-1.298681146"
           ],
           [
-            "4.237203100",
+            "4.237203099",
             "-1.130004831"
           ],
           [
@@ -1874,7 +1874,7 @@
             "0.799313433"
           ],
           [
-            "-7.057264575",
+            "-7.057264574",
             "-3.495202852"
           ],
           [
@@ -1898,7 +1898,7 @@
             "0.420870479"
           ],
           [
-            "1.680526021",
+            "1.680526022",
             "0.380303521"
           ],
           [

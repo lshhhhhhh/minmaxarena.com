@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-covering-a-square",
-  "generatedAt": "2026-12-19T10:53:11.370Z",
+  "generatedAt": "2026-12-20T10:56:32.189Z",
   "instances": [
     {
       "instanceId": "p73-n5-v1",
@@ -32,7 +32,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "points": [
           [
@@ -130,7 +130,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-19T08:06:26.088Z",
+      "recordedAt": "2026-12-20T04:35:45.974Z",
       "answer": {
         "points": [
           [
@@ -1375,8 +1375,8 @@
         "n": 22
       },
       "objective": "minimize",
-      "scoreStored": "143693177163933391",
-      "scoreDisplay": "0.143693177163934",
+      "scoreStored": "143693177163932889",
+      "scoreDisplay": "0.143693177163933",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
@@ -1388,98 +1388,98 @@
         "source": "The construction by A. Lengyel and I. A. Veres; independently Kari J. Nurmela and Patric R. J. Östergård is reproduced in Nurmela and Östergård's HUT-TCS-A62 report (2000); the paper's best-known radius is 0.14369317712168800049, with optimality open. The nine-decimal certificate reconstructed from its vector figure and contact topology verifies at 0.143693177328492; it is a reference answer, not a new record.",
         "url": "https://research.aalto.fi/en/publications/covering-a-square-with-up-to-30-equal-circles/"
       },
-      "holder": "Shuaizhi Cheng",
+      "holder": "Joost de Winter",
       "method": "ai",
-      "recordedAt": "2026-12-19T10:22:33.504Z",
+      "recordedAt": "2026-12-20T08:29:21.310Z",
       "answer": {
         "points": [
           [
-            "0.124999923",
-            "0.929128649"
+            "0.124999931",
+            "0.929128663"
           ],
           [
-            "0.500000053",
+            "0.499999932",
             "0.714564777"
           ],
           [
-            "0.124999859",
-            "0.070871464"
+            "0.124999851",
+            "0.070871478"
           ],
           [
             "0.375000218",
-            "0.500000046"
+            "0.499999940"
           ],
           [
             "0.999999782",
-            "0.714563895"
+            "0.714563867"
           ],
           [
-            "0.999999781",
-            "0.285435879"
+            "0.999999782",
+            "0.285435851"
           ],
           [
-            "0.749999827",
-            "0.714564313"
+            "0.749999805",
+            "0.714564352"
           ],
           [
-            "0.499999948",
+            "0.500000068",
             "0.285435223"
           ],
           [
-            "0.625000186",
-            "0.929128954"
+            "0.625000172",
+            "0.929129007"
           ],
           [
             "0.624999782",
-            "0.499999954"
+            "0.500000060"
           ],
           [
-            "0.875000077",
-            "0.070871351"
+            "0.875000069",
+            "0.070871337"
           ],
           [
-            "0.000000219",
-            "0.285436105"
+            "0.000000218",
+            "0.285436133"
           ],
           [
             "0.125000218",
-            "0.500000113"
+            "0.500000141"
           ],
           [
-            "0.374999814",
-            "0.070871046"
+            "0.374999828",
+            "0.070870993"
           ],
           [
-            "0.875000141",
-            "0.929128536"
+            "0.875000149",
+            "0.929128522"
           ],
           [
             "0.874999782",
-            "0.499999887"
+            "0.499999859"
           ],
           [
-            "0.374999968",
-            "0.929129000"
+            "0.374999954",
+            "0.929128947"
           ],
           [
-            "0.625000032",
-            "0.070871000"
+            "0.625000046",
+            "0.070871053"
           ],
           [
-            "0.250000174",
-            "0.285435687"
+            "0.250000195",
+            "0.285435648"
           ],
           [
-            "0.749999736",
-            "0.285435528"
+            "0.749999759",
+            "0.285435567"
           ],
           [
-            "0.000000219",
-            "0.714564121"
+            "0.000000218",
+            "0.714564149"
           ],
           [
-            "0.250000264",
-            "0.714564472"
+            "0.250000241",
+            "0.714564433"
           ]
         ]
       }

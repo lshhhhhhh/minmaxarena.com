@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-an-l",
-  "generatedAt": "2026-12-13T20:05:10.692Z",
+  "generatedAt": "2026-12-20T10:56:29.321Z",
   "instances": [
     {
       "instanceId": "p08-n4-v2",
@@ -65,20 +65,22 @@
       "objective": "maximize",
       "scoreStored": "345967316",
       "scoreDisplay": "0.345967316",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.34602076124567474048443",
-        "kind": "best",
+        "display": "0.345967316309192458",
+        "kind": "proven",
         "range": {
-          "lower": "0.345960906417574814046012",
-          "upper": "0.34602076124567474048443",
+          "lower": "0.345967316309192458",
+          "upper": "0.345967316309192459",
           "lowerInclusive": false,
-          "upperInclusive": true
+          "upperInclusive": false
         },
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "proofScope": "continuous",
+        "certificateDisplay": "0.345967316",
+        "source": "Optimality proved by 59.27% #210. Construction by David W. Cantrell.",
+        "url": "https://minmaxarena.com/proofs/l-five-disks"
       },
       "holder": "HwaterB",
       "method": "human",
@@ -299,15 +301,17 @@
       "objective": "maximize",
       "scoreStored": "272918271",
       "scoreDisplay": "0.272918271",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.272918271701",
-        "kind": "best",
+        "display": "0.272918271701004",
+        "kind": "proven",
         "exact": "2/(4+12/√13)",
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Exact construction radius: 2/(4+12/√13). Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "proofScope": "continuous",
+        "certificateDisplay": "0.272918271",
+        "source": "Optimality proved by 59.27% #210. Construction by Erich Friedman.",
+        "url": "https://minmaxarena.com/proofs/l-nine-disks"
       },
       "holder": "HwaterB",
       "method": "human",
@@ -508,15 +512,15 @@
       "objective": "maximize",
       "scoreStored": "250000000",
       "scoreDisplay": "0.25",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.25",
-        "kind": "best",
+        "kind": "proven",
         "exact": "1/4",
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Exact construction radius: 1/4. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "source": "Optimality proved by 59.27% #210. Construction by NUE_13 #31.",
+        "url": "https://minmaxarena.com/proofs/l-twelve-disks"
       },
       "holder": "NUE_13",
       "method": "human",
