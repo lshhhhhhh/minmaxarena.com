@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spherical-code-on-s2",
-  "generatedAt": "2026-12-20T10:56:31.972Z",
+  "generatedAt": "2026-12-22T12:50:23.184Z",
   "instances": [
     {
       "instanceId": "p68-n15-v1",
@@ -835,8 +835,8 @@
         "n": 23
       },
       "objective": "minimize",
-      "scoreStored": "722846984926706065",
-      "scoreDisplay": "0.722846984926706065",
+      "scoreStored": "722846984925360782",
+      "scoreDisplay": "0.722846984925360782",
       "status": "open",
       "settled": false,
       "recordStatus": "open",
@@ -848,9 +848,9 @@
         "source": "three-dimensional spherical code from spherical-codes.org, maintained by Cohn; the published largest inner product is 0.722846984869. The same directions are rewritten in stereographic coordinates, whose exact nine-decimal-grid certificate has largest inner product 0.72284698595527336; optimality is open",
         "url": "https://spherical-codes.org/data/3/23"
       },
-      "holder": "Joost de Winter",
+      "holder": "joegun",
       "method": "ai",
-      "recordedAt": "2026-12-19T10:09:37.190Z",
+      "recordedAt": "2026-12-22T09:56:11.715Z",
       "answer": {
         "points": [
           [
@@ -866,8 +866,8 @@
             "-1.708753144"
           ],
           [
-            "2.059561704",
-            "-4.105569781"
+            "2.059561711",
+            "-4.105569784"
           ],
           [
             "-0.254015820",
@@ -894,7 +894,7 @@
             "0.445273070"
           ],
           [
-            "-4.309049133",
+            "-4.309049132",
             "0.333026097"
           ],
           [
@@ -930,8 +930,8 @@
             "-0.764922091"
           ],
           [
-            "2.597307977",
-            "1.110377725"
+            "2.597307983",
+            "1.110377737"
           ],
           [
             "-0.028201217",
@@ -942,8 +942,8 @@
             "1.075248530"
           ],
           [
-            "0.551911608",
-            "-0.053129450"
+            "0.551911596",
+            "-0.053129438"
           ]
         ]
       }

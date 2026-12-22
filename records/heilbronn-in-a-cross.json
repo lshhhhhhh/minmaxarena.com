@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/heilbronn-in-a-cross",
-  "generatedAt": "2026-12-20T10:56:30.369Z",
+  "generatedAt": "2026-12-22T12:50:20.106Z",
   "instances": [
     {
       "instanceId": "p25-n5-v2",
@@ -68,10 +68,16 @@
       "objective": "maximize",
       "scoreStored": "1500000000000000000",
       "scoreDisplay": "0.75",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.75",
+        "kind": "proven",
+        "exact": "3/4",
+        "source": "The layout by bowen2147483647 #42 attains 3/4. 59.27% #210 classified the cell counts. MinMax Arena corrected a reflection and checked the cases.",
+        "url": "https://minmaxarena.com/proofs/heilbronn-cross-six"
+      },
       "holder": "bowen2147483647",
       "method": "human",
       "recordedAt": "2026-08-30T04:46:39.908Z",

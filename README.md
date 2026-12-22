@@ -37,7 +37,7 @@ managed.
 
 ## The records
 
-81 problem families, 3158 sub-problems, 2801 still open.
+81 problem families, 3158 sub-problems, 2782 still open.
 `records/` holds today's snapshot of each family; the live files are at
 `https://minmaxarena.com/data/{slug}.json`, and the citable ones are the monthly frozen
 editions at `https://minmaxarena.com/data/editions/{YYYY-MM}/{slug}.json`, which never change
@@ -56,7 +56,7 @@ once published. Data is CC BY 4.0; see
 | [P09](https://minmaxarena.com/en/problems/circles-in-a-semicircle) | Equal circles in a half-disc | 14 | 10 | [json](records/circles-in-a-semicircle.json) |
 | [P10](https://minmaxarena.com/en/problems/circles-in-a-cross) | Equal circles in a plus sign | 16 | 7 | [json](records/circles-in-a-cross.json) |
 | [P100](https://minmaxarena.com/en/problems/rectangle-free-matrices) | Rectangle-free binary matrices | 32 | 1 | [json](records/rectangle-free-matrices.json) |
-| [P101](https://minmaxarena.com/en/problems/staircase-queens) | Three armies of queens on a staircase | 39 | 38 | [json](records/staircase-queens.json) |
+| [P101](https://minmaxarena.com/en/problems/staircase-queens) | Three armies of queens on a staircase | 39 | 33 | [json](records/staircase-queens.json) |
 | [P102](https://minmaxarena.com/en/problems/single-deletion-autocorrelation) | Low autocorrelation after one deletion | 49 | 33 | [json](records/single-deletion-autocorrelation.json) |
 | [P103](https://minmaxarena.com/en/problems/nearest-neighbor-sum) | Sum of nearest-neighbor distances in a square | 39 | 39 | [json](records/nearest-neighbor-sum.json) |
 | [P104](https://minmaxarena.com/en/problems/no-four-on-a-circle) | No four on a circle | 40 | 40 | [json](records/no-four-on-a-circle.json) |
@@ -69,15 +69,15 @@ once published. Data is CC BY 4.0; see
 | [P19](https://minmaxarena.com/en/problems/spread-points-in-an-l) | Spreading points in an L | 17 | 13 | [json](records/spread-points-in-an-l.json) |
 | [P20](https://minmaxarena.com/en/problems/spread-points-in-a-semicircle) | Spreading points in a half-disc | 15 | 12 | [json](records/spread-points-in-a-semicircle.json) |
 | [P21](https://minmaxarena.com/en/problems/spread-points-in-a-cross) | Spreading points in a plus sign | 17 | 12 | [json](records/spread-points-in-a-cross.json) |
-| [P22](https://minmaxarena.com/en/problems/heilbronn-in-a-circle) | The smallest triangle in a disc | 10 | 10 | [json](records/heilbronn-in-a-circle.json) |
+| [P22](https://minmaxarena.com/en/problems/heilbronn-in-a-circle) | The smallest triangle in a disc | 10 | 7 | [json](records/heilbronn-in-a-circle.json) |
 | [P24](https://minmaxarena.com/en/problems/heilbronn-in-an-l) | The smallest triangle in an L | 10 | 8 | [json](records/heilbronn-in-an-l.json) |
-| [P25](https://minmaxarena.com/en/problems/heilbronn-in-a-cross) | The smallest triangle in a plus sign | 10 | 9 | [json](records/heilbronn-in-a-cross.json) |
+| [P25](https://minmaxarena.com/en/problems/heilbronn-in-a-cross) | The smallest triangle in a plus sign | 10 | 8 | [json](records/heilbronn-in-a-cross.json) |
 | [P26](https://minmaxarena.com/en/problems/heilbronn-in-a-semicircle) | The smallest triangle in a half-disc | 10 | 10 | [json](records/heilbronn-in-a-semicircle.json) |
-| [P27](https://minmaxarena.com/en/problems/spread-points-in-an-annulus) | Spreading points in an annulus | 17 | 12 | [json](records/spread-points-in-an-annulus.json) |
-| [P28](https://minmaxarena.com/en/problems/heilbronn-in-an-annulus) | The smallest triangle in an annulus | 10 | 10 | [json](records/heilbronn-in-an-annulus.json) |
+| [P27](https://minmaxarena.com/en/problems/spread-points-in-an-annulus) | Spreading points in an annulus | 17 | 8 | [json](records/spread-points-in-an-annulus.json) |
+| [P28](https://minmaxarena.com/en/problems/heilbronn-in-an-annulus) | The smallest triangle in an annulus | 10 | 6 | [json](records/heilbronn-in-an-annulus.json) |
 | [P29](https://minmaxarena.com/en/problems/heilbronn-in-triangle) | Heilbronn's problem in a triangle | 6 | 4 | [json](records/heilbronn-in-triangle.json) |
 | [P30](https://minmaxarena.com/en/problems/circles-in-a-quadrant) | Equal circles in a quadrant | 14 | 10 | [json](records/circles-in-a-quadrant.json) |
-| [P31](https://minmaxarena.com/en/problems/spread-points-in-a-quadrant) | Spreading points in a quadrant | 15 | 13 | [json](records/spread-points-in-a-quadrant.json) |
+| [P31](https://minmaxarena.com/en/problems/spread-points-in-a-quadrant) | Spreading points in a quadrant | 15 | 12 | [json](records/spread-points-in-a-quadrant.json) |
 | [P32](https://minmaxarena.com/en/problems/heilbronn-in-a-quadrant) | The smallest triangle in a quadrant | 10 | 10 | [json](records/heilbronn-in-a-quadrant.json) |
 | [P33](https://minmaxarena.com/en/problems/riesz-energy-in-a-square) | Riesz 2-energy in a square | 20 | 20 | [json](records/riesz-energy-in-a-square.json) |
 | [P34](https://minmaxarena.com/en/problems/riesz-energy-in-a-disc) | Riesz 2-energy in a disc | 16 | 16 | [json](records/riesz-energy-in-a-disc.json) |
@@ -120,7 +120,7 @@ once published. Data is CC BY 4.0; see
 | [P89](https://minmaxarena.com/en/problems/tans-in-square) | Tans in a square | 24 | 18 | [json](records/tans-in-square.json) |
 | [P90](https://minmaxarena.com/en/problems/dominoes-in-square) | Dominoes in a square | 40 | 24 | [json](records/dominoes-in-square.json) |
 | [P91](https://minmaxarena.com/en/problems/ells-in-square) | L's in a square | 40 | 28 | [json](records/ells-in-square.json) |
-| [P92](https://minmaxarena.com/en/problems/circles-in-disc-radii) | Sum of radii in the unit circle | 50 | 48 | [json](records/circles-in-disc-radii.json) |
+| [P92](https://minmaxarena.com/en/problems/circles-in-disc-radii) | Sum of radii in the unit circle | 50 | 47 | [json](records/circles-in-disc-radii.json) |
 | [P93](https://minmaxarena.com/en/problems/circles-in-triangle-radii) | Sum of radii in the equilateral triangle | 50 | 34 | [json](records/circles-in-triangle-radii.json) |
 | [P94](https://minmaxarena.com/en/problems/circles-in-pentagon-radii) | Sum of radii in the regular pentagon | 50 | 42 | [json](records/circles-in-pentagon-radii.json) |
 | [P95](https://minmaxarena.com/en/problems/consecutive-dominoes-in-square) | Consecutive dominoes in a square | 41 | 34 | [json](records/consecutive-dominoes-in-square.json) |

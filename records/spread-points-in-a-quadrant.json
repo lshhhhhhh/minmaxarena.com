@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-a-quadrant",
-  "generatedAt": "2026-12-13T20:05:12.590Z",
+  "generatedAt": "2026-12-22T12:50:21.055Z",
   "instances": [
     {
       "instanceId": "p31-n4-v2",
@@ -65,10 +65,23 @@
       "objective": "maximize",
       "scoreStored": "360125395312666610",
       "scoreDisplay": "0.600104486",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.600104486",
+        "kind": "proven",
+        "range": {
+          "lower": "0.600104486995945241",
+          "upper": "0.600104486995945242",
+          "lowerInclusive": false,
+          "upperInclusive": false
+        },
+        "proofScope": "continuous",
+        "certificateDisplay": "0.600104486",
+        "source": "59.27% #210 proved the bound by reducing to the boundary and comparing endpoint angles. The construction by joegun #353 approximates the root.",
+        "url": "https://minmaxarena.com/proofs/five-points-quadrant"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-07T11:11:23.998Z",

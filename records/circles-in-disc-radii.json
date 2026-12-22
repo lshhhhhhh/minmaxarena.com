@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-disc-radii",
-  "generatedAt": "2026-12-20T10:56:32.944Z",
+  "generatedAt": "2026-12-22T12:50:24.347Z",
   "instances": [
     {
       "instanceId": "p92-n1-v1",
@@ -34,7 +34,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-20T04:35:45.974Z",
+      "recordedAt": "2026-12-22T09:59:57.892Z",
       "answer": {
         "circles": [
           [
@@ -67,7 +67,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-20T04:35:45.974Z",
+      "recordedAt": "2026-12-22T09:59:57.892Z",
       "answer": {
         "circles": [
           [
@@ -92,21 +92,17 @@
       "objective": "maximize",
       "scoreStored": "1392304845",
       "scoreDisplay": "1.392304845",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "1.392",
-        "kind": "best",
-        "range": {
-          "lower": "1.392",
-          "upper": "1.393"
-        },
-        "comparisonUncertain": true,
-        "truncated": true,
-        "certificateDisplay": "1.392304844",
-        "source": "Compiled by Erich Friedman (Packing Copies to Maximize Total Perimeter: Circles in Circles); Trivial. Source expression: Σ r = 6√3−9 = 1.392+. The site's reconstruction of the figure, verified exactly, is stored separately.",
-        "url": "https://erich-friedman.github.io/packing/cirRcir/"
+        "display": "1.392304845413264",
+        "kind": "proven",
+        "exact": "6√3−9",
+        "proofScope": "continuous",
+        "certificateDisplay": "1.392304845",
+        "source": "59.27% #210 proved that three mutually tangent equal disks maximize the sum. The construction by Tmrg #34 reaches the nine-place cut.",
+        "url": "https://minmaxarena.com/proofs/three-radii-disc"
       },
       "holder": "Tmrg",
       "method": "ai",
