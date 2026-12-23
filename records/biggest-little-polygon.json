@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/biggest-little-polygon",
-  "generatedAt": "2026-12-08T16:54:45.816Z",
+  "generatedAt": "2026-12-23T12:29:19.301Z",
   "instances": [
     {
       "instanceId": "p53-n6-v1",
@@ -21,13 +21,21 @@
       "objective": "maximize",
       "scoreStored": "1349962885812853133",
       "scoreDisplay": "0.6749814429064265665",
-      "status": "open",
+      "status": "proven",
       "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.674981442583578222",
+        "display": "0.674981442930104703",
         "kind": "proven",
-        "source": "the area is the second-largest real root of Graham's degree-10 polynomial, solved here exactly; optimality proved by Bieri (1961) and Graham (1975); the exact optimum is not writable on the nine-decimal coordinate grid, and the shown value is what the exhibited certificate reaches",
+        "range": {
+          "lower": "0.674981442930104703",
+          "upper": "0.674981442930104704",
+          "lowerInclusive": false,
+          "upperInclusive": false
+        },
+        "proofScope": "continuous",
+        "certificateDisplay": "0.674981442583578222",
+        "source": "Bieri (1961) and Graham (1975) proved optimality. Integer evaluation brackets the second-largest real root of Graham’s degree-ten polynomial. The nine-place coordinates approximate the optimum.",
         "url": "https://mathworld.wolfram.com/GrahamsBiggestLittleHexagon.html"
       },
       "holder": "Joost de Winter",
@@ -71,14 +79,16 @@
       "objective": "maximize",
       "scoreStored": "1453736965439889562",
       "scoreDisplay": "0.726868482719944781",
-      "status": "open",
+      "status": "proven",
       "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.7268684825426360895",
+        "display": "0.7268684827516268",
         "kind": "proven",
-        "source": "optimality proved by Audet, Hansen, Messine and Xiong (2002); the exact optimum is not writable on the nine-decimal coordinate grid, and the shown value is what the exhibited certificate reaches",
-        "url": "https://arxiv.org/abs/2204.04547"
+        "proofScope": "continuous",
+        "certificateDisplay": "0.7268684825426360895",
+        "source": "Optimality proved by Audet, Hansen, Messine and Xiong (2002). Approximate area from Table 2 of Bingane and Mossinghoff. The nine-place construction is scored separately.",
+        "url": "https://arxiv.org/pdf/2204.04547#page=9"
       },
       "holder": "zzzcy",
       "method": "ai",
@@ -129,14 +139,16 @@
       "objective": "maximize",
       "scoreStored": "1498274691710433360",
       "scoreDisplay": "0.74913734585521668",
-      "status": "open",
+      "status": "proven",
       "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.749137345462261051",
+        "display": "0.7491373458778303",
         "kind": "proven",
-        "source": "optimality proved by Henrion and Messine (2013); the exact optimum is not writable on the nine-decimal coordinate grid, and the shown value is what the exhibited certificate reaches",
-        "url": "https://arxiv.org/abs/2204.04547"
+        "proofScope": "continuous",
+        "certificateDisplay": "0.749137345462261051",
+        "source": "Optimality proved by Henrion and Messine (2013). Approximate area from Table 2 of Bingane and Mossinghoff. The nine-place construction is scored separately.",
+        "url": "https://arxiv.org/pdf/2204.04547#page=9"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -195,14 +207,16 @@
       "objective": "maximize",
       "scoreStored": "1521459746790881358",
       "scoreDisplay": "0.760729873395440679",
-      "status": "open",
+      "status": "proven",
       "settled": true,
       "recordStatus": "open",
       "knownBest": {
-        "display": "0.760729873056791328",
+        "display": "0.7607298734487962",
         "kind": "proven",
-        "source": "optimality proved by Henrion and Messine (2013); the exact optimum is not writable on the nine-decimal coordinate grid, and the shown value is what the exhibited certificate reaches",
-        "url": "https://arxiv.org/abs/2204.04547"
+        "proofScope": "continuous",
+        "certificateDisplay": "0.760729873056791328",
+        "source": "Optimality proved by Henrion and Messine (2013). Approximate area from Table 2 of Bingane and Mossinghoff. The nine-place construction is scored separately.",
+        "url": "https://arxiv.org/pdf/2204.04547#page=9"
       },
       "holder": "Joost de Winter",
       "method": "ai",

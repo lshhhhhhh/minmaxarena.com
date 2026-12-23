@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/heilbronn-in-a-semicircle",
-  "generatedAt": "2026-12-07T17:17:08.157Z",
+  "generatedAt": "2026-12-23T12:29:18.211Z",
   "instances": [
     {
       "instanceId": "p26-n5-v2",
@@ -66,34 +66,34 @@
       "settled": false,
       "recordStatus": "open",
       "knownBest": null,
-      "holder": "59.27%",
-      "method": "ai",
-      "recordedAt": "2026-12-07T15:49:50.151Z",
+      "holder": "qiboqi",
+      "method": "human",
+      "recordedAt": "2026-12-08T08:22:14.218Z",
       "answer": {
         "points": [
           [
-            "1.54119610014626013947",
-            "0.00000000000000000000"
+            "1-sqrt(2+sqrt(2))/2",
+            "sqrt(2-sqrt(2))/2"
           ],
           [
-            "0.45880389985373986053",
-            "0.00000000000000000000"
+            "1+sqrt(2+sqrt(2))/2",
+            "sqrt(2-sqrt(2))/2"
           ],
           [
-            "1.92387953251130525382",
-            "0.38268343236504511435"
+            "1+sqrt(2-sqrt(2))/2",
+            "sqrt(2+sqrt(2))/2"
           ],
           [
-            "0.07612046748869474618",
-            "0.38268343236504511435"
+            "1-sqrt(2-sqrt(2))/2",
+            "sqrt(2+sqrt(2))/2"
           ],
           [
-            "1.38268343236504511435",
-            "0.92387953251130525382"
+            "1+(sqrt(2+sqrt(2))/2-(sqrt(2-sqrt(2))/2))",
+            "0"
           ],
           [
-            "0.61731656763495488565",
-            "0.92387953251130525382"
+            "1-(sqrt(2+sqrt(2))/2-(sqrt(2-sqrt(2))/2))",
+            "0"
           ]
         ]
       }

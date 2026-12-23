@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/consecutive-ells-in-square",
-  "generatedAt": "2026-12-22T12:50:24.666Z",
+  "generatedAt": "2026-12-23T12:29:23.169Z",
   "instances": [
     {
       "instanceId": "p96-n1-v1",
@@ -33,7 +33,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "placements": [
           {
@@ -67,7 +67,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "placements": [
           {
@@ -1413,13 +1413,19 @@
       "objective": "minimize",
       "scoreStored": "81641068649",
       "scoreDisplay": "81.641068649",
-      "status": "ahead",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "matched",
       "knownBest": {
-        "display": "82",
+        "display": "81.64106",
         "kind": "best",
-        "source": "Erich Friedman (2005), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "range": {
+          "lower": "81.64106",
+          "upper": "81.64107",
+          "upperInclusive": false
+        },
+        "truncated": true,
+        "source": "Yanzhe Qiu (2026-12), compiled by Erich Friedman. The published side length is truncated to five decimal places.",
         "url": "https://erich-friedman.github.io/packing/conLinsqu/"
       },
       "holder": "qyz",
@@ -1836,10 +1842,15 @@
       "objective": "minimize",
       "scoreStored": "101842933278",
       "scoreDisplay": "101.842933278",
-      "status": "open",
+      "status": "ahead",
       "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "recordStatus": "ahead",
+      "knownBest": {
+        "display": "102",
+        "kind": "best",
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+      },
       "holder": "Joost de Winter",
       "method": "ai",
       "recordedAt": "2026-12-15T17:44:45.498Z",
@@ -1984,10 +1995,15 @@
       "objective": "minimize",
       "scoreStored": "108997330963",
       "scoreDisplay": "108.997330963",
-      "status": "open",
+      "status": "ahead",
       "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "recordStatus": "ahead",
+      "knownBest": {
+        "display": "109",
+        "kind": "best",
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+      },
       "holder": "Joost de Winter",
       "method": "ai",
       "recordedAt": "2026-12-21T13:01:32.912Z",
@@ -2138,10 +2154,15 @@
       "objective": "minimize",
       "scoreStored": "116000000000",
       "scoreDisplay": "116",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "recordStatus": "matched",
+      "knownBest": {
+        "display": "116",
+        "kind": "best",
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+      },
       "holder": "qyz",
       "method": "human",
       "recordedAt": "2026-12-06T00:06:37.108Z",
@@ -2296,163 +2317,168 @@
         "n": 24
       },
       "objective": "minimize",
-      "scoreStored": "123866553595",
-      "scoreDisplay": "123.866553595",
-      "status": "open",
+      "scoreStored": "123000000000",
+      "scoreDisplay": "123",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
-      "holder": "Joost de Winter",
-      "method": "ai",
-      "recordedAt": "2026-12-20T08:26:30.206Z",
+      "recordStatus": "matched",
+      "knownBest": {
+        "display": "123",
+        "kind": "best",
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+      },
+      "holder": "qyz",
+      "method": "human",
+      "recordedAt": "2026-12-23T08:38:55.603Z",
       "answer": {
         "placements": [
           {
             "quarter": 0,
-            "turn": "0.248212704",
-            "x": "92.055020822",
-            "y": "63.672021939"
-          },
-          {
-            "quarter": 0,
-            "turn": "-0.072727239",
-            "x": "80.76431568",
-            "y": "44.720101911"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.035280819",
-            "x": "84.881490601",
-            "y": "64.652552167"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.007260541",
-            "x": "54.001656648",
-            "y": "94.387047082"
+            "turn": "0.000000000",
+            "x": "25.000000000",
+            "y": "91.000000000"
           },
           {
             "quarter": 2,
-            "turn": "0.000772562",
-            "x": "59.624906577",
-            "y": "94.854328936"
+            "turn": "0.000000000",
+            "x": "102.000000000",
+            "y": "74.000000000"
           },
           {
-            "quarter": 3,
-            "turn": "0.97650207",
-            "x": "77.445496138",
-            "y": "41.658707501"
-          },
-          {
-            "quarter": 3,
-            "turn": "0",
-            "x": "72.783316784",
-            "y": "63.747966433"
+            "quarter": 2,
+            "turn": "0.000000000",
+            "x": "44.000000000",
+            "y": "82.000000000"
           },
           {
             "quarter": 1,
-            "turn": "-0.011888644",
-            "x": "73.763428099",
-            "y": "55.750227551"
-          },
-          {
-            "quarter": 0,
-            "turn": "0",
-            "x": "74.866553592",
-            "y": "79.747966434"
-          },
-          {
-            "quarter": 2,
-            "turn": "0",
-            "x": "74.866553593",
-            "y": "90.040777649"
-          },
-          {
-            "quarter": 1,
-            "turn": "0",
-            "x": "72.866553594",
-            "y": "111.599618698"
+            "turn": "0.000000000",
+            "x": "71.000000000",
+            "y": "104.000000000"
           },
           {
             "quarter": 3,
-            "turn": "0",
-            "x": "60.866553593",
-            "y": "111.859166444"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.034224115",
-            "x": "95.941257177",
-            "y": "49.366594411"
-          },
-          {
-            "quarter": 2,
-            "turn": "-0.000017229",
-            "x": "109.849526726",
-            "y": "50.764873728"
-          },
-          {
-            "quarter": 0,
-            "turn": "-0.005545668",
-            "x": "16.079332705",
-            "y": "107.669296502"
-          },
-          {
-            "quarter": 2,
-            "turn": "0",
-            "x": "32.866553592",
-            "y": "107.866553595"
-          },
-          {
-            "quarter": 2,
-            "turn": "0.97650207",
-            "x": "87.876164708",
-            "y": "18.404156873"
-          },
-          {
-            "quarter": 1,
-            "turn": "0",
-            "x": "105.866553595",
-            "y": "18"
-          },
-          {
-            "quarter": 0,
-            "turn": "0",
-            "x": "103.866553594",
-            "y": "83.863976046"
-          },
-          {
-            "quarter": 2,
-            "turn": "0",
-            "x": "103.866553595",
-            "y": "103.863976047"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.979028897",
-            "x": "44.446851835",
-            "y": "69.16923373"
-          },
-          {
-            "quarter": 2,
-            "turn": "0.979028897",
-            "x": "22.461260666",
-            "y": "70.082159838"
-          },
-          {
-            "quarter": 0,
-            "turn": "0.97650207",
-            "x": "47.986996732",
-            "y": "23.540299642"
+            "turn": "0.000000000",
+            "x": "66.000000000",
+            "y": "104.000000000"
           },
           {
             "quarter": 3,
-            "turn": "0",
-            "x": "24",
-            "y": "24.087100011"
+            "turn": "0.000000000",
+            "x": "41.000000000",
+            "y": "85.000000000"
+          },
+          {
+            "quarter": 3,
+            "turn": "0.000000000",
+            "x": "54.000000000",
+            "y": "88.000000000"
+          },
+          {
+            "quarter": 1,
+            "turn": "0.000000000",
+            "x": "54.000000000",
+            "y": "79.000000000"
+          },
+          {
+            "quarter": 1,
+            "turn": "0.000000000",
+            "x": "59.000000000",
+            "y": "51.000000000"
+          },
+          {
+            "quarter": 3,
+            "turn": "0.000000000",
+            "x": "58.000000000",
+            "y": "61.000000000"
+          },
+          {
+            "quarter": 0,
+            "turn": "0.000000000",
+            "x": "35.000000000",
+            "y": "79.000000000"
+          },
+          {
+            "quarter": 0,
+            "turn": "0.000000000",
+            "x": "74.000000000",
+            "y": "86.000000000"
+          },
+          {
+            "quarter": 2,
+            "turn": "0.000000000",
+            "x": "87.000000000",
+            "y": "87.000000000"
+          },
+          {
+            "quarter": 3,
+            "turn": "0.000000000",
+            "x": "61.000000000",
+            "y": "109.000000000"
+          },
+          {
+            "quarter": 0,
+            "turn": "0.000000000",
+            "x": "15.000000000",
+            "y": "107.000000000"
+          },
+          {
+            "quarter": 2,
+            "turn": "0.000000000",
+            "x": "31.000000000",
+            "y": "107.000000000"
+          },
+          {
+            "quarter": 3,
+            "turn": "0.000000000",
+            "x": "85.000000000",
+            "y": "57.000000000"
+          },
+          {
+            "quarter": 2,
+            "turn": "0.000000000",
+            "x": "105.000000000",
+            "y": "20.000000000"
+          },
+          {
+            "quarter": 1,
+            "turn": "0.000000000",
+            "x": "104.000000000",
+            "y": "57.000000000"
+          },
+          {
+            "quarter": 0,
+            "turn": "0.000000000",
+            "x": "85.000000000",
+            "y": "20.000000000"
+          },
+          {
+            "quarter": 1,
+            "turn": "0.000000000",
+            "x": "44.000000000",
+            "y": "21.000000000"
+          },
+          {
+            "quarter": 3,
+            "turn": "0.000000000",
+            "x": "22.000000000",
+            "y": "22.000000000"
+          },
+          {
+            "quarter": 2,
+            "turn": "0.000000000",
+            "x": "100.000000000",
+            "y": "100.000000000"
+          },
+          {
+            "quarter": 0,
+            "turn": "0.000000000",
+            "x": "24.000000000",
+            "y": "68.000000000"
           }
         ],
-        "side": "123.866553595"
+        "side": "123.000000000"
       }
     },
     {
@@ -2464,10 +2490,15 @@
       "objective": "minimize",
       "scoreStored": "130943243084",
       "scoreDisplay": "130.943243084",
-      "status": "open",
+      "status": "ahead",
       "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "recordStatus": "ahead",
+      "knownBest": {
+        "display": "131",
+        "kind": "best",
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+      },
       "holder": "Joost de Winter",
       "method": "ai",
       "recordedAt": "2026-12-21T13:14:19.672Z",
@@ -2636,10 +2667,15 @@
       "objective": "minimize",
       "scoreStored": "138772484957",
       "scoreDisplay": "138.772484957",
-      "status": "open",
+      "status": "ahead",
       "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "recordStatus": "ahead",
+      "knownBest": {
+        "display": "139",
+        "kind": "best",
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+      },
       "holder": "Joost de Winter",
       "method": "ai",
       "recordedAt": "2026-12-16T20:48:23.511Z",
@@ -2814,10 +2850,15 @@
       "objective": "minimize",
       "scoreStored": "146000000000",
       "scoreDisplay": "146",
-      "status": "open",
+      "status": "ahead",
       "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "recordStatus": "ahead",
+      "knownBest": {
+        "display": "147",
+        "kind": "best",
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+      },
       "holder": "qyz",
       "method": "human",
       "recordedAt": "2026-12-20T05:48:52.239Z",
@@ -2998,10 +3039,15 @@
       "objective": "minimize",
       "scoreStored": "154000000000",
       "scoreDisplay": "154",
-      "status": "open",
+      "status": "ahead",
       "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "recordStatus": "ahead",
+      "knownBest": {
+        "display": "155",
+        "kind": "best",
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+      },
       "holder": "T.A.",
       "method": "ai",
       "recordedAt": "2026-12-14T07:29:56.587Z",
@@ -3188,10 +3234,15 @@
       "objective": "minimize",
       "scoreStored": "162000000000",
       "scoreDisplay": "162",
-      "status": "open",
+      "status": "ahead",
       "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "recordStatus": "ahead",
+      "knownBest": {
+        "display": "163",
+        "kind": "best",
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+      },
       "holder": "qyz",
       "method": "human",
       "recordedAt": "2026-12-17T06:38:54.657Z",
@@ -3384,10 +3435,15 @@
       "objective": "minimize",
       "scoreStored": "171000000000",
       "scoreDisplay": "171",
-      "status": "open",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "recordStatus": "matched",
+      "knownBest": {
+        "display": "171",
+        "kind": "best",
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+      },
       "holder": "Jordan D. Endres",
       "method": "ai",
       "recordedAt": "2026-12-09T19:26:19.011Z",

@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/tilted-squares-in-circle",
-  "generatedAt": "2026-12-22T12:50:15.469Z",
+  "generatedAt": "2026-12-23T12:29:15.499Z",
   "instances": [
     {
       "instanceId": "p05-n3-v2",
@@ -80,7 +80,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "squares": [
           {
@@ -121,7 +121,7 @@
       "scoreDisplay": "0.632455532",
       "status": "proven",
       "settled": true,
-      "recordStatus": "open",
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.632455532",
         "kind": "proven",
@@ -132,7 +132,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "squares": [
           {
@@ -677,7 +677,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "squares": [
           {
@@ -888,7 +888,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "squares": [
           {
@@ -1111,9 +1111,9 @@
       "objective": "maximize",
       "scoreStored": "145335634480879280",
       "scoreDisplay": "0.38122911",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
         "display": "0.38122911",
         "kind": "best",
@@ -1815,9 +1815,9 @@
       "objective": "maximize",
       "scoreStored": "117647058823529411",
       "scoreDisplay": "0.34299717",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
         "display": "0.34299717",
         "kind": "best",
@@ -2672,9 +2672,9 @@
       "objective": "maximize",
       "scoreStored": "97560975609756097",
       "scoreDisplay": "0.312347523",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
         "display": "0.312347523",
         "kind": "best",
@@ -4587,9 +4587,9 @@
       "objective": "maximize",
       "scoreStored": "75471698113207547",
       "scoreDisplay": "0.274721127",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
         "display": "0.274721127",
         "kind": "best",

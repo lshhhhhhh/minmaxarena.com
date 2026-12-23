@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-quadrant",
-  "generatedAt": "2026-12-22T12:50:21.007Z",
+  "generatedAt": "2026-12-23T12:29:18.606Z",
   "instances": [
     {
       "instanceId": "p30-n3-v2",
@@ -33,7 +33,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "centers": [
           [
@@ -73,7 +73,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "centers": [
           [
@@ -118,7 +118,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "centers": [
           [
@@ -154,18 +154,21 @@
       "objective": "maximize",
       "scoreStored": "167632184",
       "scoreDisplay": "0.167632184",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.167632184",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
+        "display": "0.1676321845926782",
+        "kind": "proven",
+        "exact": "1/(1+√(10+2√2+4√3+2√6))",
+        "proofScope": "continuous",
+        "certificateDisplay": "0.167632184",
+        "source": "Proof submitted by 59.27% #210. Two critical centres must lie inside one open disk of the packing radius.",
+        "url": "https://minmaxarena.com/proofs/quadrant-six-disks"
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "centers": [
           [
@@ -333,49 +336,49 @@
         "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
         "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
       },
-      "holder": null,
-      "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "holder": "ghx",
+      "method": "ai",
+      "recordedAt": "2026-12-17T09:28:06.150Z",
       "answer": {
         "centers": [
           [
-            "0.26039528",
-            "0.139429109"
+            "0.260394280000000033",
+            "0.13942977868620926"
           ],
           [
-            "0.570342458",
-            "0.139429109"
+            "0.570342458050000611",
+            "0.139429107850471606"
           ],
           [
-            "0.760033722",
-            "0.403647123"
+            "0.760033723376106751",
+            "0.403647122801695346"
           ],
           [
-            "0.849200672",
-            "0.139429109"
+            "0.849200673750943769",
+            "0.139429107850471606"
           ],
           [
-            "0.415368871",
-            "0.371258985"
+            "0.415368870787155009",
+            "0.371258984516096735"
           ],
           [
-            "0.591062444",
-            "0.625481771"
+            "0.591062444777955442",
+            "0.62548177174730013"
           ],
           [
-            "0.139429109",
-            "0.849200672"
+            "0.139429107850471606",
+            "0.849200673750943769"
           ],
           [
-            "0.139429109",
-            "0.411497668"
+            "0.139429107850471606",
+            "0.411497668569638098"
           ],
           [
-            "0.312246712",
-            "0.63034917"
+            "0.312246711924035913",
+            "0.630349171160290989"
           ]
         ],
-        "radius": "0.139429107"
+        "radius": "0.139429107850471569"
       }
     },
     {
@@ -540,7 +543,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "centers": [
           [
@@ -696,7 +699,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "centers": [
           [
@@ -868,7 +871,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-22T09:59:57.892Z",
+      "recordedAt": "2026-12-23T09:18:02.780Z",
       "answer": {
         "centers": [
           [
