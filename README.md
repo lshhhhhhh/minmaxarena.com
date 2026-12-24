@@ -37,7 +37,7 @@ managed.
 
 ## The records
 
-81 problem families, 3158 sub-problems, 2768 still open.
+81 problem families, 3158 sub-problems, 2765 still open.
 `records/` holds today's snapshot of each family; the live files are at
 `https://minmaxarena.com/data/{slug}.json`, and the citable ones are the monthly frozen
 editions at `https://minmaxarena.com/data/editions/{YYYY-MM}/{slug}.json`, which never change
@@ -56,7 +56,7 @@ once published. Data is CC BY 4.0; see
 | [P09](https://minmaxarena.com/en/problems/circles-in-a-semicircle) | Equal circles in a half-disc | 14 | 8 | [json](records/circles-in-a-semicircle.json) |
 | [P10](https://minmaxarena.com/en/problems/circles-in-a-cross) | Equal circles in a plus sign | 16 | 7 | [json](records/circles-in-a-cross.json) |
 | [P100](https://minmaxarena.com/en/problems/rectangle-free-matrices) | Rectangle-free binary matrices | 32 | 1 | [json](records/rectangle-free-matrices.json) |
-| [P101](https://minmaxarena.com/en/problems/staircase-queens) | Three armies of queens on a staircase | 39 | 33 | [json](records/staircase-queens.json) |
+| [P101](https://minmaxarena.com/en/problems/staircase-queens) | Three armies of queens on a staircase | 39 | 32 | [json](records/staircase-queens.json) |
 | [P102](https://minmaxarena.com/en/problems/single-deletion-autocorrelation) | Low autocorrelation after one deletion | 49 | 33 | [json](records/single-deletion-autocorrelation.json) |
 | [P103](https://minmaxarena.com/en/problems/nearest-neighbor-sum) | Sum of nearest-neighbor distances in a square | 39 | 39 | [json](records/nearest-neighbor-sum.json) |
 | [P104](https://minmaxarena.com/en/problems/no-four-on-a-circle) | No four on a circle | 40 | 40 | [json](records/no-four-on-a-circle.json) |
@@ -105,7 +105,7 @@ once published. Data is CC BY 4.0; see
 | [P73](https://minmaxarena.com/en/problems/circles-covering-a-square) | Covering a square with n equal discs | 31 | 29 | [json](records/circles-covering-a-square.json) |
 | [P74](https://minmaxarena.com/en/problems/circles-covering-an-equilateral-triangle) | Covering an equilateral triangle with n equal discs | 34 | 34 | [json](records/circles-covering-an-equilateral-triangle.json) |
 | [P75](https://minmaxarena.com/en/problems/circles-covering-a-regular-pentagon) | Covering a regular pentagon with n equal discs | 29 | 29 | [json](records/circles-covering-a-regular-pentagon.json) |
-| [P76](https://minmaxarena.com/en/problems/equilateral-triangles-covering-a-square) | Covering a square with n equilateral triangles | 11 | 11 | [json](records/equilateral-triangles-covering-a-square.json) |
+| [P76](https://minmaxarena.com/en/problems/equilateral-triangles-covering-a-square) | Covering a square with n equilateral triangles | 11 | 10 | [json](records/equilateral-triangles-covering-a-square.json) |
 | [P77](https://minmaxarena.com/en/problems/equilateral-triangles-covering-an-equilateral-triangle) | Covering an equilateral triangle with n equilateral triangles | 10 | 9 | [json](records/equilateral-triangles-covering-an-equilateral-triangle.json) |
 | [P78](https://minmaxarena.com/en/problems/equilateral-triangles-covering-a-disc) | Covering a disc with n equilateral triangles | 12 | 12 | [json](records/equilateral-triangles-covering-a-disc.json) |
 | [P80](https://minmaxarena.com/en/problems/moving-sofa-hairpin) | The sofa in a hairpin | 8 | 8 | [json](records/moving-sofa-hairpin.json) |
@@ -124,7 +124,7 @@ once published. Data is CC BY 4.0; see
 | [P93](https://minmaxarena.com/en/problems/circles-in-triangle-radii) | Sum of radii in the equilateral triangle | 50 | 34 | [json](records/circles-in-triangle-radii.json) |
 | [P94](https://minmaxarena.com/en/problems/circles-in-pentagon-radii) | Sum of radii in the regular pentagon | 50 | 42 | [json](records/circles-in-pentagon-radii.json) |
 | [P95](https://minmaxarena.com/en/problems/consecutive-dominoes-in-square) | Consecutive dominoes in a square | 41 | 34 | [json](records/consecutive-dominoes-in-square.json) |
-| [P96](https://minmaxarena.com/en/problems/consecutive-ells-in-square) | Consecutive L shapes in a square | 50 | 47 | [json](records/consecutive-ells-in-square.json) |
+| [P96](https://minmaxarena.com/en/problems/consecutive-ells-in-square) | Consecutive L shapes in a square | 50 | 46 | [json](records/consecutive-ells-in-square.json) |
 | [P97](https://minmaxarena.com/en/problems/consecutive-rectangles-in-rectangle) | Consecutive rectangles in similar rectangles | 50 | 47 | [json](records/consecutive-rectangles-in-rectangle.json) |
 | [P98](https://minmaxarena.com/en/problems/shortest-parking-route) | Shortest parking route | 12 | 12 | [json](records/shortest-parking-route.json) |
 | [P99](https://minmaxarena.com/en/problems/two-density-square) | Optimal placement in a two-density square | 25 | 25 | [json](records/two-density-square.json) |

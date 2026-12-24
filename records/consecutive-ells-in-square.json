@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/consecutive-ells-in-square",
-  "generatedAt": "2026-12-23T12:29:23.169Z",
+  "generatedAt": "2026-12-24T12:38:13.459Z",
   "instances": [
     {
       "instanceId": "p96-n1-v1",
@@ -33,7 +33,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -67,7 +67,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -624,20 +624,15 @@
       "objective": "minimize",
       "scoreStored": "40970020954",
       "scoreDisplay": "40.970020954",
-      "status": "ahead",
-      "settled": false,
-      "recordStatus": "ahead",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
-        "display": "40.97498",
-        "kind": "best",
-        "range": {
-          "lower": "40.97498",
-          "upper": "40.97499",
-          "upperInclusive": false
-        },
-        "truncated": true,
-        "source": "Ada Folio & Andre N. (2026-12), compiled by Erich Friedman. The published side length is truncated to five decimal places.",
-        "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+        "display": "40.970020954",
+        "kind": "proven",
+        "exact": "40.970020954",
+        "source": "Ada Folio and Andre N. #372 ruled out the preceding tick and every smaller side on the nine-decimal submission grid. Joost de Winter #338 attains the grid optimum. A smaller continuous packing exists.",
+        "url": "https://minmaxarena.com/proofs/eleven-ells-grid"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -1699,9 +1694,15 @@
       "settled": false,
       "recordStatus": "ahead",
       "knownBest": {
-        "display": "95",
+        "display": "94.89486",
         "kind": "best",
-        "source": "Maurizio Morandi (2015), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "range": {
+          "lower": "94.89486",
+          "upper": "94.89487",
+          "upperInclusive": false
+        },
+        "truncated": true,
+        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The published side length is truncated to five decimal places.",
         "url": "https://erich-friedman.github.io/packing/conLinsqu/"
       },
       "holder": "Joost de Winter",
@@ -2850,13 +2851,13 @@
       "objective": "minimize",
       "scoreStored": "146000000000",
       "scoreDisplay": "146",
-      "status": "ahead",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "matched",
       "knownBest": {
-        "display": "147",
+        "display": "146",
         "kind": "best",
-        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "source": "Yanzhe Qiu (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
         "url": "https://erich-friedman.github.io/packing/conLinsqu/"
       },
       "holder": "qyz",
@@ -3234,13 +3235,13 @@
       "objective": "minimize",
       "scoreStored": "162000000000",
       "scoreDisplay": "162",
-      "status": "ahead",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "matched",
       "knownBest": {
-        "display": "163",
+        "display": "162",
         "kind": "best",
-        "source": "Dan Eve (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+        "source": "Yanzhe Qiu (2026-12), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
         "url": "https://erich-friedman.github.io/packing/conLinsqu/"
       },
       "holder": "qyz",

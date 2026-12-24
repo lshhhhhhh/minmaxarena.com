@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-rectangle",
-  "generatedAt": "2026-12-23T12:29:16.622Z",
+  "generatedAt": "2026-12-24T12:38:05.858Z",
   "instances": [
     {
       "instanceId": "p12-n3-v1",
@@ -32,7 +32,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "centers": [
           [
@@ -71,7 +71,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "centers": [
           [
@@ -114,7 +114,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "centers": [
           [
@@ -161,7 +161,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "centers": [
           [
@@ -271,7 +271,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "centers": [
           [
@@ -11886,17 +11886,14 @@
       "settled": false,
       "recordStatus": "ahead",
       "knownBest": {
-        "display": "0.085270582604922121139687807102",
+        "display": "0.085293900177637574662654647224352826338012332",
         "kind": "best",
         "range": {
-          "lower": "0.085270582604922121139687807101",
-          "upper": "0.085270582604922121139687807103"
+          "lower": "0.085293900177637574662654647224352826338012332",
+          "upper": "0.085293900177637574662654647224352826338012332"
         },
-        "precision": "rounded",
-        "publishedDisplay": "0.042635291302461060569843903551",
-        "publishedMetric": "the radius in Packomania's 1 × 0.5 rectangle table (this problem's rectangle is that one doubled, and so is the radius)",
-        "source": "Packomania's crc table, compiled by Eckard Specht, keeps the best known packings of equal circles in a 1 × 0.5 rectangle; this problem's 2 × 1 rectangle is that one doubled, so the radius is twice the table's. The table cites Eckard Specht (2010-08-10) for this row. It does not mark this row proved",
-        "url": "https://www.packomania.com/crc_500/crc.html"
+        "source": "Moki & Julio’s public coordinate certificate crc_500_70.txt gives an original radius of 0.0426469500888187873313273236121764131690061660.",
+        "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/crc_500.zip"
       },
       "holder": "Joost de Winter",
       "method": "ai",

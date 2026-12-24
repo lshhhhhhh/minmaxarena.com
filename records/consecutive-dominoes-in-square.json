@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/consecutive-dominoes-in-square",
-  "generatedAt": "2026-12-18T11:28:40.039Z",
+  "generatedAt": "2026-12-24T12:38:13.330Z",
   "instances": [
     {
       "instanceId": "p95-n1-v1",
@@ -4367,13 +4367,17 @@
       "objective": "minimize",
       "scoreStored": "173000000000",
       "scoreDisplay": "173",
-      "status": "ahead",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "matched",
       "knownBest": {
-        "display": "174",
+        "display": "173",
         "kind": "best",
-        "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Matthew Sun (June 2026). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
+        "range": {
+          "lower": "173",
+          "upper": "173"
+        },
+        "source": "Pau Garcia-Milà (2026-12), compiled by Erich Friedman. Checked on 2026-12-23. Optimality remains open.",
         "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",
@@ -5363,13 +5367,17 @@
       "objective": "minimize",
       "scoreStored": "203000000000",
       "scoreDisplay": "203",
-      "status": "ahead",
+      "status": "matched",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "matched",
       "knownBest": {
-        "display": "204",
+        "display": "203",
         "kind": "best",
-        "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Rowan Jones (October 2026). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
+        "range": {
+          "lower": "203",
+          "upper": "203"
+        },
+        "source": "Pau Garcia-Milà (2026-12), compiled by Erich Friedman. Checked on 2026-12-23. Optimality remains open.",
         "url": "https://erich-friedman.github.io/packing/condominsqu/"
       },
       "holder": "Joost de Winter",

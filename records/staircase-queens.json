@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/staircase-queens",
-  "generatedAt": "2026-12-22T12:50:25.212Z",
+  "generatedAt": "2026-12-24T12:38:14.127Z",
   "instances": [
     {
       "instanceId": "p101-n12-v1",
@@ -270,10 +270,16 @@
       "objective": "maximize",
       "scoreStored": "13",
       "scoreDisplay": "13",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "13",
+        "kind": "proven",
+        "exact": "13",
+        "source": "joegun #353 placed 13 queens per army. Two exhaustive searches by Ada Folio and Andre N. #372 each excluded 14 per army.",
+        "url": "https://minmaxarena.com/proofs/staircase-eighteen"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-11-29T06:51:30.980Z",

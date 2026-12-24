@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/ells-in-square",
-  "generatedAt": "2026-12-23T12:29:25.610Z",
+  "generatedAt": "2026-12-24T12:38:16.420Z",
   "instances": [
     {
       "instanceId": "p91-n1-v1",
@@ -35,7 +35,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -70,7 +70,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -168,7 +168,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -219,7 +219,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -352,7 +352,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -419,7 +419,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -586,7 +586,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -670,7 +670,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -760,7 +760,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -973,7 +973,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -1083,7 +1083,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -1195,7 +1195,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -1597,7 +1597,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -1734,7 +1734,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -1871,7 +1871,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -2169,20 +2169,18 @@
       "objective": "minimize",
       "scoreStored": "8909307437659125800",
       "scoreDisplay": "8.909307438",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "8.914",
+        "display": "8.909307353785951813071732839295",
         "kind": "best",
         "range": {
-          "lower": "8.914",
-          "upper": "8.915",
-          "upperInclusive": false
+          "lower": "8.909307353785951813071732839295",
+          "upper": "8.909307353785951813071732839296"
         },
-        "truncated": true,
-        "certificateDisplay": "8.914213814",
-        "source": "Compiled by Erich Friedman; Found by Maurizio Morandi in June 2012. Source expression: s = 15/2 + √2 = 8.914+.",
+        "exact": "14/3 + 3√2",
+        "source": "Yanis Gomes (2026-12), compiled by Erich Friedman. Checked on 2026-12-23. Optimality remains open.",
         "url": "https://erich-friedman.github.io/packing/linsqu/"
       },
       "holder": "Yanis Gomes",
@@ -2351,7 +2349,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -2516,7 +2514,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -2682,7 +2680,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -2855,7 +2853,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -3020,19 +3018,18 @@
       "objective": "minimize",
       "scoreStored": "9767767040787772757",
       "scoreDisplay": "9.767767041",
-      "status": "ahead",
+      "status": "open",
       "settled": false,
-      "recordStatus": "ahead",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "9.79450",
+        "display": "9.767766952966368811002110905262",
         "kind": "best",
         "range": {
-          "lower": "9.79450",
-          "upper": "9.79451",
-          "upperInclusive": false
+          "lower": "9.767766952966368811002110905262",
+          "upper": "9.767766952966368811002110905263"
         },
-        "truncated": true,
-        "source": "Joshua Wolk (September 2026) in Erich Friedman's compiled table, printed as s = 9.79450+; checked 2026-09-29 at revision b5b5578. The interval is converted conservatively from the printed truncated precision; optimality is open. The new construction is published as a figure only and has not been rebuilt here yet.",
+        "exact": "8 + 5√2/4",
+        "source": "Yanis Gomes (2026-12), compiled by Erich Friedman. Checked on 2026-12-23. Optimality remains open.",
         "url": "https://erich-friedman.github.io/packing/linsqu/"
       },
       "holder": "Joost de Winter",
@@ -3226,15 +3223,14 @@
       "settled": false,
       "recordStatus": "ahead",
       "knownBest": {
-        "display": "9.93198",
+        "display": "9.931980515339463859803799629471",
         "kind": "best",
         "range": {
-          "lower": "9.93198",
-          "upper": "9.93199",
-          "upperInclusive": false
+          "lower": "9.931980515339463859803799629471",
+          "upper": "9.931980515339463859803799629472"
         },
-        "truncated": true,
-        "source": "Compiled by Erich Friedman; Found by Yanis Gomes in October 2026. Source expression: s = 27/4+9√2/4 = 9.93198+.",
+        "exact": "27/4 + 9√2/4",
+        "source": "Yanis Gomes (2026-10), compiled by Erich Friedman. Checked on 2026-12-23. Optimality remains open.",
         "url": "https://erich-friedman.github.io/packing/linsqu/"
       },
       "holder": "Joost de Winter",
@@ -3447,7 +3443,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -3646,7 +3642,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -3851,7 +3847,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -4057,7 +4053,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -4755,7 +4751,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -4987,7 +4983,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -5224,7 +5220,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -5467,7 +5463,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
@@ -5712,7 +5708,7 @@
       },
       "holder": null,
       "method": "human",
-      "recordedAt": "2026-12-23T09:18:02.780Z",
+      "recordedAt": "2026-12-23T23:08:53.902Z",
       "answer": {
         "placements": [
           {
