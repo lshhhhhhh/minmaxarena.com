@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/lights-in-a-square",
-  "generatedAt": "2026-12-12T20:53:22.138Z",
+  "generatedAt": "2026-12-27T11:55:02.617Z",
   "instances": [
     {
       "instanceId": "p51-n2-v1",
@@ -59,16 +59,15 @@
       "objective": "maximize",
       "scoreStored": "7568389",
       "scoreDisplay": "7.568389",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
-        "display": "7.568",
-        "kind": "best",
-        "truncated": true,
-        "certificateDisplay": "7.566325",
-        "source": "published by Shaoheng Lai and Codex (August 2026) on Erich Friedman's page as 7.568+, meaning at least that much. The page gives figures and no coordinates; the configuration this site reconstructed from the pictured topology and symmetries verifies at 7.566325, which is the site's reference answer and not the record. Optimality is open",
-        "url": "https://erich-friedman.github.io/packing/light/"
+        "display": "7.568389",
+        "kind": "proven",
+        "exact": "7.568389",
+        "source": "Proof submitted by NUE_13 #31. The continuous optimum lies strictly between two consecutive millionths. The highest reportable lower bound is 7.568389.",
+        "url": "https://minmaxarena.com/proofs/three-lights-in-a-square"
       },
       "holder": "Cphysics",
       "method": "human",

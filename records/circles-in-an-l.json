@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-an-l",
-  "generatedAt": "2026-12-26T11:48:05.150Z",
+  "generatedAt": "2026-12-27T11:54:58.836Z",
   "instances": [
     {
       "instanceId": "p08-n4-v2",
@@ -176,20 +176,16 @@
       "objective": "maximize",
       "scoreStored": "294667021",
       "scoreDisplay": "0.294667021",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.294681007809046706939738",
-        "kind": "best",
-        "range": {
-          "lower": "0.294637595757218621096051",
-          "upper": "0.294681007809046706939738",
-          "lowerInclusive": false,
-          "upperInclusive": true
-        },
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "display": "0.294667021508794804419152356808",
+        "kind": "proven",
+        "proofScope": "continuous",
+        "certificateDisplay": "0.294667021",
+        "source": "Proof submitted by 59.27% #210. Put w=√(4r−1). Four centres form a rhombus with closure condition (2−2r−2w)²+(2r−w)²=4r².",
+        "url": "https://minmaxarena.com/proofs/l-seven-disks"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -437,15 +433,17 @@
       "objective": "maximize",
       "scoreStored": "254333095",
       "scoreDisplay": "0.254333095",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
-        "display": "0.25433309503",
-        "kind": "best",
+        "display": "0.2543330950302498",
+        "kind": "proven",
         "exact": "2/(4+√2+√6)",
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Exact construction radius: 2/(4+√2+√6). Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "proofScope": "continuous",
+        "certificateDisplay": "0.254333095",
+        "source": "Proof submitted by 59.27% #210. Reflect the six disks in the lower arm across the diagonal. The corner disk is shared. The contacts of one arm suffice to exclude larger radii.",
+        "url": "https://minmaxarena.com/proofs/l-eleven-disks"
       },
       "holder": "59.27%",
       "method": "ai",
