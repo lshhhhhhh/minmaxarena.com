@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-semicircle",
-  "generatedAt": "2026-12-27T11:54:58.962Z",
+  "generatedAt": "2026-12-28T14:35:36.162Z",
   "instances": [
     {
       "instanceId": "p09-n3-v2",
@@ -461,14 +461,20 @@
       "objective": "maximize",
       "scoreStored": "180813296",
       "scoreDisplay": "0.180813296",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.180813296",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/csc/csc.html"
+        "display": "0.180813296439582931755295509",
+        "kind": "proven",
+        "range": {
+          "lower": "0.180813296439582931755295509",
+          "upper": "0.180813296439582931755295510"
+        },
+        "proofScope": "refinement",
+        "certificateDisplay": "0.180813296",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p09-contact-certificates"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -532,16 +538,20 @@
       "objective": "maximize",
       "scoreStored": "174492346",
       "scoreDisplay": "0.174492346",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.174492346",
-        "kind": "best",
-        "precision": "rounded",
+        "display": "0.174492346043946343810794646",
+        "kind": "proven",
+        "range": {
+          "lower": "0.174492346043946343810794646",
+          "upper": "0.174492346043946343810794647"
+        },
+        "proofScope": "refinement",
         "certificateDisplay": "0.174492345",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved; the table's figure is 0.174492346, the exact optimum is not writable on the nine-decimal grid, and shown here is the exact value the configuration's grid certificate reaches",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/csc/csc.html"
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p09-contact-certificates"
       },
       "holder": "joegun",
       "method": "ai",
@@ -609,14 +619,20 @@
       "objective": "maximize",
       "scoreStored": "166736205",
       "scoreDisplay": "0.166736205",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.166736205",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/csc/csc.html"
+        "display": "0.166736205797815901445200032",
+        "kind": "proven",
+        "range": {
+          "lower": "0.166736205797815901445200032",
+          "upper": "0.166736205797815901445200033"
+        },
+        "proofScope": "refinement",
+        "certificateDisplay": "0.166736205",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p09-contact-certificates"
       },
       "holder": "Joost de Winter",
       "method": "ai",

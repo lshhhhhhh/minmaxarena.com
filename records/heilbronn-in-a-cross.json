@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/heilbronn-in-a-cross",
-  "generatedAt": "2026-12-27T11:55:01.464Z",
+  "generatedAt": "2026-12-28T14:35:38.598Z",
   "instances": [
     {
       "instanceId": "p25-n5-v2",
@@ -122,7 +122,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.5511279911868405747662346",
+        "kind": "proven",
+        "range": {
+          "lower": "0.5511279911868405747662346",
+          "upper": "0.5511279911868405747662347"
+        },
+        "proofScope": "refinement",
+        "source": "Computer-assisted proof by joegun #353. MinMax Arena independently checked the global search and local optimality. The interval encloses the continuous optimum. The record at review fell strictly short. Challenges remain open.",
+        "url": "https://minmaxarena.com/proofs/p25-heilbronn-optima"
+      },
       "holder": "Joost de Winter",
       "method": "ai",
       "recordedAt": "2026-12-26T01:40:20.584Z",
@@ -224,7 +234,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.3867362463181599835305881",
+        "kind": "proven",
+        "range": {
+          "lower": "0.3867362463181599835305881",
+          "upper": "0.3867362463181599835305882"
+        },
+        "proofScope": "refinement",
+        "source": "Computer-assisted proof by joegun #353. MinMax Arena independently checked the global search and local optimality. The interval encloses the continuous optimum. The record at review fell strictly short. Challenges remain open.",
+        "url": "https://minmaxarena.com/proofs/p25-heilbronn-optima"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T11:32:38.858Z",

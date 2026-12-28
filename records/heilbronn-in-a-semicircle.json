@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/heilbronn-in-a-semicircle",
-  "generatedAt": "2026-12-27T11:55:01.582Z",
+  "generatedAt": "2026-12-28T14:35:38.655Z",
   "instances": [
     {
       "instanceId": "p26-n5-v2",
@@ -24,7 +24,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.3038482705978367238256005",
+        "kind": "proven",
+        "range": {
+          "lower": "0.3038482705978367238256005",
+          "upper": "0.3038482705978367238256006"
+        },
+        "proofScope": "refinement",
+        "source": "Computer-assisted proof by joegun #353. MinMax Arena independently checked the global search and local optimality. The interval encloses the continuous optimum. The record at review fell strictly short. Challenges remain open.",
+        "url": "https://minmaxarena.com/proofs/p26-heilbronn-optima"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T11:34:14.715Z",
@@ -62,10 +72,17 @@
       "objective": "maximize",
       "scoreStored": "414213562373095048",
       "scoreDisplay": "0.207106781186547524",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.20710678118654755",
+        "kind": "proven",
+        "exact": "(√2−1)/2",
+        "proofScope": "continuous",
+        "source": "Computer-assisted proof by joegun #353. MinMax Arena independently checked the global search and local optimality. The radical construction by qiboqi #280 attains the bound.",
+        "url": "https://minmaxarena.com/proofs/p26-heilbronn-optima"
+      },
       "holder": "qiboqi",
       "method": "human",
       "recordedAt": "2026-12-08T08:22:14.218Z",
@@ -110,7 +127,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.1477988712610423854904982",
+        "kind": "proven",
+        "range": {
+          "lower": "0.1477988712610423854904982",
+          "upper": "0.1477988712610423854904983"
+        },
+        "proofScope": "refinement",
+        "source": "Computer-assisted proof by joegun #353. MinMax Arena independently checked the global search and local optimality. The interval encloses the continuous optimum. The record at review fell strictly short. Challenges remain open.",
+        "url": "https://minmaxarena.com/proofs/p26-heilbronn-optima"
+      },
       "holder": "Joost de Winter",
       "method": "ai",
       "recordedAt": "2026-12-26T01:41:46.732Z",
@@ -159,7 +186,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.1077910791516677004442565",
+        "kind": "proven",
+        "range": {
+          "lower": "0.1077910791516677004442565",
+          "upper": "0.1077910791516677004442566"
+        },
+        "proofScope": "refinement",
+        "source": "Computer-assisted proof by joegun #353. MinMax Arena independently checked the global search and local optimality. The interval encloses the continuous optimum. The record at review fell strictly short. Challenges remain open.",
+        "url": "https://minmaxarena.com/proofs/p26-heilbronn-optima"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T11:34:29.171Z",

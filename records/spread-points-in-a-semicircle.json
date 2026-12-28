@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-a-semicircle",
-  "generatedAt": "2026-12-27T11:55:01.007Z",
+  "generatedAt": "2026-12-28T14:35:38.321Z",
   "instances": [
     {
       "instanceId": "p20-n4-v2",
@@ -165,7 +165,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.685866352",
+        "kind": "proven",
+        "range": {
+          "lower": "0.685866352405511935580156360",
+          "upper": "0.685866352405511935580156361"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p20-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T11:22:10.101Z",
@@ -211,10 +221,17 @@
       "objective": "maximize",
       "scoreStored": "381966011250105151",
       "scoreDisplay": "0.618033988",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.618033988",
+        "kind": "proven",
+        "exact": "√((3 − √5)/2)",
+        "proofScope": "continuous",
+        "source": "Optimality proved by Joost de Winter #338. The record attained the bound at review.",
+        "url": "https://minmaxarena.com/proofs/p20-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-23T08:17:24.656Z",
@@ -267,7 +284,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.600104486",
+        "kind": "proven",
+        "range": {
+          "lower": "0.600104486995945241042231705",
+          "upper": "0.600104486995945241042231706"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p20-contact-certificates"
+      },
       "holder": "Joost de Winter",
       "method": "ai",
       "recordedAt": "2026-12-26T01:06:56.517Z",
@@ -324,7 +351,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.534514661",
+        "kind": "proven",
+        "range": {
+          "lower": "0.534514661005050233140224213",
+          "upper": "0.534514661005050233140224214"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p20-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T11:22:21.922Z",
@@ -382,10 +419,17 @@
       "objective": "maximize",
       "scoreStored": "267949192431122706",
       "scoreDisplay": "0.51763809",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.51763809",
+        "kind": "proven",
+        "exact": "√((4 − √6*√2)/2)",
+        "proofScope": "continuous",
+        "source": "Optimality proved by Joost de Winter #338. The record attained the bound at review.",
+        "url": "https://minmaxarena.com/proofs/p20-contact-certificates"
+      },
       "holder": "59.27%",
       "method": "ai",
       "recordedAt": "2026-12-08T13:34:56.966Z",
@@ -450,7 +494,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.500895805",
+        "kind": "proven",
+        "range": {
+          "lower": "0.500895805897058850767729669",
+          "upper": "0.500895805897058850767729670"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p20-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T11:22:56.177Z",
@@ -519,7 +573,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.45433421",
+        "kind": "proven",
+        "range": {
+          "lower": "0.454334210104351646352930755",
+          "upper": "0.454334210104351646352930756"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p20-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T11:23:07.600Z",
@@ -592,7 +656,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.439373659",
+        "kind": "proven",
+        "range": {
+          "lower": "0.439373659090306548461502184",
+          "upper": "0.439373659090306548461502185"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p20-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T11:23:30.520Z",

@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-an-l",
-  "generatedAt": "2026-12-27T11:55:00.891Z",
+  "generatedAt": "2026-12-28T14:35:38.182Z",
   "instances": [
     {
       "instanceId": "p19-n4-v2",
@@ -279,7 +279,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.816262998",
+        "kind": "proven",
+        "range": {
+          "lower": "0.816262998835490147459303939",
+          "upper": "0.816262998835490147459303940"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T10:28:03.552Z",
@@ -336,7 +346,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.768028216",
+        "kind": "proven",
+        "range": {
+          "lower": "0.768028216776735948823194261",
+          "upper": "0.768028216776735948823194262"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "Joost de Winter",
       "method": "ai",
       "recordedAt": "2026-12-26T01:51:49.481Z",
@@ -397,7 +417,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.720129479",
+        "kind": "proven",
+        "range": {
+          "lower": "0.720129479797670473816799006",
+          "upper": "0.720129479797670473816799007"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T10:28:15.217Z",
@@ -462,7 +492,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.692812237",
+        "kind": "proven",
+        "range": {
+          "lower": "0.692812237369547016754551089",
+          "upper": "0.692812237369547016754551090"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T10:28:26.908Z",
@@ -528,10 +568,17 @@
       "objective": "maximize",
       "scoreStored": "418753193831054728",
       "scoreDisplay": "0.647111423",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.647111423",
+        "kind": "proven",
+        "exact": "√(8 + 8√2 − 4√(1 + 2√2) − 4√2*√(1 + 2√2))",
+        "proofScope": "continuous",
+        "source": "Optimality proved by Joost de Winter #338. The record attained the bound at review.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "59.27%",
       "method": "ai",
       "recordedAt": "2026-12-22T14:05:33.061Z",
@@ -604,7 +651,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.61314781",
+        "kind": "proven",
+        "range": {
+          "lower": "0.613147810461235881258628018",
+          "upper": "0.613147810461235881258628019"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T10:28:49.859Z",
@@ -678,10 +735,17 @@
       "objective": "maximize",
       "scoreStored": "361111111111111111",
       "scoreDisplay": "0.600925212",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.600925212",
+        "kind": "proven",
+        "exact": "√(13/36)",
+        "proofScope": "continuous",
+        "source": "Optimality proved by Joost de Winter #338. The record attained the bound at review.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "59.27%",
       "method": "human",
       "recordedAt": "2026-12-07T10:39:24.542Z",
@@ -762,7 +826,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.581168053",
+        "kind": "proven",
+        "range": {
+          "lower": "0.581168053851295650417109508",
+          "upper": "0.581168053851295650417109509"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T10:29:01.499Z",
@@ -847,7 +921,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.553901912",
+        "kind": "proven",
+        "range": {
+          "lower": "0.553901912450054511749330578",
+          "upper": "0.553901912450054511749330579"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T10:29:12.965Z",
@@ -1029,7 +1113,17 @@
       "status": "open",
       "settled": false,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "0.518625151",
+        "kind": "proven",
+        "range": {
+          "lower": "0.518625151919279194776094425",
+          "upper": "0.518625151919279194776094426"
+        },
+        "proofScope": "refinement",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "joegun",
       "method": "ai",
       "recordedAt": "2026-12-27T10:29:35.943Z",
@@ -1123,10 +1217,17 @@
       "objective": "maximize",
       "scoreStored": "258889210465680987",
       "scoreDisplay": "0.508811566",
-      "status": "open",
-      "settled": false,
-      "recordStatus": "open",
-      "knownBest": null,
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
+      "knownBest": {
+        "display": "0.508811566",
+        "kind": "proven",
+        "exact": "√((1632 − 736√3 + 276√2*√(6 − √3) − 204√3*√2*√(6 − √3))/507)",
+        "proofScope": "continuous",
+        "source": "Optimality proved by Joost de Winter #338. The record attained the bound at review.",
+        "url": "https://minmaxarena.com/proofs/p19-contact-certificates"
+      },
       "holder": "59.27%",
       "method": "ai",
       "recordedAt": "2026-12-23T02:20:56.480Z",

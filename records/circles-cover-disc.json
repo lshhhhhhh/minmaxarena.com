@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-cover-disc",
-  "generatedAt": "2026-12-27T11:55:09.815Z",
+  "generatedAt": "2026-12-28T14:35:46.841Z",
   "instances": [
     {
       "instanceId": "p87-n11-v1",
@@ -1138,21 +1138,15 @@
       "objective": "maximize",
       "scoreStored": "3804522521903996275",
       "scoreDisplay": "3.804522521",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
-        "display": "3.804",
-        "kind": "best",
-        "range": {
-          "lower": "3.804",
-          "upper": "3.805",
-          "upperInclusive": false
-        },
-        "truncated": true,
+        "display": "3.804522521",
+        "kind": "proven",
         "certificateDisplay": "3.804522521",
-        "source": "Compiled by Erich Friedman; n=21 Found by Jeremy Tan in 2018. Source expression: r = 3.804+.",
-        "url": "https://erich-friedman.github.io/packing/circovcir/"
+        "source": "Earlier construction by Jeremy Tan. The Lean proof by matrixfang #330 gives continuous minimum radius 0.26284507240358458065… and nine-decimal minimum 0.262845073. The score is the reciprocal radius.",
+        "url": "https://minmaxarena.com/proofs/disc-covering-21"
       },
       "holder": null,
       "method": "human",
@@ -1278,21 +1272,15 @@
       "objective": "maximize",
       "scoreStored": "3948644560627607043",
       "scoreDisplay": "3.94864456",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
-        "display": "3.948",
-        "kind": "best",
-        "range": {
-          "lower": "3.948",
-          "upper": "3.949",
-          "upperInclusive": false
-        },
-        "truncated": true,
+        "display": "3.94864456",
+        "kind": "proven",
         "certificateDisplay": "3.948644545",
-        "source": "Compiled by Erich Friedman; n=22 Found by Jeremy Tan in 2018. Source expression: r = 3.948+.",
-        "url": "https://erich-friedman.github.io/packing/circovcir/"
+        "source": "Earlier construction by Jeremy Tan. The Lean proof by matrixfang #330 gives continuous minimum radius 0.25325145983509235807… and nine-decimal minimum 0.253251460. The score is the reciprocal radius.",
+        "url": "https://minmaxarena.com/proofs/disc-covering-22"
       },
       "holder": "空投",
       "method": "ai",

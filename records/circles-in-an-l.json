@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-an-l",
-  "generatedAt": "2026-12-27T11:54:58.836Z",
+  "generatedAt": "2026-12-28T14:35:35.888Z",
   "instances": [
     {
       "instanceId": "p08-n4-v2",
@@ -583,20 +583,19 @@
       "objective": "maximize",
       "scoreStored": "226950611",
       "scoreDisplay": "0.226950611",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.226963231956423059464367",
-        "kind": "best",
+        "display": "0.226950611631385357379296973",
+        "kind": "proven",
         "range": {
-          "lower": "0.226937478724611369567684",
-          "upper": "0.226963231956423059464367",
-          "lowerInclusive": false,
-          "upperInclusive": true
+          "lower": "0.226950611631385357379296973",
+          "upper": "0.226950611631385357379296974"
         },
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "proofScope": "refinement",
+        "source": "Earlier reference credited to David W. Cantrell. Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p08-contact-certificates"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -668,20 +667,19 @@
       "objective": "maximize",
       "scoreStored": "220121448",
       "scoreDisplay": "0.220121448",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.220143093010456796917997",
-        "kind": "best",
+        "display": "0.220121448689572281501849234",
+        "kind": "proven",
         "range": {
-          "lower": "0.220118864186660796830288",
-          "upper": "0.220143093010456796917997",
-          "lowerInclusive": false,
-          "upperInclusive": true
+          "lower": "0.220121448689572281501849234",
+          "upper": "0.220121448689572281501849235"
         },
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "proofScope": "refinement",
+        "source": "Earlier reference credited to David W. Cantrell. Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p08-contact-certificates"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -757,20 +755,19 @@
       "objective": "maximize",
       "scoreStored": "212480025",
       "scoreDisplay": "0.212480025",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.212494687632809179770506",
-        "kind": "best",
+        "display": "0.212480025016901947506545088",
+        "kind": "proven",
         "range": {
-          "lower": "0.212472113035164134707319",
-          "upper": "0.212494687632809179770506",
-          "lowerInclusive": false,
-          "upperInclusive": true
+          "lower": "0.212480025016901947506545088",
+          "upper": "0.212480025016901947506545089"
         },
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "proofScope": "refinement",
+        "source": "Earlier reference credited to David W. Cantrell. Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p08-contact-certificates"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -850,20 +847,19 @@
       "objective": "maximize",
       "scoreStored": "207560473",
       "scoreDisplay": "0.207560473",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.207576543850544888427608",
-        "kind": "best",
+        "display": "0.207560473895530213855042186",
+        "kind": "proven",
         "range": {
-          "lower": "0.2075550020755500207555",
-          "upper": "0.207576543850544888427608",
-          "lowerInclusive": false,
-          "upperInclusive": true
+          "lower": "0.207560473895530213855042186",
+          "upper": "0.207560473895530213855042187"
         },
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "proofScope": "refinement",
+        "source": "Earlier reference credited to David W. Cantrell. Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p08-contact-certificates"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -947,20 +943,19 @@
       "objective": "maximize",
       "scoreStored": "199914964",
       "scoreDisplay": "0.199914964",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.199915036109653397306145",
-        "kind": "best",
+        "display": "0.199914964442571659541533827",
+        "kind": "proven",
         "range": {
-          "lower": "0.199914836279744828702972",
-          "upper": "0.199915036109653397306145",
-          "lowerInclusive": false,
-          "upperInclusive": true
+          "lower": "0.199914964442571659541533827",
+          "upper": "0.199914964442571659541533828"
         },
-        "source": "Compiled by Erich Friedman. The source uses unit-radius circles and L long side s; P08 fixes long side 2, hence r=2/s. Decimal source intervals are inverted with outward rounding, not treated as optimality proofs. Checked 2026-09-18.",
-        "url": "https://erich-friedman.github.io/packing/cirinl/"
+        "proofScope": "refinement",
+        "source": "Earlier reference credited to Tej Stead. Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p08-contact-certificates"
       },
       "holder": "Joost de Winter",
       "method": "ai",

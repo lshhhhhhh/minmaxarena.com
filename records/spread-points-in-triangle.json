@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/spread-points-in-triangle",
-  "generatedAt": "2026-12-27T11:55:00.201Z",
+  "generatedAt": "2026-12-28T14:35:37.433Z",
   "instances": [
     {
       "instanceId": "p16-n4-v2",
@@ -350,23 +350,17 @@
       "objective": "maximize",
       "scoreStored": "111111111111111111",
       "scoreDisplay": "0.333333333",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.333333333",
-        "kind": "best",
-        "range": {
-          "lower": "0.33333333",
-          "upper": "0.333333334"
-        },
+        "kind": "proven",
         "exact": "1/3",
-        "precision": "rounded",
+        "proofScope": "continuous",
         "certificateDisplay": "0.333333333",
-        "publishedDisplay": "0.333333333333333333333333333334",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and names no author for this row; see the source's attribution. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Optimality proved by Joost de Winter #338 · 59.27% #210. The record attained the bound at review.",
+        "url": "https://minmaxarena.com/proofs/triangle-ten-points-cover"
       },
       "holder": "59.27%",
       "method": "human",
@@ -425,22 +419,17 @@
       "objective": "maximize",
       "scoreStored": "90589944481897280",
       "scoreDisplay": "0.300981634",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.300981634",
-        "kind": "best",
-        "range": {
-          "lower": "0.300981631",
-          "upper": "0.300981635"
-        },
-        "precision": "rounded",
+        "kind": "proven",
+        "exact": "√((127356 − 86832√2 + 28704√3 − 20808√2*√3)/36481)",
+        "proofScope": "continuous",
         "certificateDisplay": "0.300981633",
-        "publishedDisplay": "0.300981634791721603578444448152",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites David W. Cantrell (2005-06) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Earlier reference credited to David W. Cantrell. Optimality proved by Joost de Winter #338. The record attained the bound at review.",
+        "url": "https://minmaxarena.com/proofs/p16-contact-certificates"
       },
       "holder": "joegun",
       "method": "ai",
@@ -503,22 +492,20 @@
       "objective": "maximize",
       "scoreStored": "81432400790041285",
       "scoreDisplay": "0.285363629",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
         "display": "0.285363629",
-        "kind": "best",
+        "kind": "proven",
         "range": {
-          "lower": "0.285363626",
-          "upper": "0.28536363"
+          "lower": "0.285363629059558474163583441",
+          "upper": "0.285363629059558474163583442"
         },
-        "precision": "rounded",
+        "proofScope": "refinement",
         "certificateDisplay": "0.285363628",
-        "publishedDisplay": "0.285363629059558474163583441908",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites David W. Cantrell (2005-06) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Earlier reference credited to David W. Cantrell. Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p16-contact-certificates"
       },
       "holder": "joegun",
       "method": "ai",
@@ -671,23 +658,17 @@
       "objective": "maximize",
       "scoreStored": "66987298107780676",
       "scoreDisplay": "0.258819045",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.258819045",
-        "kind": "best",
-        "range": {
-          "lower": "0.258819042",
-          "upper": "0.258819046"
-        },
+        "kind": "proven",
         "exact": "(√6 − √2)/4",
-        "precision": "rounded",
+        "proofScope": "continuous",
         "certificateDisplay": "0.258819043",
-        "publishedDisplay": "0.258819045102520762348898837623",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and cites Erich Friedman (2005-04) for this row. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Earlier reference credited to Erich Friedman. Optimality proved by Joost de Winter #338. The record attained the bound at review.",
+        "url": "https://minmaxarena.com/proofs/p16-contact-certificates"
       },
       "holder": "59.27%",
       "method": "ai",
@@ -762,23 +743,17 @@
       "objective": "maximize",
       "scoreStored": "62500000000000000",
       "scoreDisplay": "0.25",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
         "display": "0.25",
-        "kind": "best",
-        "range": {
-          "lower": "0.249999997",
-          "upper": "0.250000001"
-        },
+        "kind": "proven",
         "exact": "1/4",
-        "precision": "rounded",
+        "proofScope": "continuous",
         "certificateDisplay": "0.25",
-        "publishedDisplay": "0.25",
-        "publishedMetric": "the distance column of Packomania's table",
-        "source": "Spreading n points here is packing n equal circles in the triangle (the points are the centres, d = 2r/(1 − (2+√2)r)); Packomania's crt table, compiled by Eckard Specht, keeps the best known packings and their coordinates, and names no author for this row; see the source's attribution. The table does not mark it proved. The equivalence was pointed out by Tmrg, a user of this site, in a discussion",
-        "url": "https://www.packomania.com/crt/crt.html"
+        "source": "Optimality proved by Joost de Winter #338. The record attained the bound at review.",
+        "url": "https://minmaxarena.com/proofs/p16-contact-certificates"
       },
       "holder": null,
       "method": "human",

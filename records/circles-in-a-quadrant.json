@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/circles-in-a-quadrant",
-  "generatedAt": "2026-12-27T11:55:02.029Z",
+  "generatedAt": "2026-12-28T14:35:38.915Z",
   "instances": [
     {
       "instanceId": "p30-n3-v2",
@@ -461,16 +461,20 @@
       "objective": "maximize",
       "scoreStored": "127840596",
       "scoreDisplay": "0.127840596",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.127840596",
-        "kind": "best",
-        "precision": "rounded",
+        "display": "0.127840596125867863162619218",
+        "kind": "proven",
+        "range": {
+          "lower": "0.127840596125867863162619218",
+          "upper": "0.127840596125867863162619219"
+        },
+        "proofScope": "refinement",
         "certificateDisplay": "0.127840595",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved; the table's figure is 0.127840596, the exact optimum is not writable on the nine-decimal grid, and shown here is the exact value the configuration's grid certificate reaches",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p30-contact-certificates"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -534,14 +538,20 @@
       "objective": "maximize",
       "scoreStored": "125441937",
       "scoreDisplay": "0.125441937",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.125441937",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
+        "display": "0.125441937332820688361738236",
+        "kind": "proven",
+        "range": {
+          "lower": "0.125441937332820688361738236",
+          "upper": "0.125441937332820688361738237"
+        },
+        "proofScope": "refinement",
+        "certificateDisplay": "0.125441937",
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p30-contact-certificates"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -609,16 +619,20 @@
       "objective": "maximize",
       "scoreStored": "118280294",
       "scoreDisplay": "0.118280294",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.118280294",
-        "kind": "best",
-        "precision": "rounded",
+        "display": "0.118280294043166541218397318",
+        "kind": "proven",
+        "range": {
+          "lower": "0.118280294043166541218397318",
+          "upper": "0.118280294043166541218397319"
+        },
+        "proofScope": "refinement",
         "certificateDisplay": "0.118280293",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved; the table's figure is 0.118280294, the exact optimum is not writable on the nine-decimal grid, and shown here is the exact value the configuration's grid certificate reaches",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
+        "source": "Optimality proved by Joost de Winter #338. The interval encloses the continuous optimum. Challenges remain open for improved constructions.",
+        "url": "https://minmaxarena.com/proofs/p30-contact-certificates"
       },
       "holder": "Joost de Winter",
       "method": "ai",
@@ -690,14 +704,17 @@
       "objective": "maximize",
       "scoreStored": "115456141",
       "scoreDisplay": "0.115456141",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
-        "display": "0.115456141",
-        "kind": "best",
-        "source": "value from Eckard Specht's table of best known packings, which does not mark this one as proved",
-        "url": "https://web.archive.org/web/20260213011826/http://hydra.nat.uni-magdeburg.de/packing/ccq/ccq.html"
+        "display": "0.1154561416783568",
+        "kind": "proven",
+        "exact": "√(2-√(2+√3))/(2+√(2-√(2+√3)))",
+        "proofScope": "continuous",
+        "certificateDisplay": "0.115456141",
+        "source": "Optimality proved by Joost de Winter #338. The record attained the bound at review.",
+        "url": "https://minmaxarena.com/proofs/p30-contact-certificates"
       },
       "holder": "59.27%",
       "method": "ai",
