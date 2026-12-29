@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/riesz-energy-in-a-disc",
-  "generatedAt": "2026-12-28T14:35:39.365Z",
+  "generatedAt": "2026-12-29T13:44:17.368Z",
   "instances": [
     {
       "instanceId": "p34-n9-v2",
@@ -21,10 +21,17 @@
       "objective": "minimize",
       "scoreStored": "29000000000",
       "scoreDisplay": "29",
-      "status": "open",
-      "settled": false,
+      "status": "proven",
+      "settled": true,
       "recordStatus": "open",
-      "knownBest": null,
+      "knownBest": {
+        "display": "29",
+        "kind": "proven",
+        "exact": "29",
+        "proofScope": "continuous",
+        "source": "A positive semidefinite kernel by joegun #353 proves the lower bound of 29. The centre and regular octagon by 59.27% #210 attain equality. The earlier MinMax Arena decimal example is a starter.",
+        "url": "https://minmaxarena.com/proofs/p34-riesz-optima"
+      },
       "holder": "59.27%",
       "method": "human",
       "recordedAt": "2026-12-25T20:29:04.979Z",
@@ -82,9 +89,9 @@
       "settled": false,
       "recordStatus": "open",
       "knownBest": null,
-      "holder": "joegun",
+      "holder": "ghx",
       "method": "ai",
-      "recordedAt": "2026-12-27T12:30:18.507Z",
+      "recordedAt": "2026-12-28T16:13:59.262Z",
       "answer": {
         "points": [
           [
@@ -121,7 +128,7 @@
           ],
           [
             "179077874707141639951606130127959250182/(89733475904827685723347783518492674248-1/(543968945714810967751544854546289858100-2757156044362649778284275223518466759/3678858494792541220660969085146604954))",
-            "751041499255417469343581043810294670677/(687124046550286888797519731322812080034+1/(134548605544353572010806561999857815129-320378687230631596378361832850109690/7307010868734673685609474011616052587))"
+            "5584483083007196931973607327330659565/(5109215160136635828925006800238628117+8/(5768892267805302108581120094392551348777+327974929623111805492256273207333707/15929149977694207419265175723738594738))"
           ],
           [
             "37467304052632967551745600875144544647/(22001673521397832833766003002277055757-1/(64066013090040755013340503249043242798-30065113053836793785141323998259040018/95012410669919969158978174308504763589))",
