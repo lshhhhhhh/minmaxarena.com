@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/lights-in-a-square",
-  "generatedAt": "2026-12-27T11:55:02.617Z",
+  "generatedAt": "2026-12-30T12:58:14.787Z",
   "instances": [
     {
       "instanceId": "p51-n2-v1",
@@ -99,16 +99,15 @@
       "objective": "maximize",
       "scoreStored": "17729703",
       "scoreDisplay": "17.729703",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
-        "display": "17.729",
-        "kind": "best",
-        "truncated": true,
-        "certificateDisplay": "17.726317",
-        "source": "published by Erich Friedman (July 2026) on Erich Friedman's page as 17.729+, meaning at least that much. The page gives figures and no coordinates; the configuration this site reconstructed from the pictured topology and symmetries verifies at 17.726317, which is the site's reference answer and not the record. Optimality is open",
-        "url": "https://erich-friedman.github.io/packing/light/"
+        "display": "17.729703",
+        "kind": "proven",
+        "exact": "17.729703",
+        "source": "Earlier reference from Erich Friedman. Proof by joegun #353. The construction by Cphysics #36 reaches the six-decimal scoring limit. The continuous optimum may be higher.",
+        "url": "https://minmaxarena.com/proofs/p51-light-bounds"
       },
       "holder": "Cphysics",
       "method": "human",
@@ -144,15 +143,15 @@
       "objective": "maximize",
       "scoreStored": "22252232",
       "scoreDisplay": "22.252232",
-      "status": "matched",
-      "settled": false,
-      "recordStatus": "matched",
+      "status": "proven",
+      "settled": true,
+      "recordStatus": "optimal",
       "knownBest": {
-        "display": "22.252",
-        "kind": "best",
-        "truncated": true,
-        "source": "Mishari Alhussain (September 2026), compiled by Erich Friedman, checked 2026-09-18. The interval follows the source's three-decimal truncated precision; optimality is open.",
-        "url": "https://erich-friedman.github.io/packing/light/"
+        "display": "22.252232",
+        "kind": "proven",
+        "exact": "22.252232",
+        "source": "Earlier reference from Mishari Alhussain. Proof by joegun #353. The construction by player #84 reaches the six-decimal scoring limit. The continuous optimum may be higher.",
+        "url": "https://minmaxarena.com/proofs/p51-light-bounds"
       },
       "holder": "今天",
       "method": "ai",
