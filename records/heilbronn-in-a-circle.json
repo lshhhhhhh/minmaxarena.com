@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseName": "CC BY 4.0",
   "source": "https://minmaxarena.com/problems/heilbronn-in-a-circle",
-  "generatedAt": "2026-12-30T12:58:13.046Z",
+  "generatedAt": "2026-12-31T13:17:17.276Z",
   "instances": [
     {
       "instanceId": "p22-n5-v2",
@@ -176,16 +176,23 @@
       "objective": "maximize",
       "scoreStored": "433883739117558120",
       "scoreDisplay": "0.21694186955877906",
-      "status": "matched",
+      "status": "open",
       "settled": false,
-      "recordStatus": "matched",
+      "recordStatus": "open",
       "knownBest": {
-        "display": "0.21694186955877906",
-        "kind": "best",
-        "precision": "rounded",
+        "display": "0.2169418695587790602378841664",
+        "kind": "proven",
+        "range": {
+          "lower": "0.2169418695587790602378841664",
+          "upper": "0.2169418695587790602378841665",
+          "lowerInclusive": false,
+          "upperInclusive": false
+        },
+        "exact": "sin(π/7)/2",
+        "proofScope": "refinement",
         "certificateDisplay": "0.216941869025609061",
-        "source": "MathWorld gives a value for the unit-area disc; converted to this site's radius-one disc, the published area is 0.21694186955877906. Optimality is open; the exact construction is not writable on the nine-decimal grid, and the shown value is the area reached by the grid certificate",
-        "url": "https://mathworld.wolfram.com/HeilbronnTriangleProblem.html"
+        "source": "Ethan Hendren proved that a regular heptagon and its centre uniquely maximize the minimum area up to symmetry and relabelling. The area is sin(π/7)/2. The site record at review fell strictly short.",
+        "url": "https://minmaxarena.com/proofs/heilbronn-disc-eight"
       },
       "holder": "joegun",
       "method": "ai",
